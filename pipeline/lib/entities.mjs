@@ -201,6 +201,53 @@ export function scheduleOf({ tour = null, facts = null, projectType = null, toda
   return { kind, start_date: start, end_date: end, status: status || 'unknown', status_source: status ? source : null }
 }
 
+/** field_sources point to a source id; a value from a source that is not attached is not cited. */
+function citeSources(p, fs) {
+  const ids = new Set(p.sources.map((s) => s.id))
+  for (const [k, v] of Object.entries(fs)) {
+    if (v === 'curated') fs[k] = ids.has('curated:source') ? 'curated:source' : [...ids].find((x) => x.startsWith('curated')) || 'curated'
+    else if (v.startsWith('wikipedia') && !ids.has(v)) fs[k] = [...ids].find((x) => x.startsWith('wikipedia')) || v
+    else if (v === 'commons' && !ids.has('commons')) fs[k] = 'derived:commons_category'
+  }
+}
+
+const BY_TYPE = ['year_installed', 'year_completed', 'year_operating_since', 'year_ended', 'start_date', 'end_date', 'status', 'operating_status']
+/** What follows from the project type: the years (yearsOf), the kind, dates and status (scheduleOf, or a registry
+ *  record's own schedule) and the operating status. */
+function byType(p, fs, d) {
+  for (const k of BY_TYPE) delete fs[k]
+  Object.assign(p, { year_installed: null, year_completed: null, year_operating_since: null, year_ended: null }, yearsOf(d.facts, p.project_type, d.itemIsWork))
+  for (const k of ['year_installed', 'year_completed', 'year_operating_since', 'year_ended']) if (p[k] != null) fs[k] = 'wikidata'
+  // Kind, dates and status (facility | program | festival | exhibition), only from sourced facts.
+  Object.assign(p, scheduleOf({ tour: d.tour, facts: d.facts, projectType: p.project_type, today: d.today }))
+  // A registry record (lib/registry.mjs): its kind and its current edition's dates and status, from its sources.
+  if (d.curated?.schedule) {
+    Object.assign(p, d.curated.schedule)
+    for (const k of ['start_date', 'end_date']) if (p[k]) fs[k] = 'curated'
+  }
+  if (p.status_source) fs.status = p.status_source
+  // The dates' own source (TourAPI edition dates, else Wikidata P580/P582/P585), also when they give no status.
+  const dateSource = d.tour?.tourapi?.eventstartdate || d.tour?.tourapi?.eventenddate ? 'tourapi' : 'wikidata'
+  for (const k of ['start_date', 'end_date']) if (p[k] && !fs[k]) fs[k] = dateSource
+  const visit = d.curated?.visit?.status
+  p.operating_status = visit && visit !== 'unknown' ? visit : p.year_ended && p.year_ended <= (d.year ?? 9999) ? 'ended' : null
+  if (p.operating_status) fs.operating_status = visit ? 'curated' : 'wikidata'
+}
+const typeInputsOf = new WeakMap()
+/**
+ * An editorial type edit (lib/editorial.mjs applyToProject) is applied after buildProject, so what follows from the
+ * type is derived again from the same sources: a record edited to festival_program is a festival with a festival's
+ * years, as every record of that type is (2026-11-30: nine festivals got the type but kept the kind "facility").
+ */
+export function retype(p) {
+  const d = typeInputsOf.get(p)
+  if (!d) return p
+  const fs = p.field_sources || (p.field_sources = {})
+  byType(p, fs, d)
+  citeSources(p, fs)
+  return p
+}
+
 const cleanCategoryName = (t) => String(t || '').replace(/^Category:/, '').replace(/\s*\([^)]*\)\s*$/, '').trim() || null
 
 /**
@@ -263,22 +310,10 @@ export function buildProject(obs, facts, ctx = {}) {
   p.type_source = typed.source
   p.type_low_confidence = typed.low_confidence
   const itemIsWork = classTypes.length > 0 && !host
-  Object.assign(p, { year_installed: null, year_completed: null, year_operating_since: null, year_ended: null }, yearsOf(host ? null : f, p.project_type, itemIsWork))
-  for (const k of ['year_installed', 'year_completed', 'year_operating_since', 'year_ended']) if (p[k] != null) fs[k] = 'wikidata'
-  // Kind, dates and status (facility | program | festival | exhibition), only from sourced facts.
-  Object.assign(p, scheduleOf({ tour, facts: host ? null : f, projectType: p.project_type, today: ctx.today }))
-  // A registry record (lib/registry.mjs): its kind and its current edition's dates and status, from its sources.
-  if (curated?.schedule) {
-    Object.assign(p, curated.schedule)
-    for (const k of ['start_date', 'end_date']) if (p[k]) fs[k] = 'curated'
-  }
+  const typeInputs = { facts: host ? null : f, itemIsWork, tour, curated, today: ctx.today, year: ctx.year }
+  byType(p, fs, typeInputs)
+  typeInputsOf.set(p, typeInputs)
   if (curated?.registry) { p.kr_region_registry = curated.kr_region || null; p.kr_division_registry = curated.kr_division || null; p.registry = true }
-  if (p.status_source) fs.status = p.status_source
-  // The dates' own source (TourAPI edition dates, else Wikidata P580/P582/P585), also when they give no status.
-  const dateSource = tour?.tourapi?.eventstartdate || tour?.tourapi?.eventenddate ? 'tourapi' : 'wikidata'
-  for (const k of ['start_date', 'end_date']) if (p[k] && !fs[k]) fs[k] = dateSource
-  p.operating_status = curated?.visit?.status && curated.visit.status !== 'unknown' ? curated.visit.status : p.year_ended && p.year_ended <= (ctx.year ?? 9999) ? 'ended' : null
-  if (p.operating_status) fs.operating_status = curated?.visit?.status ? 'curated' : 'wikidata'
 
   const credits = []
   if (f && !host) {
@@ -319,13 +354,7 @@ export function buildProject(obs, facts, ctx = {}) {
   if (p.commons_category) add({ id: 'commons', kind: 'commons', title: p.commons_category, url: commonsPage(p.commons_category), publisher: 'Wikimedia Commons' })
   if (p.official_url) add({ id: 'official', kind: 'official', title: (() => { try { return new URL(p.official_url).hostname.replace(/^www\./, '') } catch { return null } })(), url: p.official_url, publisher: null })
   p.sources = sources.map((s) => ({ id: s.id, kind: s.kind, title: s.title ?? null, url: s.url, publisher: s.publisher ?? null, ...(s.supports ? { supports: s.supports } : {}) }))
-  // field_sources point to a source id; a value from a source that is not attached is not cited.
-  const ids = new Set(p.sources.map((s) => s.id))
-  for (const [k, v] of Object.entries(fs)) {
-    if (v === 'curated') fs[k] = ids.has('curated:source') ? 'curated:source' : [...ids].find((x) => x.startsWith('curated')) || 'curated'
-    else if (v.startsWith('wikipedia') && !ids.has(v)) fs[k] = [...ids].find((x) => x.startsWith('wikipedia')) || v
-    else if (v === 'commons' && !ids.has('commons')) fs[k] = 'derived:commons_category'
-  }
+  citeSources(p, fs)
   p.field_sources = fs
 
   // Image inputs.

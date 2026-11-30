@@ -40,7 +40,7 @@ import { loadSeed, seedObservations } from './lib/seed.mjs'
 import { loadRegistry, registryObservations, buildEvents, divisionOfText, KR_DIVISIONS } from './lib/registry.mjs'
 import { routeCap } from './lib/route-cap.mjs'
 import { duplicatesOfPublic } from './lib/public-duplicates.mjs'
-import { clusterObservations, mergeByNameAndUrl, buildProject, eligibility, newId, neverProject, PROJECT_TYPES } from './lib/entities.mjs'
+import { clusterObservations, mergeByNameAndUrl, buildProject, retype, eligibility, newId, neverProject, PROJECT_TYPES } from './lib/entities.mjs'
 import { imageStage } from './lib/image-stage.mjs'
 import { writeContactSheets, SHEET_ABOUT } from './lib/contact-sheet.mjs'
 import { imageAudit, auditSummary } from './lib/image-audit.mjs'
@@ -534,6 +534,8 @@ export async function runPipeline(o) {
   const workOrEvent = rules.work_or_event_class_pattern ? new RegExp(rules.work_or_event_class_pattern, 'i') : null
   for (const p of projects) {
     applyToProject(ed, p)
+    // An edited type: the kind, years and status follow it (entities.mjs retype).
+    if (p.type_source === 'editorial') retype(p)
     const p31 = uniq((p.all_qids || [p.qid]).flatMap((q) => entityP31.get(q) || []))
     const blocked = p31.filter((q) => blockActive.has(q))
     if (exclude && !p.curated_id) for (const l of p.p31_labels || []) if (exclude.test(l) && !(p.origins.includes('wikidata_class') && p.class_publish)) blocked.push('class_label:' + l)

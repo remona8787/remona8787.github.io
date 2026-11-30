@@ -658,6 +658,7 @@ admin page builds the JSON and opens GitHub's new-file page
 
 - Targets: a project id (curated `SEOUL001`…, a QID, `CAT-…`, `ED-…`, `KTO-<TourAPI content id>`), a candidate id (`cand-…`), `new:<slug>` for a new record, or `*` for `block_image` everywhere.
 - Edit fields: `name_ko`, `name_en`, `name_original`, `name_original_lang`, `country_iso2`, `city`, `city_ko`, `lat`+`lng`, `project_type`, `kr_region`, `official_url`, `description_ko`, `description_en`, `visit` (which needs a `source` URL).
+- `kind`, the years and the status are not edit fields: they follow `project_type` from the same sources, also when the type is edited (`entities.mjs` `retype`). A record edited to `festival_program` is a `festival` and has `year_operating_since` instead of `year_installed`/`year_completed`; a registry record keeps its own schedule.
 - Unknown fields and bad values are reported and never applied.
 - Every decision appears in `report.json` → `decisions` with its status: `applied`, `target_not_found`, `invalid` (with reasons) or `superseded`.
 
