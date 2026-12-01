@@ -265,7 +265,8 @@ report says why. Keys never appear in a log, a report, a cache key or an error m
 Every Wikidata class and property id is confirmed by a live query in each run:
 
 - the labels go to `review/classes.json` and `review/properties.json`;
-- a class whose live label no longer matches is not published from;
+- a class whose live label no longer matches is not published from, unless its live English description is still the
+  one recorded at verification (`description` in `config/classes.json`; reported as a warning, v0.26.10);
 - a property whose label does not match is not used, and the report says so.
 
 ## 5. Discovery and eligibility
@@ -368,7 +369,8 @@ region:
 **Wikidata classes** (`config/classes.json`):
 
 - Each class has `qid`, `label`, `verified` (+ `verified_by`, the search result URL that showed the item), `include`, `project_type` (keys of `site-public-cleared/archive-taxonomy.js`) and a `rule`.
-- Projects are published from a class only when it is verified, included and its live label still matches.
+- Projects are published from a class only when it is verified, included and its live label still matches (or, when the
+  label changed, its English description is still the verified one: 2026-12-01, Q47616 relabelled "la bombilla").
 - Every other class is queried for its counts only.
 - `low_confidence` types are listed in quality.json; `require_coordinates` keeps only located instances.
 - Blocklist classes (lighthouse, billboard, drone display, business, company, scholarly article, light show, Wikimedia category…) remove items whose own P31 is one of them.

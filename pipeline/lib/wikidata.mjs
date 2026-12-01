@@ -362,14 +362,19 @@ export async function discoverClasses(client, classesConfig, { cache, ttlHours =
   for (const c of classes) {
     const live = labels.get(c.qid) || null
     const labelOk = live && !live.missing ? norm(live.en) === norm(c.label) : null
-    const reasons = []
+    // A changed English label alone does not stop a verified class when its English description is still the one
+    // recorded when it was verified (config "description"): Q47616 "incandescent light bulb" was relabelled
+    // "la bombilla" on 2026-12-01 with its description unchanged, and the two works made from light bulbs left the
+    // site after three runs. A QID that now means something else changes its description too, and stays stopped.
+    const descriptionOk = labelOk === false && c.description && live?.description ? norm(live.description) === norm(c.description) : null
+    const reasons = [], warnings = []
     if (!ROUTES.has(c.route || 'class')) reasons.push('unknown_route')
     if (!c.verified) reasons.push('not_verified')
     if (!c.include) reasons.push('excluded_by_config')
     if (live?.missing) reasons.push('item_missing')
     if (live?.redirect) reasons.push('redirects_to_' + live.redirect)
-    if (labelOk === false) reasons.push('live_label_differs')
-    const usable = !!(c.verified && ROUTES.has(c.route || 'class') && labelOk !== false && !live?.missing && !live?.redirect)
+    if (labelOk === false) (descriptionOk ? warnings : reasons).push(descriptionOk ? 'live_label_differs_description_matches' : 'live_label_differs')
+    const usable = !!(c.verified && ROUTES.has(c.route || 'class') && (labelOk !== false || descriptionOk) && !live?.missing && !live?.redirect)
     const publish = !!(usable && c.include)
     review.push({
       qid: c.qid, key: classKey(c), route: ROUTES.has(c.route || 'class') ? (c.route || 'class') : 'class', configured_label: c.label, live_label: live?.en ?? null, live_label_ko: live?.ko ?? null, live_description: live?.description ?? null,
@@ -377,7 +382,7 @@ export async function discoverClasses(client, classesConfig, { cache, ttlHours =
       // Korea first: a verified class with a matching live label is also read for its items located in Korea (P17),
       // and published from there when it is included or korea_include (config/classes.json).
       publish_korea: !!(usable && (c.include || c.korea_include)),
-      reasons, instances: null, with_coords: null, error: null,
+      reasons, ...(warnings.length ? { warnings } : {}), instances: null, with_coords: null, error: null,
     })
   }
   if (counts) await addClassCounts(client, review, { ttlHours, errors })
