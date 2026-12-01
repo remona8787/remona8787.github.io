@@ -715,7 +715,9 @@ admin page builds the JSON and opens GitHub's new-file page
 The report records, per page: HTTP status, console errors, page errors, failed requests, HTTP errors, LCP, navigation
 timings, transfer bytes (total and by resource type), the `data/` files fetched, broken images, and any internal
 review vocabulary visible on a public screen. Its summary says whether the home page loaded `index.json` (it should
-not). The job fails when the deploy never appears or a page does not load. `--strict` also fails on console errors,
+not). Before the measured pages, the mobile home page is opened once and not counted: the browser's first page pays for
+the runner's cold connections, so `summary.lcp_ms["mobile-home"]` measures the page and `summary.cold_first_load` keeps
+that first load's LCP. The job fails when the deploy never appears or a page does not load. `--strict` also fails on console errors,
 failed requests or internal vocabulary.
 
 The deploy job warns when `.github/workflows/archive.yml` on main, or the copy at the root of `source`, differs from

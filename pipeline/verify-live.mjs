@@ -268,7 +268,7 @@ export async function verifyLive({ site, outDir, buildId = null, deployId = null
   log(`waiting for deploy ${deployId ?? '-'} / build ${buildId ?? '-'} on ${base}`)
   const wait = await waitForDeploy({ site: base, buildId, deployId, fetch, timeoutMs: waitMinutes * 60e3 })
   log(wait.ok ? `live after ${Math.round(wait.waited_ms / 1000)} s` : `not live: ${wait.error}`)
-  let pages = [], detailId = null, adminPublic = null
+  let pages = [], detailId = null, adminPublic = null, coldFirstLoad = null
   if (wait.ok) {
     const json = async (rel) => { try { const r = await fetch(new URL(rel + '?t=' + Date.now(), base).href); return r.ok ? await r.json() : null } catch { return null } }
     // Internal data must not be on the public site (it stays on the data branch).
@@ -288,6 +288,13 @@ export async function verifyLive({ site, outDir, buildId = null, deployId = null
     }
     const browser = await chromium.launch()
     try {
+      // The browser's first page pays for the runner's cold connections (DNS, TLS, the image hosts), not for the page:
+      // mobile-home, always measured first, swung between 1.0 and 2.8 s while desktop-home stayed near 0.5 s, and a
+      // second load of it took 0.8–1.4 s (2026-12-01). One load of the home page goes first and is not counted; its LCP
+      // is reported as cold_first_load.
+      const first = await measure(browser, base, screens(detailId)[0], VIEWPORTS[0], outDir)
+      coldFirstLoad = { page: `${first.viewport}-${first.page}`, lcp_ms: first.lcp?.ms ?? null, ok: first.ok }
+      log(`cold first load (not counted) ${coldFirstLoad.page}: lcp ${coldFirstLoad.lcp_ms ?? '-'} ms`)
       for (const vp of VIEWPORTS) for (const s of screens(detailId)) {
         const r = await measure(browser, base, s, vp, outDir)
         if (s.project) { const pi = r.page_images || { all: [] }; r.gallery = galleryCheck(pi.all || [], records.get(s.project) || null, { portraits: pi.portraits || [], gallery: pi.gallery || [] }); delete r.page_images }
@@ -301,7 +308,7 @@ export async function verifyLive({ site, outDir, buildId = null, deployId = null
     schema: 1, site: base, started_at: startedAt, finished_at: new Date().toISOString(),
     expected: { build_id: buildId, deploy_id: deployId }, wait, detail_project: detailId,
     viewports: VIEWPORTS.map(({ name, width, height, deviceScaleFactor }) => ({ name, width, height, device_scale_factor: deviceScaleFactor })),
-    summary: { ...summary, admin_data_public: adminPublic, ok: wait.ok && pages.length > 0 && summary.loaded === pages.length && adminPublic !== true },
+    summary: { ...summary, cold_first_load: coldFirstLoad, admin_data_public: adminPublic, ok: wait.ok && pages.length > 0 && summary.loaded === pages.length && adminPublic !== true },
     pages,
   }
   await writeFile(path.join(outDir, 'report.json'), JSON.stringify(report, null, 1) + '\n')
