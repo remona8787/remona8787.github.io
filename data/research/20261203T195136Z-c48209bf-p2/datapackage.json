@@ -1,20 +1,20 @@
 {
  "profile": "tabular-data-package",
- "id": "light-architecture-archive@20261203T134055Z-60a6bbbe-p2",
+ "id": "light-architecture-archive@20261203T195136Z-c48209bf-p2",
  "name": "light-architecture-archive",
  "title": "빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋",
- "version": "20261203T134055Z-60a6bbbe-p2",
- "build_id": "20261203T134055Z-60a6bbbe",
+ "version": "20261203T195136Z-c48209bf-p2",
+ "build_id": "20261203T195136Z-c48209bf",
  "package_format": 2,
- "created": "2026-12-03T13:40:55.143Z",
+ "created": "2026-12-03T19:51:36.642Z",
  "data_as_of": "2026-12-03",
  "homepage": "https://remona8787.github.io/",
  "description": "미디어파사드·건축 미디어아트·빛 설치 작품의 사실 정보(이름, 유형, 위치, 연도, 운영 상태, 식별자, 출처, 필드별 신뢰도), 레코드 사이의 관계, 공공 행사 정보, 공개 이미지의 저작권 정보. 편집부 해설문과 이미지 파일은 포함하지 않습니다.",
  "counts": {
-  "projects": 1020,
+  "projects": 1021,
   "with_coordinates": 373,
-  "sources": 1761,
-  "images": 2823,
+  "sources": 1764,
+  "images": 2835,
   "relations": 73,
   "events": 0,
   "agents": 264,
@@ -65,6 +65,7 @@
    "EC": 1,
    "EE": 1,
    "GR": 1,
+   "ID": 1,
    "IS": 1,
    "LT": 1,
    "LV": 1,
@@ -87,7 +88,7 @@
    "jeju": 13
   },
   "by_type": {
-   "light_art": 513,
+   "light_art": 514,
    "festival_program": 228,
    "media_architecture": 79,
    "projection_mapping": 64,
@@ -98,13 +99,13 @@
    "urban_screen": 3
   },
   "by_kind": {
-   "facility": 734,
+   "facility": 735,
    "festival": 253,
    "program": 20,
    "exhibition": 13
   },
   "by_status": {
-   "unknown": 928,
+   "unknown": 929,
    "seasonal": 51,
    "ended": 34,
    "running": 4,
@@ -140,12 +141,12 @@
    "path": "https://remona8787.github.io/"
   }
  ],
- "citation": "빛의 건축 (Architecture of Light). (2026). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20261203T134055Z-60a6bbbe-p2, 데이터 기준일 2026-12-03). https://remona8787.github.io/data/research/20261203T134055Z-60a6bbbe-p2/",
+ "citation": "빛의 건축 (Architecture of Light). (2026). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20261203T195136Z-c48209bf-p2, 데이터 기준일 2026-12-03). https://remona8787.github.io/data/research/20261203T195136Z-c48209bf-p2/",
  "changes": {
-  "from": "20261203T073027Z-341ffe15",
-  "added": 0,
+  "from": "20261203T134055Z-60a6bbbe",
+  "added": 1,
   "removed": 0,
-  "changed": 0
+  "changed": 1
  },
  "resources": [
   {
@@ -154,8 +155,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 554220,
-   "hash": "sha256:52ce241e4d5e85d7842fad164182fc6e2112a81c33e794479bf2d408ced27ad7",
+   "bytes": 554674,
+   "hash": "sha256:a99707b016154198efd7b9c4ecbac2d8bfdda1aa835f829f31a17d7c5a8bcf42",
    "schema": {
     "fields": [
      {
@@ -444,8 +445,8 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "bytes": 1670240,
-   "hash": "sha256:42d08d6181b64475627ea9fae29a5582130382750fb4bf492547cd14301ad069"
+   "bytes": 1671788,
+   "hash": "sha256:25410ad29cc8ffbf2542c92b1fe88dd942269f421f71b200f48ce6fc13bf687b"
   },
   {
    "name": "projects-geojson",
@@ -462,8 +463,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 242577,
-   "hash": "sha256:8f6aaf3c23acd452e1f55c2c6d25b4b3c91a42a4a1901274b97952b71de535b3",
+   "bytes": 242937,
+   "hash": "sha256:61c6659146aacb1370d3adac7c1619625af81446731bce08170ae3bbadd58332",
    "schema": {
     "fields": [
      {
@@ -506,8 +507,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 824125,
-   "hash": "sha256:c4c64ec8d8f487f564365003f29c3ab99797dcc0aea67d53d5a1d4169b72c439",
+   "bytes": 827058,
+   "hash": "sha256:d4430ff3e7e4c42d9e7c5867861d7778211efa1474f60617e9db4a39e29df84b",
    "schema": {
     "fields": [
      {
@@ -826,8 +827,8 @@
    "format": "xlsx",
    "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
    "encoding": "utf-8",
-   "bytes": 559826,
-   "hash": "sha256:fb73fd3c9f5ef8f4f9c52764c6e243b18143711288d915bad2080c9fdd82fcf5"
+   "bytes": 561030,
+   "hash": "sha256:c244117dd72d250b72bc088471b2abf68d4237e2a879d6ed329cca9b1365265b"
   },
   {
    "name": "citation",
@@ -836,7 +837,7 @@
    "mediatype": "text/plain",
    "encoding": "utf-8",
    "bytes": 274,
-   "hash": "sha256:c3ec076ece72b61caffae7f155b8c1acfff523a4222a8d6cb9c308dea880d3a2"
+   "hash": "sha256:365cf7d828a8186ed3f6cbc94ce28564671d9d76332a0eaaa57725230c9d6624"
   },
   {
    "name": "changelog",
@@ -844,8 +845,8 @@
    "format": "md",
    "mediatype": "text/markdown",
    "encoding": "utf-8",
-   "bytes": 348,
-   "hash": "sha256:963b8b97754e656e877a8575ffc65c981e5af63af7fa4b227fe86ccde2ad93ae"
+   "bytes": 372,
+   "hash": "sha256:91a9f3ef6535b13bc1531900b24607ef3af2ecf614b691910b81d4896d97d33c"
   }
  ]
 }
