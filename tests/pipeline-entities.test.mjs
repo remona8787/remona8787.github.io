@@ -170,6 +170,9 @@ test('Commons categories: aggregates, editions, blocklisted and specific categor
   // programme whose installations are each published; it stays a collection so they are not folded into it.
   assert.deepEqual(d('Category:Light art events', { subcats: 14, files: 3 }), { decision: 'aggregate', reason: 'aggregate_topic_plural' })
   assert.deepEqual(d('Category:Projection mapping festivals'), { decision: 'aggregate', reason: 'aggregate_topic_plural' })
+  // Also when the walk reaches it before its own root is recorded (15:23 on 2026-12-04: Festivals of lights was decided
+  // a project, Diwali and Tumbilotohe became its parts, and Diwali retail and Diwali food were published).
+  assert.deepEqual(d('Category:Festivals of lights', { subcats: 7, files: 31 }), { decision: 'aggregate', reason: 'aggregate_generic_plural' })
   assert.deepEqual(d('Category:Luminothérapie, Montréal', { subcats: 12, files: 27 }), { decision: 'aggregate', reason: 'aggregate_programme_of_works' })
   assert.deepEqual(d('Category:Lumo Light Festival', { subcats: 0, files: 2 }), { decision: 'candidate', reason: 'specific_category' })
   assert.deepEqual(d('Category:Light Festival Ghent'), { decision: 'candidate', reason: 'specific_category' })
@@ -310,10 +313,13 @@ test('Commons walk (v0.26.2): a light work inside a part of a project category s
   // own: Lumo Light Festival was a part of Light art events and left the site on 2026-12-04.
   const tree = {
     'Category:Light art': ['Category:Light art events'],
-    'Category:Light art events': ['Category:Luminothérapie, Montréal', 'Category:Lumo Light Festival'],
+    'Category:Light art events': ['Category:Luminothérapie, Montréal', 'Category:Lumo Light Festival', 'Category:Festivals of lights'],
     'Category:Luminothérapie, Montréal': ['Category:Iceberg, Atomic3'],
     'Category:Iceberg, Atomic3': [],
     'Category:Lumo Light Festival': [],
+    'Category:Festivals of lights': ['Category:Tumbilotohe'],
+    'Category:Tumbilotohe': ['Category:Tumbilotohe at Universitas Negeri Gorontalo'],
+    'Category:Tumbilotohe at Universitas Negeri Gorontalo': [],
   }
   const page = (t) => ({ ns: 14, title: t, categoryinfo: { size: 10, files: 8, subcats: tree[t].length } })
   const client = { json: async (url) => {
@@ -328,4 +334,7 @@ test('Commons walk (v0.26.2): a light work inside a part of a project category s
   assert.equal(out.categories.get('Category:Luminothérapie, Montréal').decision, 'aggregate')
   assert.equal(out.categories.get('Category:Iceberg, Atomic3').decision, 'candidate')
   assert.equal(out.categories.get('Category:Lumo Light Festival').decision, 'candidate')
+  assert.equal(out.categories.get('Category:Festivals of lights').decision, 'aggregate')
+  assert.equal(out.categories.get('Category:Tumbilotohe').decision, 'candidate')
+  assert.equal(out.categories.get('Category:Tumbilotohe at Universitas Negeri Gorontalo').decision, 'part', 'a view of the festival is part of it')
 })
