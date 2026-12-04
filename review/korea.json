@@ -1,6 +1,6 @@
 {
  "about": "Korea first: the live first-level divisions of South Korea (wd:Q884 p:P150 with ISO 3166-2 codes) and the region each maps to, the configured expectations compared with them, the Korean class instances per class, and the kr_region decision of every Korean project with the rule that made it.",
- "at": "2026-12-04T15:37:32.575Z",
+ "at": "2026-12-04T20:55:02.267Z",
  "class_instances": {
   "Q110409771": 0,
   "Q1136999": 0,
@@ -2707,7 +2707,18 @@
     ]
    }
   ],
-  "errors": [],
+  "errors": [
+   {
+    "message": "maxlag: Waiting for wdqs1017: 59.983333333333 seconds lagged.",
+    "stage": "korea_search",
+    "term": "불빛축제"
+   },
+   {
+    "message": "maxlag: Waiting for wdqs1017: 60.233333333333 seconds lagged.",
+    "stage": "korea_search",
+    "term": "미디어아트"
+   }
+  ],
   "items": 12,
   "label_scan": {
    "by_term": {
@@ -2744,9 +2755,7 @@
    "몰입형": 1,
    "미디어 아트": 0,
    "미디어 파사드": 0,
-   "미디어아트": 0,
    "미디어파사드": 0,
-   "불빛축제": 0,
    "빛 축제": 0,
    "빛의 벙커": 0,
    "빛초롱": 0,
