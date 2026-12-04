@@ -4,12 +4,12 @@
   "count": 0,
   "examples": []
  },
- "at": "2026-12-04T07:58:16.398Z",
+ "at": "2026-12-04T14:08:37.953Z",
  "cards": {
   "all": {
-   "projects": 1021,
-   "rate_pct": 37.6,
-   "with_valid_card": 384
+   "projects": 1020,
+   "rate_pct": 37.5,
+   "with_valid_card": 383
   },
   "by_kr_region": {
    "busan_ulsan_gyeongnam": {
@@ -59,9 +59,9 @@
    "with_valid_card": 24
   },
   "world": {
-   "projects": 725,
-   "rate_pct": 49.7,
-   "with_valid_card": 360
+   "projects": 724,
+   "rate_pct": 49.6,
+   "with_valid_card": 359
   }
  },
  "projects": [
@@ -4314,19 +4314,6 @@
    "name": "Night in Graz",
    "previous_images": 12,
    "status": "scored",
-   "valid_card": true
-  },
-  {
-   "card_kind": "project_media",
-   "card_tier": 3,
-   "card_title": "Seismic Pulse in Lumo light festival Oulu 2026 2",
-   "id": "CAT-0EVDD2I",
-   "images": 2,
-   "kr": false,
-   "kr_region": null,
-   "name": "Lumo Light Festival",
-   "previous_images": 2,
-   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -13340,11 +13327,11 @@
   }
  ],
  "rejected": {
-  "identity": 4196,
+  "identity": 4185,
   "low_res": 85,
   "mislinked": 71,
   "other": 1,
-  "person": 722,
+  "person": 732,
   "rights": 72
  },
  "rejected_examples": {
@@ -14858,15 +14845,30 @@
    }
   ]
  },
- "removed": {},
- "removed_examples": {},
+ "removed": {
+  "project_removed": 2
+ },
+ "removed_examples": {
+  "project_removed": [
+   {
+    "id": "img-96f8fe9a3af4",
+    "project": "CAT-0EVDD2I",
+    "title": "Seismic Pulse in Lumo light festival Oulu 2026 2"
+   },
+   {
+    "id": "img-06f09a8c18b0",
+    "project": "CAT-0EVDD2I",
+    "title": "Seismic Pulse in Lumo light festival Oulu 2026"
+   }
+  ]
+ },
  "schema": 1,
  "summary": {
   "cards": {
    "all": {
-    "projects": 1021,
-    "rate_pct": 37.6,
-    "with_valid_card": 384
+    "projects": 1020,
+    "rate_pct": 37.5,
+    "with_valid_card": 383
    },
    "korea": {
     "projects": 296,
@@ -14874,54 +14876,54 @@
     "with_valid_card": 24
    },
    "world": {
-    "projects": 725,
-    "rate_pct": 49.7,
-    "with_valid_card": 360
+    "projects": 724,
+    "rate_pct": 49.6,
+    "with_valid_card": 359
    }
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 14,
-  "images": 2835,
+  "images": 2833,
   "low_res_rejected": 85,
   "mislinked_rejected": 71,
   "mislinked_removed": 0,
   "newly_added_valid": 0,
-  "person_rejected": 722,
+  "person_rejected": 732,
   "person_removed": 0,
   "portraits": 3,
   "previous_images": 2835,
-  "rechecked_kept": 2,
+  "rechecked_kept": 0,
   "relevance_verified": 2833,
-  "removed_total": 0
+  "removed_total": 2
  },
  "totals": {
   "by_kind": {
    "architecture_context": 450,
    "event_documentation": 14,
    "project_installation": 59,
-   "project_media": 2306,
+   "project_media": 2304,
    "technical_documentation": 6
   },
   "by_provider": {
-   "commons": 2821,
+   "commons": 2819,
    "editor": 4,
    "openverse": 10
   },
   "by_role": {
-   "card": 199,
+   "card": 198,
    "context": 414,
    "featured": 194,
-   "gallery": 2018,
+   "gallery": 2017,
    "hero": 10
   },
   "by_tier": {
    "1": 61,
    "2": 413,
-   "3": 1862,
+   "3": 1860,
    "4": 47,
    "5": 452
   },
-  "images": 2835,
+  "images": 2833,
   "portraits": 3
  }
 }

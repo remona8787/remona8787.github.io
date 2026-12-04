@@ -1,6 +1,6 @@
 {
  "about": "Seoul cultural events (OA-15486 culturalEventInfo): without SEOUL_OPEN_DATA_KEY one probe with the sample key (reachability and the live field names; never published). Every event with its relevance decision; the relevant ones linked to a project (name within 300 m) or listed as place candidates. Keys never appear.",
- "at": "2026-12-04T07:58:16.398Z",
+ "at": "2026-12-04T14:08:37.953Z",
  "counts": {
   "merged": 0,
   "new_candidates": 0,
@@ -54,6 +54,38 @@
    "time_text": "금요일 19:30, 토·일요일 15:00",
    "title": "앰비규어스댄스컴퍼니 [세 개의 심장]",
    "url": "https://www.instagram.com/amdaco/"
+  },
+  {
+   "category": "콘서트",
+   "coords_swapped": false,
+   "date_text": "2027-01-21~2027-01-21",
+   "decision": {
+    "reasons": [
+     "no_media_term"
+    ],
+    "relevant": false,
+    "terms": []
+   },
+   "district": "마포구",
+   "end": "2027-01-21",
+   "fee": "R석 35,000원, S석 25,000원",
+   "id": "SEV-136MYSK",
+   "is_free": false,
+   "kind": "event",
+   "lat": 37.54987259578174,
+   "lng": 126.9455874749264,
+   "org": "마포문화재단",
+   "place": "마포아트센터 아트홀맥",
+   "player": null,
+   "probe": true,
+   "program": null,
+   "start": "2027-01-21",
+   "status": "upcoming",
+   "target": "8세이상 관람가능(미취학아동입장불가)",
+   "theme": "기타",
+   "time_text": "(목) 19:30",
+   "title": "[마포문화재단] 2027 마포문화재단 신년음악회",
+   "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2736&page=1"
   },
   {
    "category": "교육/체험",
@@ -150,38 +182,6 @@
    "time_text": "12.30.(수) 19:00 / 12.31.(목) 14:00, 19:00",
    "title": "귀를 기울이면 필름 콘서트",
    "url": "https://whisperoftheheart-filmconcert.com/kr/"
-  },
-  {
-   "category": "콘서트",
-   "coords_swapped": false,
-   "date_text": "2026-12-30~2026-12-30",
-   "decision": {
-    "reasons": [
-     "no_media_term"
-    ],
-    "relevant": false,
-    "terms": []
-   },
-   "district": "성동구",
-   "end": "2026-12-30",
-   "fee": "전석3만원 (성동구민 1만5천원)",
-   "id": "SEV-1CHSHRZ",
-   "is_free": false,
-   "kind": "event",
-   "lat": 37.5593072327953,
-   "lng": 127.036006376334,
-   "org": "성동문화재단",
-   "place": "소월아트홀",
-   "player": null,
-   "probe": true,
-   "program": "한 해의 끝을 따뜻하게 물들일 특별한 송년공연! 한 해를 마무리하는 연말, 2026 성동 송년공연이 소월아트홀에서 여러분을 기다립니다. 음악이 전하는 감동과 즐거움 속에서 지난 한 해를 돌아보고, 서로에게 따뜻한 위로와 감사의 마음을 나누는 시간! 가족·연인·친구와 함께 소중한 추억을 만들며 한 해의 마지막을 아름답게 장식해 보세요.",
-   "start": "2026-12-30",
-   "status": "upcoming",
-   "target": "누구나",
-   "theme": "기타",
-   "time_text": "19:30",
-   "title": "[성동문화재단] 2026 송년 콘서트 [고마웠어, 올해도!]",
-   "url": "https://www.sdfac.or.kr/kor/sdfac/performance/plan_view.do?p_idx=1707"
   }
  ],
  "fields": [
@@ -216,11 +216,11 @@
   "code": "INFO-000",
   "message": "정상 처리되었습니다",
   "rows": 5,
-  "total": 19800
+  "total": 19825
  },
  "schema": 1,
  "status": {
-  "duration_ms": 1632,
+  "duration_ms": 1200,
   "errors": [],
   "items": 0,
   "last_success": null,
