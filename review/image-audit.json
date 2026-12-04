@@ -1,71 +1,10 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 12,
-  "examples": [
-   {
-    "id": "img-fced5a6fd740",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (3)"
-   },
-   {
-    "id": "img-11d9cd484e83",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (4)"
-   },
-   {
-    "id": "img-00b4b375ba34",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (1)"
-   },
-   {
-    "id": "img-5e9b55831989",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (2)"
-   },
-   {
-    "id": "img-8862ab6e8c5e",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (5)"
-   },
-   {
-    "id": "img-8a048b16e3d0",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (6)"
-   },
-   {
-    "id": "img-68bce62e87ba",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (9)"
-   },
-   {
-    "id": "img-1798afaae56a",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (7)"
-   },
-   {
-    "id": "img-67f1784f0659",
-    "project": "Q12522664",
-    "title": "Tumbilotohe in UNG 4 (8)"
-   },
-   {
-    "id": "img-25810e3b6578",
-    "project": "Q12522664",
-    "title": "Tumbilotohe-Tradisi Masyarakat Gorontalo2"
-   },
-   {
-    "id": "img-e20de6a5ea53",
-    "project": "Q12522664",
-    "title": "Alikusu Tumbilo Tohe"
-   },
-   {
-    "id": "img-fc393fc92c51",
-    "project": "Q12522664",
-    "title": "Tumbilotohe-Tradisi Masyarakat Gorontalo3"
-   }
-  ]
+  "count": 0,
+  "examples": []
  },
- "at": "2026-12-03T19:51:36.642Z",
+ "at": "2026-12-04T02:01:54.428Z",
  "cards": {
   "all": {
    "projects": 1021,
@@ -4387,7 +4326,7 @@
    "kr_region": null,
    "name": "Lumo Light Festival",
    "previous_images": 2,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -7376,7 +7315,7 @@
    "kr": false,
    "kr_region": null,
    "name": "Tumbilotohe",
-   "previous_images": 0,
+   "previous_images": 12,
    "status": "scored",
    "valid_card": true
   },
@@ -13403,7 +13342,7 @@
  "rejected": {
   "identity": 4197,
   "low_res": 85,
-  "mislinked": 70,
+  "mislinked": 71,
   "other": 1,
   "person": 722,
   "rights": 72
@@ -14094,6 +14033,14 @@
     ]
    },
    {
+    "key": "img-549ca7f34ed6",
+    "project": "Q118609706",
+    "reasons": [
+     "identity_unproven",
+     "subject:object_or_animal:statue"
+    ]
+   },
+   {
     "key": "img-aa30e7a66f48",
     "project": "Q122916102",
     "reasons": [
@@ -14283,14 +14230,6 @@
     "reasons": [
      "identity_unproven",
      "interior_unrelated_to_work"
-    ]
-   },
-   {
-    "key": "img-e60ea4108b95",
-    "project": "Q131338397",
-    "reasons": [
-     "identity_unproven",
-     "subject:object_or_animal:food"
     ]
    }
   ],
@@ -14944,15 +14883,15 @@
   "duplicates_this_run": 14,
   "images": 2835,
   "low_res_rejected": 85,
-  "mislinked_rejected": 70,
+  "mislinked_rejected": 71,
   "mislinked_removed": 0,
-  "newly_added_valid": 12,
+  "newly_added_valid": 0,
   "person_rejected": 722,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2823,
-  "rechecked_kept": 0,
-  "relevance_verified": 2835,
+  "previous_images": 2835,
+  "rechecked_kept": 2,
+  "relevance_verified": 2833,
   "removed_total": 0
  },
  "totals": {
