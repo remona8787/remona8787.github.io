@@ -165,6 +165,14 @@ test('Commons categories: aggregates, editions, blocklisted and specific categor
   assert.deepEqual(d('Category:Some festival', { subcats: 60, files: 2 }), { decision: 'aggregate', reason: 'many_subcategories_few_files' })
   assert.deepEqual(d('Category:Empty', { subcats: 0, files: 0 }), { decision: 'rejected', reason: 'empty_category' })
   assert.deepEqual(d('Category:Schlosslichtspiele Karlsruhe'), { decision: 'candidate', reason: 'specific_category' })
+  // v0.26.11: a topic named only by a plural is a collection. As a project, Light art events took its 11 events as
+  // parts, and Lumo Light Festival, reached only through it, left the site (2026-12-04). Luminothérapie (Montréal) is a
+  // programme whose installations are each published; it stays a collection so they are not folded into it.
+  assert.deepEqual(d('Category:Light art events', { subcats: 14, files: 3 }), { decision: 'aggregate', reason: 'aggregate_topic_plural' })
+  assert.deepEqual(d('Category:Projection mapping festivals'), { decision: 'aggregate', reason: 'aggregate_topic_plural' })
+  assert.deepEqual(d('Category:Luminothérapie, Montréal', { subcats: 12, files: 27 }), { decision: 'aggregate', reason: 'aggregate_programme_of_works' })
+  assert.deepEqual(d('Category:Lumo Light Festival', { subcats: 0, files: 2 }), { decision: 'candidate', reason: 'specific_category' })
+  assert.deepEqual(d('Category:Light Festival Ghent'), { decision: 'candidate', reason: 'specific_category' })
   assert.deepEqual(classifyCategory('Category:Lotte World Tower at night', { subcats: 0, files: 3 }, { mode: 'evidence' }, r), { decision: 'evidence', reason: 'evidence_root' })
   assert.equal(nightParent('Category:Lotte World Tower at night'), 'Category:Lotte World Tower')
   assert.equal(nightParent('Category:Kölner Dom bei Nacht'), 'Category:Kölner Dom')
@@ -296,13 +304,16 @@ test('relations: the record\'s own (P361, P179, P276), its events, and the editi
 })
 
 test('Commons walk (v0.26.2): a light work inside a part of a project category stays a candidate', async () => {
-  // Light art → Light art events (a candidate) → Luminothérapie, Montréal (a part: inside a candidate) → Iceberg,
-  // Atomic3 (a work of its own). Build 20261111T073737Z folded the works of the programme into it.
+  // Light art → Light art events → Luminothérapie, Montréal → Iceberg, Atomic3 (a work of its own). Build
+  // 20261111T073737Z folded the works of the programme into it. v0.26.11: Light art events and Luminothérapie are
+  // collections (aggregate_topic_plural, aggregate_programme_of_works), so the events under them are candidates of their
+  // own: Lumo Light Festival was a part of Light art events and left the site on 2026-12-04.
   const tree = {
     'Category:Light art': ['Category:Light art events'],
-    'Category:Light art events': ['Category:Luminothérapie, Montréal'],
+    'Category:Light art events': ['Category:Luminothérapie, Montréal', 'Category:Lumo Light Festival'],
     'Category:Luminothérapie, Montréal': ['Category:Iceberg, Atomic3'],
     'Category:Iceberg, Atomic3': [],
+    'Category:Lumo Light Festival': [],
   }
   const page = (t) => ({ ns: 14, title: t, categoryinfo: { size: 10, files: 8, subcats: tree[t].length } })
   const client = { json: async (url) => {
@@ -313,6 +324,8 @@ test('Commons walk (v0.26.2): a light work inside a part of a project category s
   } }
   const config = { ...cfg.categories, roots: [{ title: 'Category:Light art', mode: 'candidates', depth: 4, project_type: 'light_art' }], korea_roots: [], korea_search: [], search_terms: [] }
   const out = await discoverCategories(client, config, { korea: false })
-  assert.equal(out.categories.get('Category:Luminothérapie, Montréal').decision, 'part')
+  assert.equal(out.categories.get('Category:Light art events').decision, 'aggregate')
+  assert.equal(out.categories.get('Category:Luminothérapie, Montréal').decision, 'aggregate')
   assert.equal(out.categories.get('Category:Iceberg, Atomic3').decision, 'candidate')
+  assert.equal(out.categories.get('Category:Lumo Light Festival').decision, 'candidate')
 })

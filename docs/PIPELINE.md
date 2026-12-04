@@ -676,6 +676,12 @@ admin page builds the JSON and opens GitHub's new-file page
 2. **Categories.**
    - Add search terms or roots to `config/categories.json` (`mode: "candidates"` or `"evidence"`).
    - Add an aggregate pattern or a blocklist pattern when `review/categories.json` shows a wrong decision.
+     A category wrongly decided `candidate` takes every specific category directly inside it as a `part`
+     (`inside_project_category`), and a record found only through such a part leaves the site after three runs.
+     v0.26.11: "Light art events" was a candidate and took Lumo Light Festival (Oulu) as a part on 2026-12-04; a topic
+     named only by a plural is now an aggregate (`aggregate_topic_plural`), and Luminothérapie (Montréal), whose
+     installations are each published, stays an aggregate (`aggregate_programme_of_works`). The events that became
+     candidates through it and could not be checked are held by `hide` decisions until reviewed.
 3. **Korea.** Regions, division names, the gazetteer and TourAPI codes are in `config/korea.json`; Korean Commons
    searches and roots in `config/categories.json` (`korea_search`, `korea_roots`, `korea_allow_patterns`); TourAPI
    terms and content types in `config/pipeline.json` → `tourapi`. Check `review/korea.json` and `review/tourapi.json`

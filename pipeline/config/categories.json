@@ -239,6 +239,16 @@
    "reason": "aggregate_generic_plural"
   },
   {
+   "pattern": "^(light art|light|lighting|illumination|projection mapping|video mapping|media art|new media art) (events|festivals|exhibitions|installations|artworks|works|projects|shows)$",
+   "reason": "aggregate_topic_plural",
+   "note": "v0.26.11: a topic named only by a plural (Light art events) is a collection of separate works and events, never one project. As a project, Light art events made its 11 subcategories parts of it, and Lumo Light Festival (Oulu), reached only through it in three runs, left the site (2026-12-04)."
+  },
+  {
+   "pattern": "^luminoth[ée]rapie, montr[ée]al$",
+   "reason": "aggregate_programme_of_works",
+   "note": "v0.26.11: Luminothérapie is the winter programme of the Quartier des spectacles in Montréal; each of its installations is its own light work and is published as such (11 of them). As a project it would make them parts of it."
+  },
+  {
    "pattern": "\\b(stubs?|templates?|maintenance|uncategorized|to be checked|needing|unidentified|categories)\\b",
    "reason": "maintenance_category"
   }
