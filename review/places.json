@@ -1,6 +1,6 @@
 {
  "about": "Country and location recovery (lib/places.mjs): projects whose only eligibility failures were a missing country or location, the evidence found (parent categories and their items, the category name, file geotags inside country borders, the item coordinates; the Wikipedia language as weak corroboration only) and the decision. Conflicting evidence leaves a project excluded.",
- "at": "2026-12-04T14:08:37.953Z",
+ "at": "2026-12-04T15:23:59.120Z",
  "decisions": [
   {
    "before": {
@@ -417,114 +417,6 @@
    "rule": "file_geotags",
    "votes": {
     "GB": [
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Éclats de verre",
-   "city": "Montreal",
-   "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:December 2011 in Montreal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Installation art in Montreal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Night in Montreal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "item": "Q3390750",
-      "via": "Q16"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 5
-      },
-      "files": 5
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Éclats de verre (6711192699).jpg",
-     "lat": 45.515577,
-     "lng": -73.559793
-    },
-    "countries": {
-     "CA": 5
-    },
-    "n": 5
-   },
-   "id": "CAT-006YK0N",
-   "located_after": true,
-   "name": "Éclats de verre",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
      "file_geotags"
     ]
    }
@@ -1623,6 +1515,76 @@
   },
   {
    "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Tumbilotohe at Universitas Negeri Gorontalo",
+   "center": {
+    "file": "Tumbilotohe in UNG 4 (3).jpg",
+    "lat": 0.555128,
+    "lng": 123.135678
+   },
+   "corroborated": false,
+   "country": "ID",
+   "evidence": [
+    {
+     "country": "ID",
+     "detail": {
+      "item": "Q12522664",
+      "via": "Q252"
+     },
+     "kind": "parent_item",
+     "strength": "strong"
+    },
+    {
+     "country": "ID",
+     "detail": {
+      "item": "Q7603606",
+      "via": "Q252"
+     },
+     "kind": "parent_item",
+     "strength": "strong"
+    },
+    {
+     "country": "ID",
+     "detail": {
+      "countries": {
+       "ID": 9
+      },
+      "files": 9
+     },
+     "kind": "file_geotags",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": {
+     "file": "Tumbilotohe in UNG 4 (3).jpg",
+     "lat": 0.555128,
+     "lng": 123.135678
+    },
+    "countries": {
+     "ID": 9
+    },
+    "n": 9
+   },
+   "id": "CAT-07T3SQG",
+   "located_after": true,
+   "name": "Tumbilotohe at Universitas Negeri Gorontalo",
+   "outcome": "recovered",
+   "qid": null,
+   "reason": null,
+   "rule": "parent_item",
+   "votes": {
+    "ID": [
+     "parent_item",
+     "parent_item",
+     "file_geotags"
+    ]
+   }
+  },
+  {
+   "before": {
     "country": "DE",
     "located": false
    },
@@ -1766,46 +1728,6 @@
     "country": null,
     "located": false
    },
-   "category": "Category:Wickerman Event 2014 in Wola Sękowa",
-   "corroborated": false,
-   "country": "PL",
-   "evidence": [
-    {
-     "city": null,
-     "country": "PL",
-     "detail": {
-      "category": "Category:June 2014 in Poland",
-      "matched": [
-       "Poland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "CAT-09K766V",
-   "located_after": false,
-   "name": "Wickerman Event 2014 in Wola Sękowa",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "PL": [
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
    "category": "Category:Illuminated floors",
    "corroborated": false,
    "country": null,
@@ -1822,65 +1744,6 @@
    "reason": null,
    "rule": null,
    "votes": {}
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Entre les rangs",
-   "city": "Montreal",
-   "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 9
-      },
-      "files": 9
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Kanva, en collaboration avec Udo Design, Côté Jardin, Patrick Watson, Boris Dempsey et Pierre Fournier, Entre les rangs, 2013 (11678142895).jpg",
-     "lat": 45.507835,
-     "lng": -73.567779
-    },
-    "countries": {
-     "CA": 9
-    },
-    "n": 9
-   },
-   "id": "CAT-09ZDYWO",
-   "located_after": true,
-   "name": "Entre les rangs",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "file_geotags"
-    ]
-   }
   },
   {
    "before": {
@@ -2365,46 +2228,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Wickerman Event 2013 in Wola Sękowa",
-   "corroborated": false,
-   "country": "PL",
-   "evidence": [
-    {
-     "city": null,
-     "country": "PL",
-     "detail": {
-      "category": "Category:June 2013 in Poland",
-      "matched": [
-       "Poland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "CAT-0DBL7XQ",
-   "located_after": false,
-   "name": "Wickerman Event 2013 in Wola Sękowa",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "PL": [
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "DE",
     "located": false
    },
@@ -2690,108 +2513,6 @@
    "votes": {
     "DE": [
      "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Prismatica",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Installation art of Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Installation art of the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "IS",
-     "detail": {
-      "category": "Category:Lumina Festival (Providence, Rhode Island)",
-      "matched": [
-       "Ísland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 11,
-       "US": 1
-      },
-      "files": 12
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Raw Design, Prismatica, 2014 (15917436998).jpg",
-     "lat": 45.507519,
-     "lng": -73.567178
-    },
-    "countries": {
-     "CA": 11,
-     "US": 1
-    },
-    "n": 12
-   },
-   "id": "CAT-0G5UVXM",
-   "name": "Prismatica",
-   "outcome": "conflict",
-   "qid": null,
-   "reason": "strong evidence names CA and IS and US",
-   "rule": null,
-   "votes": {
-    "CA": [
-     "parent_category",
-     "parent_category",
-     "file_geotags"
-    ],
-    "IS": [
-     "parent_category"
-    ],
-    "US": [
-     "parent_category"
     ]
    }
   },
@@ -3120,6 +2841,28 @@
      "file_geotags"
     ]
    }
+  },
+  {
+   "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Diwali in Jainism",
+   "corroborated": false,
+   "country": null,
+   "evidence": [],
+   "geotags": {
+    "center": null,
+    "countries": {},
+    "n": 0
+   },
+   "id": "CAT-0ICEA6T",
+   "name": "Diwali in Jainism",
+   "outcome": "no_evidence",
+   "qid": null,
+   "reason": null,
+   "rule": null,
+   "votes": {}
   },
   {
    "before": {
@@ -3462,78 +3205,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Sphères polaires, Luminothérapie, Montréal",
-   "city": "Montreal",
-   "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Sphères polaires, Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 26
-      },
-      "files": 26
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Montréal, Place des festivals lors de la nuit blanche, 26 février 2010 (5485694527).jpg",
-     "lat": 45.507595,
-     "lng": -73.567746
-    },
-    "countries": {
-     "CA": 26
-    },
-    "n": 26
-   },
-   "id": "CAT-0JXFXA2",
-   "located_after": true,
-   "name": "Sphères polaires, Luminothérapie, Montréal",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "category_name",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "IT",
     "located": false
    },
@@ -3754,6 +3425,69 @@
      "parent_category",
      "parent_category",
      "category_name"
+    ]
+   }
+  },
+  {
+   "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Diwali food",
+   "center": {
+    "file": "Diwali offering to God in Tamil Nadu (50640).jpg",
+    "lat": 10.800497,
+    "lng": 78.760161
+   },
+   "corroborated": false,
+   "country": "IN",
+   "evidence": [
+    {
+     "city": null,
+     "country": "IN",
+     "detail": {
+      "category": "Category:Food for special occasions in India",
+      "matched": [
+       "India"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "country": "IN",
+     "detail": {
+      "countries": {
+       "IN": 4
+      },
+      "files": 4
+     },
+     "kind": "file_geotags",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": {
+     "file": "Diwali offering to God in Tamil Nadu (50640).jpg",
+     "lat": 10.800497,
+     "lng": 78.760161
+    },
+    "countries": {
+     "IN": 4
+    },
+    "n": 4
+   },
+   "id": "CAT-0KRUXCB",
+   "located_after": true,
+   "name": "Diwali food",
+   "outcome": "recovered",
+   "qid": null,
+   "reason": null,
+   "rule": "parent_category",
+   "votes": {
+    "IN": [
+     "parent_category",
+     "file_geotags"
     ]
    }
   },
@@ -4142,59 +3876,24 @@
     "country": null,
     "located": false
    },
-   "category": "Category:Nuage de givre",
-   "city": "Montreal",
+   "category": "Category:Diwali traditions",
    "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 7
-      },
-      "files": 7
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
+   "country": null,
+   "evidence": [],
    "geotags": {
-    "center": {
-     "file": "Nuage de givre (6664502921).jpg",
-     "lat": 45.507275,
-     "lng": -73.567403
-    },
+    "center": null,
     "countries": {
-     "CA": 7
+     "IN": 1
     },
-    "n": 7
+    "n": 1
    },
-   "id": "CAT-0NIEF25",
-   "located_after": true,
-   "name": "Nuage de givre",
-   "outcome": "recovered",
+   "id": "CAT-0NQC0LM",
+   "name": "Diwali traditions",
+   "outcome": "no_evidence",
    "qid": null,
    "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "file_geotags"
-    ]
-   }
+   "rule": null,
+   "votes": {}
   },
   {
    "before": {
@@ -4744,43 +4443,6 @@
    "votes": {
     "DE": [
      "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Lumagica",
-   "corroborated": false,
-   "country": "AT",
-   "evidence": [
-    {
-     "country": "AT",
-     "detail": {
-      "item": "Q123385186",
-      "via": "Q40"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "CAT-0RJL05O",
-   "located_after": false,
-   "name": "Lumagica",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "AT": [
      "parent_item"
     ]
    }
@@ -5987,6 +5649,28 @@
   },
   {
    "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Diwali-linked holidays",
+   "corroborated": false,
+   "country": null,
+   "evidence": [],
+   "geotags": {
+    "center": null,
+    "countries": {},
+    "n": 0
+   },
+   "id": "CAT-11JZOSI",
+   "name": "Diwali-linked holidays",
+   "outcome": "no_evidence",
+   "qid": null,
+   "reason": null,
+   "rule": null,
+   "votes": {}
+  },
+  {
+   "before": {
     "country": "FR",
     "located": false
    },
@@ -6534,28 +6218,6 @@
      "parent_category"
     ]
    }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Light art events",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "CAT-16TXOFB",
-   "name": "Light art events",
-   "outcome": "no_evidence",
-   "qid": null,
-   "reason": null,
-   "rule": null,
-   "votes": {}
   },
   {
    "before": {
@@ -7672,80 +7334,6 @@
      "parent_category",
      "parent_category",
      "category_name",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:LOOP",
-   "city": "Montreal",
-   "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:December 2016 in Montreal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "AR": 1,
-       "CA": 7
-      },
-      "files": 8
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Loop, Ekumen, 2016 (31451543200).jpg",
-     "lat": 45.50764,
-     "lng": -73.567457
-    },
-    "countries": {
-     "AR": 1,
-     "CA": 7
-    },
-    "n": 8
-   },
-   "id": "CAT-1BSJHZ3",
-   "located_after": true,
-   "name": "LOOP",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "parent_category",
      "file_geotags"
     ]
    }
@@ -9046,6 +8634,58 @@
   },
   {
    "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Diwali retail",
+   "center": {
+    "file": "Deepavali festival in RR Nagar, Bangalore (2025) 07.jpg",
+    "lat": 12.917259,
+    "lng": 77.520678
+   },
+   "corroborated": false,
+   "country": "IN",
+   "evidence": [
+    {
+     "country": "IN",
+     "detail": {
+      "countries": {
+       "CA": 1,
+       "IN": 11
+      },
+      "files": 12
+     },
+     "kind": "file_geotags",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": {
+     "file": "Deepavali festival in RR Nagar, Bangalore (2025) 07.jpg",
+     "lat": 12.917259,
+     "lng": 77.520678
+    },
+    "countries": {
+     "CA": 1,
+     "IN": 11
+    },
+    "n": 12
+   },
+   "id": "CAT-1JK1ATG",
+   "located_after": true,
+   "name": "Diwali retail",
+   "outcome": "recovered",
+   "qid": null,
+   "reason": null,
+   "rule": "file_geotags",
+   "votes": {
+    "IN": [
+     "file_geotags"
+    ]
+   }
+  },
+  {
+   "before": {
     "country": "FR",
     "located": false
    },
@@ -9521,6 +9161,47 @@
   },
   {
    "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Christmas luminaries",
+   "corroborated": false,
+   "country": "US",
+   "evidence": [
+    {
+     "country": "US",
+     "detail": {
+      "countries": {
+       "US": 4
+      },
+      "files": 4
+     },
+     "kind": "file_geotags",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": null,
+    "countries": {
+     "US": 4
+    },
+    "n": 4
+   },
+   "id": "CAT-1L4NSLS",
+   "located_after": false,
+   "name": "Christmas luminaries",
+   "outcome": "recovered",
+   "qid": null,
+   "reason": null,
+   "rule": "file_geotags",
+   "votes": {
+    "US": [
+     "file_geotags"
+    ]
+   }
+  },
+  {
+   "before": {
     "country": "FR",
     "located": false
    },
@@ -9872,57 +9553,38 @@
     "country": null,
     "located": false
    },
-   "category": "Category:Iceberg, Atomic3",
-   "city": "Montreal",
+   "category": "Category:Diwali in art",
    "corroborated": false,
-   "country": "CA",
+   "country": "IN",
    "evidence": [
     {
-     "city": "Montreal",
-     "country": "CA",
+     "city": null,
+     "country": "IN",
      "detail": {
-      "category": "Category:Luminothérapie, Montréal",
+      "category": "Category:Festivals of India in art",
       "matched": [
-       "Montreal"
+       "India"
       ]
      },
      "kind": "parent_category",
      "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 16
-      },
-      "files": 16
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
     }
    ],
    "geotags": {
-    "center": {
-     "file": "Iceberg, Place des Arts (8395050489).jpg",
-     "lat": 45.507414,
-     "lng": -73.565998
-    },
-    "countries": {
-     "CA": 16
-    },
-    "n": 16
+    "center": null,
+    "countries": {},
+    "n": 0
    },
-   "id": "CAT-1M413NK",
-   "located_after": true,
-   "name": "Iceberg, Atomic3",
+   "id": "CAT-1M9YGPH",
+   "located_after": false,
+   "name": "Diwali in art",
    "outcome": "recovered",
    "qid": null,
    "reason": null,
    "rule": "parent_category",
    "votes": {
-    "CA": [
-     "parent_category",
-     "file_geotags"
+    "IN": [
+     "parent_category"
     ]
    }
   },
@@ -10180,78 +9842,6 @@
    "votes": {
     "GB": [
      "parent_category",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Impulsion/Impulse, Luminothérapie, Montréal",
-   "city": "Montreal",
-   "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Impulsion/Impulse, Luminothérapie, Montréal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 7
-      },
-      "files": 7
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Impulsion, Lateral Office, CS Design et EGP Group, 2015 (23545316954).jpg",
-     "lat": 45.50764,
-     "lng": -73.567457
-    },
-    "countries": {
-     "CA": 7
-    },
-    "n": 7
-   },
-   "id": "CAT-1OC4PEX",
-   "located_after": true,
-   "name": "Impulsion/Impulse, Luminothérapie, Montréal",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "category_name",
      "file_geotags"
     ]
    }
@@ -14039,32 +13629,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Luminaries",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "CA": 1,
-     "DE": 1,
-     "US": 1
-    },
-    "n": 3
-   },
-   "id": "Q17051001",
-   "name": "luminaria",
-   "outcome": "conflict",
-   "qid": "Q17051001",
-   "reason": "geotags in several countries: {\"DE\":1,\"CA\":1,\"US\":1}",
-   "rule": null,
-   "votes": {}
-  },
-  {
-   "before": {
     "country": "DE",
     "located": false
    },
@@ -14137,6 +13701,121 @@
      "parent_category",
      "parent_category",
      "parent_item"
+    ]
+   }
+  },
+  {
+   "before": {
+    "country": "FI",
+    "located": false
+   },
+   "category": "Category:Lux Helsinki",
+   "corroborated": false,
+   "country": null,
+   "duplicate_of": "REG-FI-0001",
+   "evidence": [
+    {
+     "city": null,
+     "country": "FI",
+     "detail": {
+      "category": "Category:2009 establishments in Finland",
+      "matched": [
+       "Finland"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": "Helsinki",
+     "country": "FI",
+     "detail": {
+      "category": "Category:Events in Helsinki",
+      "matched": [
+       "Helsinki"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "FI",
+     "detail": {
+      "category": "Category:Festivals of lights in Finland",
+      "matched": [
+       "Finland"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": "Helsinki",
+     "country": "FI",
+     "detail": {
+      "category": "Category:Lights in Helsinki",
+      "matched": [
+       "Helsinki"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": "Helsinki",
+     "country": "FI",
+     "detail": {
+      "category": "Category:Structures in Helsinki at night",
+      "matched": [
+       "Helsinki"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "country": "FI",
+     "detail": {
+      "item": "Q17143958",
+      "via": "Q33"
+     },
+     "kind": "parent_item",
+     "strength": "strong"
+    },
+    {
+     "city": "Helsinki",
+     "country": "FI",
+     "detail": {
+      "category": "Category:Lux Helsinki",
+      "matched": [
+       "Helsinki"
+      ]
+     },
+     "kind": "category_name",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": null,
+    "countries": {},
+    "n": 0
+   },
+   "id": "Q17143958",
+   "name": "Lux Helsinki",
+   "outcome": "duplicate_of_project",
+   "qid": "Q17143958",
+   "reason": "same name and country as REG-FI-0001",
+   "rule": "parent_category",
+   "votes": {
+    "FI": [
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_item",
+     "category_name"
     ]
    }
   },
@@ -14475,6 +14154,91 @@
      "parent_category",
      "parent_category",
      "category_name"
+    ]
+   }
+  },
+  {
+   "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Lichtjesroute (Eindhoven)",
+   "city": "Eindhoven",
+   "corroborated": false,
+   "country": "NL",
+   "evidence": [
+    {
+     "city": "Eindhoven",
+     "country": "NL",
+     "detail": {
+      "category": "Category:Events in Eindhoven",
+      "matched": [
+       "Eindhoven"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": "Eindhoven",
+     "country": "NL",
+     "detail": {
+      "category": "Category:Night in Eindhoven",
+      "matched": [
+       "Eindhoven"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": "Eindhoven",
+     "country": "NL",
+     "detail": {
+      "category": "Category:Lichtjesroute (Eindhoven)",
+      "matched": [
+       "Eindhoven"
+      ]
+     },
+     "kind": "category_name",
+     "strength": "strong"
+    },
+    {
+     "country": "NL",
+     "detail": {
+      "countries": {
+       "NL": 2
+      },
+      "files": 2
+     },
+     "kind": "file_geotags",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": {
+     "file": "Lichtjesroute Frits Philips honderd.jpg",
+     "lat": 51.467189,
+     "lng": 5.47514
+    },
+    "countries": {
+     "NL": 2
+    },
+    "n": 2
+   },
+   "id": "Q4948958",
+   "located_after": true,
+   "name": "Lichtjesroute",
+   "outcome": "recovered",
+   "qid": "Q4948958",
+   "reason": null,
+   "rule": "parent_category",
+   "votes": {
+    "NL": [
+     "parent_category",
+     "parent_category",
+     "category_name",
+     "file_geotags"
     ]
    }
   },
@@ -15150,6 +14914,86 @@
   },
   {
    "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Lightart Biennale Austria 2010",
+   "city": "Linz",
+   "corroborated": false,
+   "country": "AT",
+   "evidence": [
+    {
+     "city": "Linz",
+     "country": "AT",
+     "detail": {
+      "category": "Category:2010 events in Linz",
+      "matched": [
+       "Linz"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": "Vienna",
+     "country": "AT",
+     "detail": {
+      "category": "Category:2010 events in Vienna",
+      "matched": [
+       "Vienna"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "AT",
+     "detail": {
+      "category": "Category:September 2010 events in Austria",
+      "matched": [
+       "Austria"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "AT",
+     "detail": {
+      "category": "Category:Lightart Biennale Austria 2010",
+      "matched": [
+       "Austria"
+      ]
+     },
+     "kind": "category_name",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": null,
+    "countries": {},
+    "n": 0
+   },
+   "id": "Q857662",
+   "located_after": true,
+   "name": "Light Art Biennale Austria 2010",
+   "outcome": "recovered",
+   "qid": "Q857662",
+   "reason": null,
+   "rule": "parent_category",
+   "votes": {
+    "AT": [
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "category_name"
+    ]
+   }
+  },
+  {
+   "before": {
     "country": "NL",
     "located": false
    },
@@ -15424,18 +15268,18 @@
  "stats": {
   "aggregate_name": 23,
   "by_rule": {
-   "file_geotags": 16,
-   "parent_category": 99,
+   "file_geotags": 18,
+   "parent_category": 94,
    "parent_item": 23
   },
-  "candidates": 302,
+  "candidates": 300,
   "capped": 0,
-  "conflict": 17,
-  "duplicate_of_project": 1,
-  "geotag_requests": 0,
-  "no_evidence": 95,
+  "conflict": 15,
+  "duplicate_of_project": 2,
+  "geotag_requests": 11,
+  "no_evidence": 97,
   "part_of_project": 28,
-  "recovered": 138,
+  "recovered": 135,
   "region_candidates": 2
  }
 }
