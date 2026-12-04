@@ -1,6 +1,6 @@
 {
  "about": "Country and location recovery (lib/places.mjs): projects whose only eligibility failures were a missing country or location, the evidence found (parent categories and their items, the category name, file geotags inside country borders, the item coordinates; the Wikipedia language as weak corroboration only) and the decision. Conflicting evidence leaves a project excluded.",
- "at": "2026-12-04T15:23:59.120Z",
+ "at": "2026-12-04T15:37:32.575Z",
  "decisions": [
   {
    "before": {
@@ -1515,76 +1515,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Tumbilotohe at Universitas Negeri Gorontalo",
-   "center": {
-    "file": "Tumbilotohe in UNG 4 (3).jpg",
-    "lat": 0.555128,
-    "lng": 123.135678
-   },
-   "corroborated": false,
-   "country": "ID",
-   "evidence": [
-    {
-     "country": "ID",
-     "detail": {
-      "item": "Q12522664",
-      "via": "Q252"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "ID",
-     "detail": {
-      "item": "Q7603606",
-      "via": "Q252"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "ID",
-     "detail": {
-      "countries": {
-       "ID": 9
-      },
-      "files": 9
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Tumbilotohe in UNG 4 (3).jpg",
-     "lat": 0.555128,
-     "lng": 123.135678
-    },
-    "countries": {
-     "ID": 9
-    },
-    "n": 9
-   },
-   "id": "CAT-07T3SQG",
-   "located_after": true,
-   "name": "Tumbilotohe at Universitas Negeri Gorontalo",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "ID": [
-     "parent_item",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "DE",
     "located": false
    },
@@ -2844,28 +2774,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Diwali in Jainism",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "CAT-0ICEA6T",
-   "name": "Diwali in Jainism",
-   "outcome": "no_evidence",
-   "qid": null,
-   "reason": null,
-   "rule": null,
-   "votes": {}
-  },
-  {
-   "before": {
     "country": "NL",
     "located": false
    },
@@ -3433,69 +3341,6 @@
     "country": null,
     "located": false
    },
-   "category": "Category:Diwali food",
-   "center": {
-    "file": "Diwali offering to God in Tamil Nadu (50640).jpg",
-    "lat": 10.800497,
-    "lng": 78.760161
-   },
-   "corroborated": false,
-   "country": "IN",
-   "evidence": [
-    {
-     "city": null,
-     "country": "IN",
-     "detail": {
-      "category": "Category:Food for special occasions in India",
-      "matched": [
-       "India"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "IN",
-     "detail": {
-      "countries": {
-       "IN": 4
-      },
-      "files": 4
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Diwali offering to God in Tamil Nadu (50640).jpg",
-     "lat": 10.800497,
-     "lng": 78.760161
-    },
-    "countries": {
-     "IN": 4
-    },
-    "n": 4
-   },
-   "id": "CAT-0KRUXCB",
-   "located_after": true,
-   "name": "Diwali food",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "IN": [
-     "parent_category",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
    "category": "Category:Mediafacade of Rostov Arena",
    "corroborated": false,
    "country": "RU",
@@ -3870,30 +3715,6 @@
      "parent_category"
     ]
    }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Diwali traditions",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "IN": 1
-    },
-    "n": 1
-   },
-   "id": "CAT-0NQC0LM",
-   "name": "Diwali traditions",
-   "outcome": "no_evidence",
-   "qid": null,
-   "reason": null,
-   "rule": null,
-   "votes": {}
   },
   {
    "before": {
@@ -4443,6 +4264,43 @@
    "votes": {
     "DE": [
      "parent_category",
+     "parent_item"
+    ]
+   }
+  },
+  {
+   "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Lumagica",
+   "corroborated": false,
+   "country": "AT",
+   "evidence": [
+    {
+     "country": "AT",
+     "detail": {
+      "item": "Q123385186",
+      "via": "Q40"
+     },
+     "kind": "parent_item",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": null,
+    "countries": {},
+    "n": 0
+   },
+   "id": "CAT-0RJL05O",
+   "located_after": false,
+   "name": "Lumagica",
+   "outcome": "recovered",
+   "qid": null,
+   "reason": null,
+   "rule": "parent_item",
+   "votes": {
+    "AT": [
      "parent_item"
     ]
    }
@@ -5646,28 +5504,6 @@
      "file_geotags"
     ]
    }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Diwali-linked holidays",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "CAT-11JZOSI",
-   "name": "Diwali-linked holidays",
-   "outcome": "no_evidence",
-   "qid": null,
-   "reason": null,
-   "rule": null,
-   "votes": {}
   },
   {
    "before": {
@@ -8634,58 +8470,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Diwali retail",
-   "center": {
-    "file": "Deepavali festival in RR Nagar, Bangalore (2025) 07.jpg",
-    "lat": 12.917259,
-    "lng": 77.520678
-   },
-   "corroborated": false,
-   "country": "IN",
-   "evidence": [
-    {
-     "country": "IN",
-     "detail": {
-      "countries": {
-       "CA": 1,
-       "IN": 11
-      },
-      "files": 12
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Deepavali festival in RR Nagar, Bangalore (2025) 07.jpg",
-     "lat": 12.917259,
-     "lng": 77.520678
-    },
-    "countries": {
-     "CA": 1,
-     "IN": 11
-    },
-    "n": 12
-   },
-   "id": "CAT-1JK1ATG",
-   "located_after": true,
-   "name": "Diwali retail",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "file_geotags",
-   "votes": {
-    "IN": [
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "FR",
     "located": false
    },
@@ -9161,47 +8945,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Christmas luminaries",
-   "corroborated": false,
-   "country": "US",
-   "evidence": [
-    {
-     "country": "US",
-     "detail": {
-      "countries": {
-       "US": 4
-      },
-      "files": 4
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "US": 4
-    },
-    "n": 4
-   },
-   "id": "CAT-1L4NSLS",
-   "located_after": false,
-   "name": "Christmas luminaries",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "file_geotags",
-   "votes": {
-    "US": [
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "FR",
     "located": false
    },
@@ -9544,46 +9287,6 @@
    "votes": {
     "FR": [
      "parent_category",
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Diwali in art",
-   "corroborated": false,
-   "country": "IN",
-   "evidence": [
-    {
-     "city": null,
-     "country": "IN",
-     "detail": {
-      "category": "Category:Festivals of India in art",
-      "matched": [
-       "India"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "CAT-1M9YGPH",
-   "located_after": false,
-   "name": "Diwali in art",
-   "outcome": "recovered",
-   "qid": null,
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "IN": [
      "parent_category"
     ]
    }
@@ -13629,6 +13332,32 @@
   },
   {
    "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Luminaries",
+   "corroborated": false,
+   "country": null,
+   "evidence": [],
+   "geotags": {
+    "center": null,
+    "countries": {
+     "CA": 1,
+     "DE": 1,
+     "US": 1
+    },
+    "n": 3
+   },
+   "id": "Q17051001",
+   "name": "luminaria",
+   "outcome": "conflict",
+   "qid": "Q17051001",
+   "reason": "geotags in several countries: {\"DE\":1,\"CA\":1,\"US\":1}",
+   "rule": null,
+   "votes": {}
+  },
+  {
+   "before": {
     "country": "DE",
     "located": false
    },
@@ -15268,18 +14997,18 @@
  "stats": {
   "aggregate_name": 23,
   "by_rule": {
-   "file_geotags": 18,
-   "parent_category": 94,
+   "file_geotags": 16,
+   "parent_category": 92,
    "parent_item": 23
   },
-  "candidates": 300,
+  "candidates": 294,
   "capped": 0,
-  "conflict": 15,
+  "conflict": 16,
   "duplicate_of_project": 2,
-  "geotag_requests": 11,
-  "no_evidence": 97,
+  "geotag_requests": 0,
+  "no_evidence": 94,
   "part_of_project": 28,
-  "recovered": 135,
+  "recovered": 131,
   "region_candidates": 2
  }
 }
