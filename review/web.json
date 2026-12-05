@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T07:53:20.919Z",
+ "at": "2026-12-05T14:03:38.939Z",
  "errors": [],
  "rules": [
   {
@@ -11,8 +11,29 @@
    "errors": 0,
    "fetched": 0,
    "kept": 0,
-   "key": "gdelt:GDELT pt · media facade",
+   "key": "gdelt:GDELT zh · media facade",
    "kind": "gdelt",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
+  },
+  {
+   "key": "gdelt:GDELT tr · media facade",
+   "reason": "backoff",
+   "status": "skipped",
+   "until": "2026-12-05T15:59:26.119Z"
+  },
+  {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 49
+   },
+   "errors": 0,
+   "fetched": 50,
+   "kept": 1,
+   "key": "rss:Dezeen",
+   "kind": "rss",
    "not_modified": false,
    "reason": null,
    "status": "success"
@@ -21,52 +42,76 @@
    "dropped": {
     "duplicate_url": 0,
     "invalid": 0,
-    "prefilter": 0
+    "prefilter": 9
    },
    "errors": 0,
-   "fetched": 1,
+   "fetched": 10,
    "kept": 1,
-   "key": "gdelt:GDELT ru · media facade",
-   "kind": "gdelt",
+   "key": "rss:designboom",
+   "kind": "rss",
    "not_modified": false,
    "reason": null,
    "status": "success"
   },
   {
-   "key": "rss:Dezeen",
-   "next_run_at": "2026-12-05T09:06:47.174Z",
-   "reason": "not_due",
-   "status": "skipped"
-  },
-  {
-   "key": "rss:designboom",
-   "next_run_at": "2026-12-05T09:06:47.947Z",
-   "reason": "not_due",
-   "status": "skipped"
-  },
-  {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 24
+   },
+   "errors": 0,
+   "fetched": 24,
+   "kept": 0,
    "key": "rss:ArchDaily",
-   "next_run_at": "2026-12-05T09:06:48.350Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 29
+   },
+   "errors": 0,
+   "fetched": 30,
+   "kept": 1,
    "key": "rss:Archinect",
-   "next_run_at": "2026-12-05T09:06:48.587Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 1
+   },
+   "errors": 0,
+   "fetched": 1,
+   "kept": 0,
    "key": "rss:Creative Applications Network",
-   "next_run_at": "2026-12-05T09:06:48.822Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 3
+   },
+   "errors": 0,
+   "fetched": 10,
+   "kept": 7,
    "key": "rss:Media Architecture Institute",
-   "next_run_at": "2026-12-05T09:06:50.011Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
    "key": "rss:Designboom Korea",
@@ -125,12 +170,12 @@
    "status": "skipped"
   },
   {
-   "key": "gdelt:GDELT tr · media facade",
+   "key": "gdelt:GDELT pt · media facade",
    "reason": "rotation",
    "status": "skipped"
   },
   {
-   "key": "gdelt:GDELT zh · media facade",
+   "key": "gdelt:GDELT ru · media facade",
    "reason": "rotation",
    "status": "skipped"
   }
