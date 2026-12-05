@@ -220,6 +220,7 @@ export async function fetchCommonsPages(files, fetchJSON, { maxRounds = MAX_COMM
   for (let i = 0; i < unique.length; i += 50) {
     const batch = unique.slice(i, i + 50)
     let cont = {}, done = false
+    const seen = new Set(), infoDone = new Set()
     for (let round = 0; round < maxRounds; round++) {
       if (signal?.aborted) throw signal.reason instanceof Error ? signal.reason : Error('aborted')
       const params = commonsInfoParams(batch)
@@ -229,13 +230,22 @@ export async function fetchCommonsPages(files, fetchJSON, { maxRounds = MAX_COMM
       for (const pg of json.query.pages) {
         const key = normTitle(pg.title)
         const prev = pages.get(key) || { title: pg.title, templates: [], templatesComplete: true }
+        seen.add(key)
         if (pg.missing) prev.missing = true
-        if (pg.imageinfo) prev.imageinfo = pg.imageinfo
+        // The first imageinfo of a file is its current version. A continued response pages through the file's older
+        // versions (iicontinue, or iistart for one title): those must not replace it. Until v0.26.12 they did, and 32
+        // published images pointed at an old version (upload.wikimedia.org/…/commons/archive/…) on 2026-12-05.
+        if (pg.imageinfo && !prev.imageinfo) prev.imageinfo = pg.imageinfo
+        if (prev.imageinfo || pg.missing || pg.invalid) infoDone.add(key)
         for (const t of pg.templates || []) if (!prev.templates.includes(t.title)) prev.templates.push(t.title)
         pages.set(key, prev)
       }
       if (!json.continue) { done = true; break }
-      cont = json.continue
+      const next = { ...json.continue }
+      // Every file of the batch has its current version: the rest of the imageinfo continuation is older versions.
+      if ([...seen].every((k) => infoDone.has(k))) { delete next.iicontinue; delete next.iistart }
+      if (!Object.keys(next).some((k) => k !== 'continue')) { done = true; break }
+      cont = next
     }
     if (!done) for (const f of batch) { const pg = pages.get(f); if (pg) pg.templatesComplete = false }
   }

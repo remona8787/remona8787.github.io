@@ -56,3 +56,16 @@ test('file info: only cached records with no name to credit and no uploader fiel
   assert.equal(commonsAuthor(out.get(FILE)), 'Sergey A. Demidov')
   assert.equal(commonsAuthor(out.get('Named.jpg')), 'Elena Weisz')
 })
+
+test('file info: a cached record of an older version of the file is fetched again for the current version', async () => {
+  const OLD = 'Rotterdam kunstwerk blaak lichtproject.jpg'
+  const old = { ...fileRecord(OLD, page(OLD, { artist: 'Photographer' })), url: 'https://upload.wikimedia.org/wikipedia/commons/archive/2/2c/20170720201746%21Rotterdam_kunstwerk_blaak_lichtproject.jpg' }
+  const store = new Map([[OLD, old], ['Named.jpg', fileRecord('Named.jpg', page('Named.jpg', { artist: 'Elena Weisz' }))]])
+  const cache = { fresh: (ns, k) => store.get(k), any: (ns, k) => store.get(k), set: (ns, k, v) => store.set(k, v) }
+  const asked = []
+  const client = { json: async (url) => { const titles = new URL(url).searchParams.get('titles').split('|'); asked.push(...titles); return { query: { pages: titles.map((t) => page(t.replace(/^File:/, ''), { artist: 'Photographer' })) } } } }
+  const out = await fileInfo(client, [OLD, 'Named.jpg'], { cache })
+  assert.deepEqual(asked.map((t) => t.replace(/^File:/, '').replace(/_/g, ' ')), [OLD])
+  assert.equal(out.get(OLD).url, 'https://upload.wikimedia.org/wikipedia/commons/b/b9/x.jpg')
+  assert.equal(store.get(OLD).url, 'https://upload.wikimedia.org/wikipedia/commons/b/b9/x.jpg', 'the cache now holds the current version')
+})

@@ -167,3 +167,59 @@ test('explicit curated QIDs are queried and matched directly, before any name; h
   assert.deepEqual([m.get('SEOUL044').qid, m.get('SEOUL044').matchKind], ['Q7451660', 'exact'], 'its QID row is missing: the name match still works')
   assert.deepEqual([m.get('SEOUL001').qid, m.get('SEOUL001').matchKind], ['Q900', 'exact'], 'no valid QID: name matching')
 })
+
+// Replays 2026-12-05: 32 published images pointed at an old version of their file (…/commons/archive/…), because a
+// continued response, paging through each file's older versions, replaced the current version's imageinfo.
+const version = (file, ts) => ({ url: ts ? `https://upload.wikimedia.org/wikipedia/commons/archive/2/2c/${ts}%21${file}` : `https://upload.wikimedia.org/wikipedia/commons/2/2c/${file}`, mime: 'image/jpeg', extmetadata: { LicenseShortName: { value: 'CC BY-SA 4.0' } } })
+
+test('Commons continuation: an older version never replaces the current one; templates still merge', async () => {
+  const urls = []
+  const fetchJSON = async url => {
+    urls.push(url)
+    const p = new URL(url).searchParams
+    if (!p.has('tlcontinue')) return { continue: { iicontinue: 'Leda_02.jpg|20210424113311', tlcontinue: 'x', continue: '||' }, query: { pages: [
+      { title: 'File:Leda 02.jpg', imageinfo: [version('Leda_02.jpg')], templates: [] },
+      { title: 'File:Leda 03.jpg', imageinfo: [version('Leda_03.jpg')], templates: [] },
+    ] } }
+    return { query: { pages: [
+      { title: 'File:Leda 02.jpg', imageinfo: [version('Leda_02.jpg', '20210424113311')], templates: [{ ns: 10, title: 'Template:Delete' }] },
+      { title: 'File:Leda 03.jpg', templates: [] },
+    ] } }
+  }
+  const pages = await fetchCommonsPages(['Leda 02.jpg', 'Leda 03.jpg'], fetchJSON)
+  assert.equal(pages.get('Leda 02.jpg').imageinfo[0].url, 'https://upload.wikimedia.org/wikipedia/commons/2/2c/Leda_02.jpg')
+  assert.ok(pages.get('Leda 02.jpg').templates.includes('Template:Delete'), 'the continued templates still merge')
+  assert.equal(pages.get('Leda 02.jpg').templatesComplete, true)
+  // Every file had its current version after the first response, so the second asked for templates only.
+  assert.equal(urls.length, 2)
+  assert.equal(new URL(urls[1]).searchParams.has('iicontinue'), false)
+})
+
+test('Commons continuation: once every file has its current version, older versions are not paged through', async () => {
+  let calls = 0
+  const fetchJSON = async () => {
+    calls++
+    // One title: the API offers the next older version with iistart; the template list is complete.
+    return { continue: { iistart: '2017-07-20T20:17:46Z', continue: '||templates' }, query: { pages: [{ title: 'File:Blaak.jpg', imageinfo: [version('Blaak.jpg')], templates: [] }] } }
+  }
+  const pages = await fetchCommonsPages(['Blaak.jpg'], fetchJSON)
+  assert.equal(calls, 1)
+  assert.equal(pages.get('Blaak.jpg').imageinfo[0].url, 'https://upload.wikimedia.org/wikipedia/commons/2/2c/Blaak.jpg')
+  assert.equal(pages.get('Blaak.jpg').templatesComplete, true)
+})
+
+test('Commons continuation: a file left out of a full response gets its current version from the next one', async () => {
+  const urls = []
+  const fetchJSON = async url => {
+    urls.push(url)
+    const p = new URL(url).searchParams
+    if (!p.has('iicontinue')) return { continue: { iicontinue: 'B.jpg|20240101000000', continue: '||templates' }, query: { pages: [
+      { title: 'File:A.jpg', imageinfo: [version('A.jpg')], templates: [] }, { title: 'File:B.jpg', templates: [] },
+    ] } }
+    return { query: { pages: [{ title: 'File:A.jpg' }, { title: 'File:B.jpg', imageinfo: [version('B.jpg')] }] } }
+  }
+  const pages = await fetchCommonsPages(['A.jpg', 'B.jpg'], fetchJSON)
+  assert.equal(urls.length, 2)
+  assert.equal(pages.get('B.jpg').imageinfo[0].url, 'https://upload.wikimedia.org/wikipedia/commons/2/2c/B.jpg')
+  assert.equal(pages.get('A.jpg').imageinfo[0].url, 'https://upload.wikimedia.org/wikipedia/commons/2/2c/A.jpg')
+})

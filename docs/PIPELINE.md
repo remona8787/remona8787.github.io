@@ -497,6 +497,12 @@ Korean projects first; every image belongs to one project and is proven to show 
   candidates only.
 - Editorial: `set_image` (official or editor images with a licence or a permission note).
 
+**Current version only.** A Commons file's metadata and URL are those of its current version. A continued
+response of the metadata query pages through each file's older versions; it never replaces the current version, and
+once every file of a batch has its current version the older versions are not asked for (v0.26.12). Before that, 32
+published images pointed at an old version (`…/commons/archive/<timestamp>!<file>`, 2026-12-05); a cached record of
+an old version is fetched again.
+
 **Rights.** Commons files through `edge-functions/_shared/live-media.mjs` (licence allowlist, deletion and NoFoP
 templates, the Korean freedom-of-panorama policy, attribution). Other providers: the licence the API states (CC0,
 Public Domain Mark, CC BY, CC BY-SA; KOGL Type 1/3 from `cpyrhtDivCd`; the Unsplash and Pexels licences, hotlink only;

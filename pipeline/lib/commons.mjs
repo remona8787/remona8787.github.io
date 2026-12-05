@@ -453,6 +453,10 @@ export const commonsAuthor = (rec) => named(rec?.artist) || named(rec?.credit) |
 
 // A cached record from before the uploader was fetched, with no name to credit: fetched again for the uploader.
 const wantsUploader = (rec) => !!rec && !rec.missing && !('user' in rec) && !commonsAuthor(rec)
+// A cached record of an older version of the file (its URL under commons/archive/, cached before v0.26.12 when a
+// continued response replaced the current version): fetched again for the current version.
+export const OLD_VERSION_URL = /\/wikipedia\/commons\/(thumb\/)?archive\//
+const isOldVersion = (rec) => !!rec && !rec.missing && OLD_VERSION_URL.test(rec.url || '')
 
 /**
  * File metadata for the rights check and scoring, cached per file ('commons-files'). It uses live-media.mjs
@@ -463,7 +467,7 @@ export async function fileInfo(client, files, { cache, ttlHours = 336, thumbWidt
   const out = new Map(), want = []
   for (const f of uniq(files.map(bareFile))) {
     const hit = cache?.fresh('commons-files', f)
-    if (hit !== undefined && !wantsUploader(hit)) out.set(f, hit); else want.push(f)
+    if (hit !== undefined && !wantsUploader(hit) && !isOldVersion(hit)) out.set(f, hit); else want.push(f)
   }
   if (!want.length) return out
   const fetchJSON = (url) => {
