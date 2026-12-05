@@ -2,7 +2,7 @@
 // 5,000 projects), the home picks (never a daytime image), stats, and the schema checks of every file.
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { shardCount, shardOf, publicRecord, buildIndex, buildHome, buildStats, buildManifest, INDEX_FIELDS, periodText, THUMB_TEMPLATE, expandThumb, upgradeImage, upgradeRecord, thumbSize } from '../pipeline/lib/output.mjs'
+import { shardCount, shardOf, publicRecord, buildIndex, buildHome, buildStats, buildManifest, INDEX_FIELDS, periodText, THUMB_TEMPLATE, expandThumb, upgradeImage, upgradeRecord, thumbSize, withoutCheckDates } from '../pipeline/lib/output.mjs'
 import { stableImageId } from '../pipeline/lib/images.mjs'
 import { KR_REGIONS } from '../pipeline/lib/korea.mjs'
 import { checkDataset, checkRecord, checkIndex, checkHome, checkManifest } from '../pipeline/lib/schema.mjs'
@@ -178,4 +178,19 @@ test('manifest, stats and the whole dataset check together', () => {
   assert.ok(checkDataset(withRel([{ type: 'part_of', target: a.id, source: 'wikidata:P361' }])).some((e) => e.includes('not related to itself')))
   assert.ok(checkDataset(withRel([{ type: 'located_in', target: b.id, source: 'x' }])).some((e) => e.includes('relations[0].type')))
   assert.deepEqual(upgradeRecord({ ...a, relations: undefined }).relations, [], 'an earlier record has no relations')
+})
+
+test('withoutCheckDates: a recheck of images alone is not a change; anything else still is', async () => {
+  const { stableStringify } = await import('../pipeline/lib/util.mjs')
+  const portrait = { ...img(9, 'portrait', 2), checked_at: '2026-12-04' }
+  const a = { id: 'Q1', images: [{ ...img(1, 'hero', 1), checked_at: '2026-12-04' }], credits: [{ role: 'artist', name: 'A', portrait }, { role: 'designer', name: 'B' }] }
+  const b = { ...a, images: [{ ...a.images[0], checked_at: '2026-12-05' }], credits: [{ ...a.credits[0], portrait: { ...portrait, checked_at: '2026-12-05' } }, a.credits[1]] }
+  const same = (x, y) => stableStringify(withoutCheckDates(x)) === stableStringify(withoutCheckDates(y))
+  assert.ok(same(a, b))
+  assert.ok(!same(a, { ...b, images: [{ ...b.images[0], author: 'Someone else' }] }))
+  assert.ok(!same(a, { ...b, credits: [b.credits[0]] }))
+  assert.ok(!same(a, { ...b, title_ko: '새 이름' }))
+  // The record itself is not touched, and a record without images or credits passes through.
+  assert.equal(b.images[0].checked_at, '2026-12-05')
+  assert.deepEqual(withoutCheckDates({ id: 'Q2' }), { id: 'Q2' })
 })

@@ -50,7 +50,7 @@ import { recoverPlaces, loadCountryCoder, countryAt, sameNameAs } from './lib/pl
 import { relationsOf } from './lib/relations.mjs'
 import T from '../site-public-cleared/archive-taxonomy.js'
 import { loadEditorial, compileEditorial, heroAllowSet, applyToProject, finishLog } from './lib/editorial.mjs'
-import { publicRecord, buildIndex, buildHome, buildStats, buildManifest, shardCount, shardOf, contentHash, upgradeRecord } from './lib/output.mjs'
+import { publicRecord, buildIndex, buildHome, buildStats, buildManifest, shardCount, shardOf, contentHash, upgradeRecord, withoutCheckDates } from './lib/output.mjs'
 import { checkDataset, checkRecord, checkReport, checkQuality, checkCandidates } from './lib/schema.mjs'
 import { loadState, saveState, updateFailures, trackProjects, ORIGIN_SOURCE } from './lib/state.mjs'
 import { compactTime, uniq, chunk, isQid, stableStringify, sha256, compareStrings, wikidataPage, bareFile, redactKeys } from './lib/util.mjs'
@@ -777,7 +777,8 @@ export async function runPipeline(o) {
   const recordIds = new Set(records.map((r) => r.id))
   for (const r of records) if (r.relations?.some((x) => !recordIds.has(x.target))) r.relations = r.relations.filter((x) => recordIds.has(x.target))
   const newIds = records.filter((r) => !prev.records.has(r.id)).map((r) => r.id)
-  const changed = records.filter((r) => prev.records.has(r.id) && stableStringify({ ...prev.records.get(r.id), shard: null }) !== stableStringify({ ...r, shard: null })).map((r) => r.id)
+  // A record whose only difference is its images' check date (stamped each day) is not counted as changed.
+  const changed = records.filter((r) => prev.records.has(r.id) && stableStringify({ ...withoutCheckDates(prev.records.get(r.id)), shard: null }) !== stableStringify({ ...withoutCheckDates(r), shard: null })).map((r) => r.id)
   // Image audit (lib/image-audit.mjs): counted from these records, the previous dataset and this run's decisions.
   const audit = imageAudit({ records, prevRecords: prev.records, imageReview, imageResults, keptDrops, at: startedAt })
   // Home picks: the hero (approved, tier 1–2), the featured image (≥ 1600 px, reviewed unless from Commons) and the

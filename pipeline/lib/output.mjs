@@ -142,6 +142,20 @@ const FIELD_NAME = { latitude: 'lat', longitude: 'lng', description_ko: 'summary
 const SOURCE_KINDS = new Set(['official', 'public_agency', 'academic', 'specialist_media', 'news', 'blog', 'wikidata', 'wikipedia', 'commons', 'reference', 'search_result'])
 
 /**
+ * A record without the date its images were last checked (images[].checked_at, credits[].portrait.checked_at). The run
+ * stamps that date on every image, so on the first run of a day every record with an image differs from the day
+ * before; the report's "changed" list compares this form, so a recheck alone is not a change.
+ */
+export function withoutCheckDates(r) {
+  const undated = (img) => (img && typeof img === 'object' && 'checked_at' in img ? { ...img, checked_at: null } : img)
+  return {
+    ...r,
+    ...(Array.isArray(r.images) ? { images: r.images.map(undated) } : {}),
+    ...(Array.isArray(r.credits) ? { credits: r.credits.map((c) => (c?.portrait ? { ...c, portrait: undated(c.portrait) } : c)) } : {}),
+  }
+}
+
+/**
  * A full public record from a built project. Only public fields: nothing about review state, pipeline runs, field
  * states or scores (those live in admin-data/).
  */

@@ -212,6 +212,9 @@ banner and region tiles.
 - **Idempotent.**
   - An unchanged run keeps the same `build_id` and byte-identical files.
   - The deploy id is a hash of the deployed tree, so an unchanged deploy commits nothing.
+  - Every image carries the date it was last checked (`checked_at`), so the first run of a day publishes a new build.
+    The report's `changed` count and list leave that date out (v0.26.12): on 2026-12-05 it had counted all 277 records
+    with images as changed when only the date had moved.
 - **Bounded history.** `commit-push.sh` replaces the history of `data` and `main` with one snapshot commit once it
   exceeds 120 commits. That is about two weeks on `data` (collect and verify commit there) and a month on `main`.
   - Only the github-actions[bot] identity commits, with a lease on the old tip.
