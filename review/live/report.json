@@ -1,23 +1,23 @@
 {
  "schema": 1,
  "site": "https://remona8787.github.io/",
- "started_at": "2026-12-05T20:46:39.973Z",
- "finished_at": "2026-12-05T20:47:59.171Z",
+ "started_at": "2026-12-06T02:55:47.558Z",
+ "finished_at": "2026-12-06T02:57:28.640Z",
  "expected": {
-  "build_id": "20261205T142635Z-73f334a9",
-  "deploy_id": "61549d0808ff"
+  "build_id": "20261206T024401Z-1efeac93",
+  "deploy_id": "468c95aefca2"
  },
  "wait": {
   "ok": true,
-  "waited_ms": 277,
+  "waited_ms": 215,
   "attempts": 1,
   "live": {
-   "deploy_id": "61549d0808ff",
-   "deployed_at": "2026-12-05T20:45:53.443Z",
+   "deploy_id": "468c95aefca2",
+   "deployed_at": "2026-12-06T02:55:06.789Z",
    "source": "e500f2a1ab373e1c6ada1d2e593849e5fff04379",
    "dataset": "data_branch",
-   "build_id": "20261205T142635Z-73f334a9",
-   "generated_at": "2026-12-05T14:26:35.510Z",
+   "build_id": "20261206T024401Z-1efeac93",
+   "generated_at": "2026-12-06T02:44:01.106Z",
    "counts": {
     "projects": 1025,
     "with_images": 389,
@@ -53,46 +53,46 @@
    "failed": [],
    "community_posts": 0
   },
-  "max_lcp_ms": 1920,
+  "max_lcp_ms": 996,
   "lcp_ms": {
-   "mobile-home": 1276,
-   "mobile-explore": 1000,
-   "mobile-map": 536,
-   "mobile-detail": 712,
-   "mobile-place-SEOUL006": 976,
-   "mobile-data": 824,
-   "mobile-community": 1920,
-   "mobile-account": 516,
-   "mobile-admin": 296,
-   "desktop-home": 468,
-   "desktop-explore": 948,
-   "desktop-map": 420,
-   "desktop-detail": 908,
-   "desktop-place-SEOUL006": 832,
-   "desktop-data": 456,
-   "desktop-community": 472,
-   "desktop-account": 412,
-   "desktop-admin": 284
+   "mobile-home": 996,
+   "mobile-explore": 828,
+   "mobile-map": 432,
+   "mobile-detail": 972,
+   "mobile-place-SEOUL006": 760,
+   "mobile-data": 632,
+   "mobile-community": 728,
+   "mobile-account": 396,
+   "mobile-admin": 140,
+   "desktop-home": 556,
+   "desktop-explore": 900,
+   "desktop-map": 432,
+   "desktop-detail": 704,
+   "desktop-place-SEOUL006": 736,
+   "desktop-data": 548,
+   "desktop-community": 456,
+   "desktop-account": 484,
+   "desktop-admin": 132
   },
   "transfer_bytes": {
-   "mobile-home": 6315702,
-   "mobile-explore": 10758512,
-   "mobile-map": 1926718,
-   "mobile-detail": 1758093,
-   "mobile-place-SEOUL006": 1180978,
-   "mobile-data": 854425,
-   "mobile-community": 670855,
-   "mobile-account": 668869,
-   "mobile-admin": 339833,
-   "desktop-home": 7190037,
-   "desktop-explore": 10179949,
-   "desktop-map": 1976528,
-   "desktop-detail": 2246705,
-   "desktop-place-SEOUL006": 1228435,
-   "desktop-data": 854171,
-   "desktop-community": 672740,
-   "desktop-account": 668885,
-   "desktop-admin": 339807
+   "mobile-home": 6316819,
+   "mobile-explore": 10758620,
+   "mobile-map": 1927347,
+   "mobile-detail": 1758991,
+   "mobile-place-SEOUL006": 1182751,
+   "mobile-data": 854253,
+   "mobile-community": 671362,
+   "mobile-account": 669221,
+   "mobile-admin": 339936,
+   "desktop-home": 7189970,
+   "desktop-explore": 10180056,
+   "desktop-map": 1977302,
+   "desktop-detail": 2247623,
+   "desktop-place-SEOUL006": 1228502,
+   "desktop-data": 854457,
+   "desktop-community": 671286,
+   "desktop-account": 669092,
+   "desktop-admin": 339893
   },
   "home_loads_index": false,
   "home_lcp_image_px": {
@@ -189,7 +189,7 @@
   "gallery_forbidden": 0,
   "cold_first_load": {
    "page": "mobile-home",
-   "lcp_ms": 2192,
+   "lcp_ms": 1200,
    "ok": true
   },
   "admin_data_public": false,
@@ -208,36 +208,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1276,
+    "ms": 996,
     "size": 236992,
     "element": "img.hero-img",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg/960px-%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg"
    },
    "timings": {
-    "ttfb_ms": 35,
-    "dom_content_loaded_ms": 939,
-    "load_ms": 939
+    "ttfb_ms": 24,
+    "dom_content_loaded_ms": 759,
+    "load_ms": 793
    },
    "transfer": {
-    "total_bytes": 6315702,
+    "total_bytes": 6316819,
     "requests": 57,
     "by_type": {
      "document": 17564,
-     "image": 5555177,
-     "stylesheet": 45731,
-     "script": 310186,
-     "font": 337029,
-     "fetch": 50015
+     "stylesheet": 45735,
+     "image": 5556363,
+     "script": 310148,
+     "font": 337135,
+     "fetch": 49874
     }
    },
    "data_files": [
     {
      "path": "data/home.json",
-     "bytes": 20677
+     "bytes": 20675
     },
     {
      "path": "data/status.json",
-     "bytes": 637
+     "bytes": 474
     }
    ],
    "broken_images": 0,
@@ -257,36 +257,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1000,
+    "ms": 828,
     "size": 21399,
     "element": "img",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Busan_Cinema_Center_at_BIFF_2020_-_05.jpg/500px-Busan_Cinema_Center_at_BIFF_2020_-_05.jpg"
    },
    "timings": {
-    "ttfb_ms": 35,
-    "dom_content_loaded_ms": 631,
-    "load_ms": 639
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 553,
+    "load_ms": 561
    },
    "transfer": {
-    "total_bytes": 10758512,
+    "total_bytes": 10758620,
     "requests": 70,
     "by_type": {
-     "document": 17566,
-     "stylesheet": 45730,
-     "image": 9844251,
-     "script": 310146,
-     "font": 449739,
-     "fetch": 91080
+     "document": 17564,
+     "stylesheet": 45735,
+     "image": 9844353,
+     "script": 310280,
+     "font": 449570,
+     "fetch": 91118
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60752
+     "bytes": 60778
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1640
+     "bytes": 1621
     }
    ],
    "broken_images": 0,
@@ -306,36 +306,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 536,
+    "ms": 432,
     "size": 10792,
     "element": "p",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 54,
-    "dom_content_loaded_ms": 674,
-    "load_ms": 678
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 502,
+    "load_ms": 508
    },
    "transfer": {
-    "total_bytes": 1926718,
+    "total_bytes": 1927347,
     "requests": 77,
     "by_type": {
-     "document": 17567,
-     "stylesheet": 49603,
-     "image": 965097,
-     "script": 353369,
-     "font": 449988,
-     "fetch": 91094
+     "document": 17565,
+     "stylesheet": 49569,
+     "image": 965707,
+     "script": 353416,
+     "font": 449970,
+     "fetch": 91120
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60754
+     "bytes": 60778
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1640
+     "bytes": 1621
     }
    ],
    "broken_images": 0,
@@ -355,40 +355,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 712,
+    "ms": 972,
     "size": 114075,
     "element": "div.card-art.detail-art",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg/960px-%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg"
    },
    "timings": {
     "ttfb_ms": 27,
-    "dom_content_loaded_ms": 326,
-    "load_ms": 328
+    "dom_content_loaded_ms": 617,
+    "load_ms": 618
    },
    "transfer": {
-    "total_bytes": 1758093,
+    "total_bytes": 1758991,
     "requests": 68,
     "by_type": {
-     "document": 17564,
-     "stylesheet": 45730,
-     "image": 854288,
-     "script": 310173,
-     "font": 342794,
-     "fetch": 187544
+     "document": 17566,
+     "stylesheet": 45735,
+     "image": 855072,
+     "script": 310247,
+     "font": 342850,
+     "fetch": 187521
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60752
+     "bytes": 60757
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1642
+     "bytes": 1621
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 85384
+     "bytes": 85427
     }
    ],
    "broken_images": 0,
@@ -433,40 +433,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 976,
+    "ms": 760,
     "size": 114075,
     "element": "div.card-art.detail-art",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dongdaemun_Design_Plaza_-_DDP2376.jpg/960px-Dongdaemun_Design_Plaza_-_DDP2376.jpg"
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 550,
-    "load_ms": 565
+    "ttfb_ms": 28,
+    "dom_content_loaded_ms": 489,
+    "load_ms": 506
    },
    "transfer": {
-    "total_bytes": 1180978,
-    "requests": 70,
+    "total_bytes": 1182751,
+    "requests": 72,
     "by_type": {
      "document": 17564,
-     "stylesheet": 45730,
-     "image": 297232,
-     "script": 310217,
-     "font": 317442,
-     "fetch": 192793
+     "stylesheet": 45729,
+     "image": 297060,
+     "script": 310262,
+     "font": 317616,
+     "fetch": 194520
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60755
+     "bytes": 60756
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1641
+     "bytes": 1621
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 85389
+     "bytes": 85401
     }
    ],
    "broken_images": 0,
@@ -512,48 +512,48 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 824,
+    "ms": 632,
     "size": 18232,
     "element": "p.section-note",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 29,
-    "dom_content_loaded_ms": 850,
-    "load_ms": 871
+    "ttfb_ms": 47,
+    "dom_content_loaded_ms": 754,
+    "load_ms": 754
    },
    "transfer": {
-    "total_bytes": 854425,
+    "total_bytes": 854253,
     "requests": 54,
     "by_type": {
      "document": 17565,
-     "stylesheet": 45763,
-     "image": 3410,
-     "script": 310369,
-     "font": 361794,
-     "fetch": 115524
+     "image": 3439,
+     "stylesheet": 45746,
+     "script": 310066,
+     "font": 362262,
+     "fetch": 115175
     }
    },
    "data_files": [
     {
      "path": "data/home.json",
-     "bytes": 20397
+     "bytes": 20403
     },
     {
      "path": "data/index.json",
-     "bytes": 60757
+     "bytes": 60777
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1640
+     "bytes": 1619
     },
     {
      "path": "data/research/latest.json",
-     "bytes": 1527
+     "bytes": 1391
     },
     {
      "path": "data/status.json",
-     "bytes": 852
+     "bytes": 629
     }
    ],
    "broken_images": 0,
@@ -573,32 +573,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1920,
+    "ms": 728,
     "size": 29664,
     "element": "p",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 128,
-    "dom_content_loaded_ms": 1960,
-    "load_ms": 1962
+    "ttfb_ms": 26,
+    "dom_content_loaded_ms": 709,
+    "load_ms": 710
    },
    "transfer": {
-    "total_bytes": 670855,
+    "total_bytes": 671362,
     "requests": 47,
     "by_type": {
-     "document": 17566,
-     "stylesheet": 45732,
-     "image": 3391,
-     "script": 310129,
-     "font": 261673,
-     "fetch": 32364
+     "document": 17564,
+     "stylesheet": 45734,
+     "image": 3424,
+     "script": 310153,
+     "font": 261776,
+     "fetch": 32711
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1640
+     "bytes": 1620
     }
    ],
    "broken_images": 0,
@@ -625,32 +625,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 516,
+    "ms": 396,
     "size": 13596,
-    "element": "p.muted",
+    "element": null,
     "url": null
    },
    "timings": {
-    "ttfb_ms": 36,
-    "dom_content_loaded_ms": 500,
-    "load_ms": 621
+    "ttfb_ms": 30,
+    "dom_content_loaded_ms": 332,
+    "load_ms": 341
    },
    "transfer": {
-    "total_bytes": 668869,
+    "total_bytes": 669221,
     "requests": 44,
     "by_type": {
      "document": 17564,
-     "stylesheet": 45765,
-     "image": 3400,
-     "script": 310175,
-     "font": 261639,
-     "fetch": 30326
+     "stylesheet": 45729,
+     "image": 3451,
+     "script": 310400,
+     "font": 261738,
+     "fetch": 30339
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1641
+     "bytes": 1620
     }
    ],
    "broken_images": 0,
@@ -675,25 +675,25 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 296,
+    "ms": 140,
     "size": 20085,
     "element": "p.muted",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 126,
-    "dom_content_loaded_ms": 710,
-    "load_ms": 710
+    "ttfb_ms": 42,
+    "dom_content_loaded_ms": 244,
+    "load_ms": 244
    },
    "transfer": {
-    "total_bytes": 339833,
+    "total_bytes": 339936,
     "requests": 18,
     "by_type": {
      "document": 6291,
-     "stylesheet": 20042,
-     "image": 2430,
-     "script": 103061,
-     "font": 208009
+     "stylesheet": 20053,
+     "image": 2463,
+     "script": 103088,
+     "font": 208041
     }
    },
    "data_files": [],
@@ -714,36 +714,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 468,
+    "ms": 556,
     "size": 33394,
     "element": "h1.hero-title",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 32,
-    "dom_content_loaded_ms": 557,
-    "load_ms": 561
+    "ttfb_ms": 29,
+    "dom_content_loaded_ms": 511,
+    "load_ms": 511
    },
    "transfer": {
-    "total_bytes": 7190037,
+    "total_bytes": 7189970,
     "requests": 57,
     "by_type": {
-     "document": 17565,
-     "stylesheet": 45765,
-     "image": 6429620,
-     "script": 310181,
-     "font": 336850,
-     "fetch": 50056
+     "document": 17564,
+     "image": 6429676,
+     "stylesheet": 45744,
+     "script": 309847,
+     "font": 337274,
+     "fetch": 49865
     }
    },
    "data_files": [
     {
      "path": "data/home.json",
-     "bytes": 20677
+     "bytes": 20676
     },
     {
      "path": "data/status.json",
-     "bytes": 662
+     "bytes": 473
     }
    ],
    "broken_images": 0,
@@ -763,36 +763,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 948,
+    "ms": 900,
     "size": 45085,
     "element": "img",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg/330px-Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg"
    },
    "timings": {
     "ttfb_ms": 27,
-    "dom_content_loaded_ms": 551,
-    "load_ms": 564
+    "dom_content_loaded_ms": 650,
+    "load_ms": 657
    },
    "transfer": {
-    "total_bytes": 10179949,
+    "total_bytes": 10180056,
     "requests": 64,
     "by_type": {
-     "document": 17565,
-     "image": 9424111,
-     "stylesheet": 45946,
-     "script": 310393,
-     "font": 290820,
-     "fetch": 91114
+     "document": 17566,
+     "stylesheet": 45736,
+     "image": 9424345,
+     "script": 310440,
+     "font": 290874,
+     "fetch": 91095
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60757
+     "bytes": 60778
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1639
+     "bytes": 1621
     }
    ],
    "broken_images": 0,
@@ -812,36 +812,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 420,
+    "ms": 432,
     "size": 10830,
     "element": "p",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 25,
-    "dom_content_loaded_ms": 468,
-    "load_ms": 473
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 480,
+    "load_ms": 485
    },
    "transfer": {
-    "total_bytes": 1976528,
+    "total_bytes": 1977302,
     "requests": 85,
     "by_type": {
      "document": 17565,
-     "stylesheet": 49497,
-     "image": 1015167,
-     "script": 353435,
-     "font": 449777,
-     "fetch": 91087
+     "stylesheet": 49538,
+     "image": 1015648,
+     "script": 353647,
+     "font": 449772,
+     "fetch": 91132
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60757
+     "bytes": 60784
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1641
+     "bytes": 1621
     }
    ],
    "broken_images": 0,
@@ -861,40 +861,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 908,
+    "ms": 704,
     "size": 332195,
     "element": "div.card-art.detail-art",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg/960px-%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg"
    },
    "timings": {
-    "ttfb_ms": 30,
-    "dom_content_loaded_ms": 417,
-    "load_ms": 418
+    "ttfb_ms": 25,
+    "dom_content_loaded_ms": 360,
+    "load_ms": 362
    },
    "transfer": {
-    "total_bytes": 2246705,
+    "total_bytes": 2247623,
     "requests": 79,
     "by_type": {
-     "document": 17565,
-     "stylesheet": 45741,
-     "script": 310103,
-     "image": 1342574,
-     "font": 342869,
-     "fetch": 187853
+     "document": 17563,
+     "stylesheet": 45736,
+     "image": 1343302,
+     "script": 310107,
+     "font": 343040,
+     "fetch": 187875
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60754
+     "bytes": 60755
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1641
+     "bytes": 1620
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 85387
+     "bytes": 85404
     }
    ],
    "broken_images": 0,
@@ -939,40 +939,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 832,
+    "ms": 736,
     "size": 332003,
     "element": "img",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Dongdaemun_Design_Plaza_-_DDP2376.jpg/960px-Dongdaemun_Design_Plaza_-_DDP2376.jpg"
    },
    "timings": {
     "ttfb_ms": 25,
-    "dom_content_loaded_ms": 503,
-    "load_ms": 518
+    "dom_content_loaded_ms": 484,
+    "load_ms": 498
    },
    "transfer": {
-    "total_bytes": 1228435,
+    "total_bytes": 1228502,
     "requests": 72,
     "by_type": {
-     "document": 17566,
-     "stylesheet": 45730,
-     "image": 344677,
-     "script": 310136,
-     "font": 317480,
-     "fetch": 192846
+     "document": 17564,
+     "stylesheet": 45734,
+     "image": 344759,
+     "script": 310239,
+     "font": 317406,
+     "fetch": 192800
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 60780
+     "bytes": 60754
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1640
+     "bytes": 1621
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 85389
+     "bytes": 85404
     }
    ],
    "broken_images": 0,
@@ -1018,48 +1018,48 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 456,
+    "ms": 548,
     "size": 16348,
     "element": "h1.large-title",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 517,
-    "load_ms": 550
+    "ttfb_ms": 23,
+    "dom_content_loaded_ms": 623,
+    "load_ms": 626
    },
    "transfer": {
-    "total_bytes": 854171,
+    "total_bytes": 854457,
     "requests": 54,
     "by_type": {
-     "document": 17565,
-     "stylesheet": 45973,
-     "image": 3192,
-     "script": 310241,
-     "font": 361840,
-     "fetch": 115360
+     "document": 17564,
+     "stylesheet": 45736,
+     "image": 3436,
+     "script": 310211,
+     "font": 362089,
+     "fetch": 115421
     }
    },
    "data_files": [
     {
      "path": "data/home.json",
-     "bytes": 20397
+     "bytes": 20406
     },
     {
      "path": "data/index.json",
-     "bytes": 60755
+     "bytes": 60784
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1640
+     "bytes": 1620
     },
     {
      "path": "data/research/latest.json",
-     "bytes": 1564
+     "bytes": 1554
     },
     {
      "path": "data/status.json",
-     "bytes": 639
+     "bytes": 679
     }
    ],
    "broken_images": 0,
@@ -1079,32 +1079,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 472,
+    "ms": 456,
     "size": 27120,
-    "element": null,
+    "element": "p.page-sub",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 441,
-    "load_ms": 443
+    "ttfb_ms": 24,
+    "dom_content_loaded_ms": 412,
+    "load_ms": 413
    },
    "transfer": {
-    "total_bytes": 672740,
-    "requests": 49,
+    "total_bytes": 671286,
+    "requests": 47,
     "by_type": {
      "document": 17565,
-     "stylesheet": 45730,
-     "script": 309970,
-     "image": 3399,
-     "font": 261757,
-     "fetch": 34319
+     "stylesheet": 45735,
+     "image": 3410,
+     "script": 310090,
+     "font": 261704,
+     "fetch": 32782
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1641
+     "bytes": 1620
     }
    ],
    "broken_images": 0,
@@ -1131,32 +1131,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 412,
+    "ms": 484,
     "size": 21915,
     "element": "p.muted",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 24,
-    "dom_content_loaded_ms": 343,
-    "load_ms": 354
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 411,
+    "load_ms": 420
    },
    "transfer": {
-    "total_bytes": 668885,
+    "total_bytes": 669092,
     "requests": 44,
     "by_type": {
      "document": 17565,
-     "stylesheet": 45730,
-     "image": 3386,
-     "script": 309826,
-     "font": 262029,
-     "fetch": 30349
+     "stylesheet": 45739,
+     "image": 3416,
+     "script": 310316,
+     "font": 261642,
+     "fetch": 30414
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1640
+     "bytes": 1621
     }
    ],
    "broken_images": 0,
@@ -1181,25 +1181,25 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 284,
+    "ms": 132,
     "size": 15666,
     "element": "p.muted",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 123,
-    "dom_content_loaded_ms": 526,
-    "load_ms": 526
+    "ttfb_ms": 47,
+    "dom_content_loaded_ms": 236,
+    "load_ms": 236
    },
    "transfer": {
-    "total_bytes": 339807,
+    "total_bytes": 339893,
     "requests": 18,
     "by_type": {
-     "document": 6289,
-     "stylesheet": 20094,
-     "image": 2400,
-     "script": 103020,
-     "font": 208004
+     "document": 6291,
+     "stylesheet": 20057,
+     "image": 2496,
+     "script": 103010,
+     "font": 208039
     }
    },
    "data_files": [],
