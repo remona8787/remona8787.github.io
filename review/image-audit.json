@@ -1,7 +1,7 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 230,
+  "count": 262,
   "examples": [
    {
     "id": "img-ba087a78ef5e",
@@ -205,12 +205,12 @@
    }
   ]
  },
- "at": "2026-12-07T02:10:31.303Z",
+ "at": "2026-12-07T08:20:11.467Z",
  "cards": {
   "all": {
-   "projects": 1052,
-   "rate_pct": 38.5,
-   "with_valid_card": 405
+   "projects": 1055,
+   "rate_pct": 38.7,
+   "with_valid_card": 408
   },
   "by_kr_region": {
    "busan_ulsan_gyeongnam": {
@@ -260,9 +260,9 @@
    "with_valid_card": 18
   },
   "world": {
-   "projects": 756,
-   "rate_pct": 51.2,
-   "with_valid_card": 387
+   "projects": 759,
+   "rate_pct": 51.4,
+   "with_valid_card": 390
   }
  },
  "projects": [
@@ -11118,7 +11118,7 @@
    "kr_region": null,
    "name": "Star Wars: A Galactic Spectacular",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11287,7 +11287,7 @@
    "kr_region": null,
    "name": "Amsterdam Light Festival",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11318,6 +11318,19 @@
   },
   {
    "card_kind": "project_media",
+   "card_tier": 3,
+   "card_title": "Arnhem - Roermondsplein 2",
+   "id": "Q2706817",
+   "images": 12,
+   "kr": false,
+   "kr_region": null,
+   "name": "Peter Struycken",
+   "previous_images": 0,
+   "status": "scored",
+   "valid_card": true
+  },
+  {
+   "card_kind": "project_media",
    "card_tier": 2,
    "card_title": "8.November",
    "id": "Q270746",
@@ -11339,7 +11352,7 @@
    "kr_region": null,
    "name": "Hesitation of Light",
    "previous_images": 5,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11436,14 +11449,14 @@
   {
    "card_kind": "architecture_context",
    "card_tier": 5,
-   "card_title": "Montevideo gebouw",
+   "card_title": "NIMk front",
    "id": "Q2920487",
    "images": 6,
    "kr": false,
    "kr_region": null,
-   "name": "Netherlands Media Art Institute",
+   "name": "Nederlands Instituut voor Mediakunst Montevideo",
    "previous_images": 6,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11469,7 +11482,7 @@
    "kr_region": null,
    "name": "Chartres en lumières",
    "previous_images": 7,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11521,7 +11534,7 @@
    "kr_region": null,
    "name": "Geneva Lux",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11534,7 +11547,7 @@
    "kr_region": null,
    "name": "IllumiNations: Reflections of Earth",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11573,7 +11586,7 @@
    "kr_region": null,
    "name": "Cinescenie",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11610,9 +11623,9 @@
    "images": 12,
    "kr": false,
    "kr_region": null,
-   "name": "Luminato Festival Toronto",
+   "name": "Luminato",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11625,7 +11638,7 @@
    "kr_region": null,
    "name": "Luminale",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11638,7 +11651,7 @@
    "kr_region": null,
    "name": "Bayer-Hochhaus",
    "previous_images": 10,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11649,9 +11662,9 @@
    "images": 12,
    "kr": false,
    "kr_region": null,
-   "name": "카잔 아레나",
+   "name": "Kazan Arena",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11659,12 +11672,12 @@
    "card_tier": 3,
    "card_title": "Hotel Fairmont Waterfront light up with heart (49779815981)",
    "id": "Q351126",
-   "images": 10,
+   "images": 9,
    "kr": false,
    "kr_region": null,
    "name": "Project Blinkenlights",
    "previous_images": 10,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11688,9 +11701,9 @@
    "images": 2,
    "kr": false,
    "kr_region": null,
-   "name": "Festival of Lights",
+   "name": "Fête des lumières",
    "previous_images": 2,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11701,9 +11714,9 @@
    "images": 12,
    "kr": false,
    "kr_region": null,
-   "name": "Jerusalem Festival of Light",
+   "name": "Light Festival, Jerusalem",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11733,6 +11746,19 @@
    "valid_card": true
   },
   {
+   "card_kind": "project_media",
+   "card_tier": 2,
+   "card_title": "Yess + Love = Bliss by Dorothy Tanner",
+   "id": "Q45921773",
+   "images": 2,
+   "kr": false,
+   "kr_region": null,
+   "name": "Dorothy Tanner",
+   "previous_images": 0,
+   "status": "scored",
+   "valid_card": true
+  },
+  {
    "card_kind": null,
    "card_tier": null,
    "card_title": null,
@@ -11748,14 +11774,14 @@
   {
    "card_kind": "project_media",
    "card_tier": 3,
-   "card_title": "20120128 Gent Verlicht (0017)",
+   "card_title": "20120128 Gent Verlicht (0001)",
    "id": "Q47902176",
    "images": 12,
    "kr": false,
    "kr_region": null,
    "name": "Light Festival Ghent",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11768,7 +11794,7 @@
    "kr_region": null,
    "name": "Kronach leuchtet",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11794,7 +11820,7 @@
    "kr_region": null,
    "name": "Lichtjesroute",
    "previous_images": 3,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11805,9 +11831,9 @@
    "images": 12,
    "kr": false,
    "kr_region": null,
-   "name": "Cavalcade of Lights Festival",
+   "name": "Cavalcade of Lights",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12002,7 +12028,7 @@
    "kr_region": null,
    "name": "Schlosslichtspiele Karlsruhe",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12055,6 +12081,19 @@
    "name": "Centro de Creación Contemporánea de Andalucía - C3A",
    "previous_images": 8,
    "status": "carried_over",
+   "valid_card": true
+  },
+  {
+   "card_kind": "project_media",
+   "card_tier": 3,
+   "card_title": "Steve Playing the Didgeridoo (2013-10-27 01.27.12 by Sam Howzit)",
+   "id": "Q59611063",
+   "images": 12,
+   "kr": false,
+   "kr_region": null,
+   "name": "Audri Phillips",
+   "previous_images": 0,
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12327,7 +12366,7 @@
    "kr_region": null,
    "name": "Luminosity — Ignite the Night!",
    "previous_images": 5,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12470,7 +12509,7 @@
    "kr_region": null,
    "name": "Vivid Sydney",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12637,9 +12676,9 @@
    "images": 5,
    "kr": false,
    "kr_region": null,
-   "name": "Light Art Biennale Austria 2010",
+   "name": "Lightart Biennale Austria 2010",
    "previous_images": 5,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12730,7 +12769,7 @@
    "kr_region": null,
    "name": "Blaue Nacht",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12821,20 +12860,20 @@
    "kr_region": null,
    "name": "Lichtparcours 2020",
    "previous_images": 8,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
    "card_kind": "project_media",
    "card_tier": 3,
-   "card_title": "Thom Kubli Black Hole Horizon 6",
+   "card_title": "Thom Kubli Black Hole Horizon 1",
    "id": "Q97163414",
    "images": 7,
    "kr": false,
    "kr_region": null,
    "name": "Black Hole Horizon",
    "previous_images": 7,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12905,14 +12944,14 @@
   {
    "card_kind": "project_media",
    "card_tier": 2,
-   "card_title": "Lichttunnel am Molo in Bregenz",
+   "card_title": "Lichttunnel am Molo in Bregenz bei Sonnenuntergang",
    "id": "Q99213573",
    "images": 8,
    "kr": false,
    "kr_region": null,
-   "name": "Light Tunnel",
+   "name": "Lichttunnel von Gerry Ammann, Bregenz",
    "previous_images": 8,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -13944,11 +13983,11 @@
   }
  ],
  "rejected": {
-  "identity": 1349,
-  "low_res": 51,
-  "mislinked": 17,
-  "person": 122,
-  "rights": 9
+  "identity": 1381,
+  "low_res": 74,
+  "mislinked": 19,
+  "person": 126,
+  "rights": 10
  },
  "rejected_examples": {
   "identity": [
@@ -14292,6 +14331,20 @@
     ]
    },
    {
+    "key": "Ernem uutzicht vanof den torn.jpg",
+    "project": "Q2706817",
+    "reasons": [
+     "too_small"
+    ]
+   },
+   {
+    "key": "Lumonics Performance Space 2010.jpg",
+    "project": "Q45921773",
+    "reasons": [
+     "too_small"
+    ]
+   },
+   {
     "key": "Fêtes Lumières Lyon.jpg",
     "project": "CAT-0MQ6OJT",
     "reasons": [
@@ -14322,6 +14375,41 @@
    {
     "key": "V2 Institute for the Unstable Media facade.jpg",
     "project": "Q110169084",
+    "reasons": [
+     "too_small"
+    ]
+   },
+   {
+    "key": "WLANL - PjotrP - NIMK - Annja Krautgasser (1).jpg",
+    "project": "Q2920487",
+    "reasons": [
+     "too_small"
+    ]
+   },
+   {
+    "key": "WLANL - PjotrP - NIMK - MARK NAPIER (1).jpg",
+    "project": "Q2920487",
+    "reasons": [
+     "too_small"
+    ]
+   },
+   {
+    "key": "WLANL - PjotrP - NIMK - MARK NAPIER.jpg",
+    "project": "Q2920487",
+    "reasons": [
+     "too_small"
+    ]
+   },
+   {
+    "key": "WLANL - PjotrP - NIMK - Walter Langelaar (1).jpg",
+    "project": "Q2920487",
+    "reasons": [
+     "too_small"
+    ]
+   },
+   {
+    "key": "WLANL - PjotrP - NIMK - Walter Langelaar.jpg",
+    "project": "Q2920487",
     "reasons": [
      "too_small"
     ]
@@ -14367,6 +14455,13 @@
     "project": "Q184921",
     "reasons": [
      "too_small"
+    ]
+   },
+   {
+    "key": "Kazan 2015 - Kazan Arena Panorama.JPG",
+    "project": "Q33993",
+    "reasons": [
+     "extreme_aspect"
     ]
    },
    {
@@ -14460,63 +14555,6 @@
     "reasons": [
      "too_small"
     ]
-   },
-   {
-    "key": "Axis of Silence and Expodrome.jpg",
-    "project": "CAT-0T9MVFP",
-    "reasons": [
-     "too_small"
-    ]
-   },
-   {
-    "key": "Fly a dragon Kite.jpg",
-    "project": "CAT-0T9MVFP",
-    "reasons": [
-     "too_small"
-    ]
-   },
-   {
-    "key": "Allianz Arena Beleuchtung zum Christopher Street Day 2016.jpg",
-    "project": "CAT-0ZY9NJG",
-    "reasons": [
-     "too_small",
-     "extreme_aspect"
-    ]
-   },
-   {
-    "key": "ارشاش.jpg",
-    "project": "CAT-15Q3ETO",
-    "reasons": [
-     "extreme_aspect"
-    ]
-   },
-   {
-    "key": "Kyrkan violet.jpg",
-    "project": "CAT-19YNNHA",
-    "reasons": [
-     "too_small"
-    ]
-   },
-   {
-    "key": "Illuminated Shambles - geograph.org.uk - 4722144.jpg",
-    "project": "CAT-1DGGGK7",
-    "reasons": [
-     "too_small"
-    ]
-   },
-   {
-    "key": "Disco balls above the Shambles - geograph.org.uk - 4722147.jpg",
-    "project": "CAT-1DGGGK7",
-    "reasons": [
-     "too_small"
-    ]
-   },
-   {
-    "key": "Tracey Emin's message, Liverpool Cathedral - geograph.org.uk - 1552114.jpg",
-    "project": "CAT-1HI6B5P",
-    "reasons": [
-     "too_small"
-    ]
    }
   ],
   "mislinked": [
@@ -14545,14 +14583,6 @@
    },
    {
     "key": "img-fcfb07a050a6",
-    "project": "REG-SG-0001",
-    "reasons": [
-     "identity_unproven",
-     "interior_unrelated_to_work"
-    ]
-   },
-   {
-    "key": "img-11defeef0689",
     "project": "REG-SG-0001",
     "reasons": [
      "identity_unproven",
@@ -14604,6 +14634,21 @@
     ]
    },
    {
+    "key": "Kazan Arena stadium.jpg",
+    "project": "Q33993",
+    "reasons": [
+     "interior_unrelated_to_work"
+    ]
+   },
+   {
+    "key": "Cna gobears.jpg",
+    "project": "Q351126",
+    "reasons": [
+     "subject:object_or_animal:bears",
+     "too_small"
+    ]
+   },
+   {
     "key": "Mirai Mizue, The Baby Birds of Norman McLaren, 2014 (14145425427).jpg",
     "project": "CAT-0336B9D",
     "reasons": [
@@ -14643,6 +14688,13 @@
     "project": "Q24190312",
     "reasons": [
      "subject:object_or_animal:bear"
+    ]
+   },
+   {
+    "key": "Burst Of Color Illuminations Reflections Of Eart (112369359).jpeg",
+    "project": "Q3148738",
+    "reasons": [
+     "subject:object_or_animal:animal"
     ]
    }
   ],
@@ -14996,6 +15048,13 @@
     ]
    },
    {
+    "key": "Kazan Arena 08-2016.jpg",
+    "project": "Q33993",
+    "reasons": [
+     "rights:license_not_allowed"
+    ]
+   },
+   {
     "key": "Lindenbrauerei Unna Kamin 2008 IMGP6397 wp.jpg",
     "project": "Q127588061",
     "reasons": [
@@ -15033,8 +15092,8 @@
   ]
  },
  "removed": {
-  "not_a_candidate_this_run": 155,
-  "not_selected": 9
+  "not_a_candidate_this_run": 157,
+  "not_selected": 14
  },
  "removed_examples": {
   "not_a_candidate_this_run": [
@@ -15077,6 +15136,11 @@
     "id": "img-6323093405ac",
     "project": "SEOUL043",
     "title": "Cable car up the Seoul Tower (33580430468)"
+   },
+   {
+    "id": "img-63d380026d17",
+    "project": "Q33993",
+    "title": "Closing of 2013 Summer Universiade 79"
    },
    {
     "id": "img-fae368b3d0e4",
@@ -15232,11 +15296,6 @@
     "id": "img-2773a1686d6a",
     "project": "REG-NL-0001",
     "title": "GLOW Festival - \"Renaissance tunnel with celestial gallery\" (2025) (3)"
-   },
-   {
-    "id": "img-f1ba2dc22f36",
-    "project": "REG-NL-0001",
-    "title": "GLOW Festival - \"The First GLOW\" (2025) (1)"
    }
   ],
   "not_selected": [
@@ -15266,6 +15325,21 @@
     "title": "Gruß an die Sonne Noikola Basic 06"
    },
    {
+    "id": "img-19eeef522e9f",
+    "project": "Q3207426",
+    "title": "Le Puy du Fou Cinescenie (bis) (2)"
+   },
+   {
+    "id": "img-73893b19f53c",
+    "project": "Q47902176",
+    "title": "20120128 Gent Verlicht (0048)"
+   },
+   {
+    "id": "img-bde8b0ca096f",
+    "project": "Q56089114",
+    "title": "Landappbw 401597 1818 Karlsruher Schloss Karlsruhe"
+   },
+   {
     "id": "img-2383c7c50c82",
     "project": "Q122440749",
     "title": "Leda und der Schwan 06 (cropped)"
@@ -15274,6 +15348,16 @@
     "id": "img-0ebf2fa82364",
     "project": "Q1806570",
     "title": "Laserscape-KS-1 mod"
+   },
+   {
+    "id": "img-72cb63fdd989",
+    "project": "Q3148738",
+    "title": "Epcot turns 35, Illuminations turns 18 (36732839544)"
+   },
+   {
+    "id": "img-cc977ad8734f",
+    "project": "Q5054749",
+    "title": "Keshia Chanté 11"
    },
    {
     "id": "img-8462a90bc326",
@@ -15291,9 +15375,9 @@
  "summary": {
   "cards": {
    "all": {
-    "projects": 1052,
-    "rate_pct": 38.5,
-    "with_valid_card": 405
+    "projects": 1055,
+    "rate_pct": 38.7,
+    "with_valid_card": 408
    },
    "korea": {
     "projects": 296,
@@ -15301,54 +15385,54 @@
     "with_valid_card": 18
    },
    "world": {
-    "projects": 756,
-    "rate_pct": 51.2,
-    "with_valid_card": 387
+    "projects": 759,
+    "rate_pct": 51.4,
+    "with_valid_card": 390
    }
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 10,
-  "images": 2922,
-  "low_res_rejected": 51,
-  "mislinked_rejected": 17,
+  "images": 2947,
+  "low_res_rejected": 74,
+  "mislinked_rejected": 19,
   "mislinked_removed": 0,
-  "newly_added_valid": 230,
-  "person_rejected": 122,
+  "newly_added_valid": 262,
+  "person_rejected": 126,
   "person_removed": 0,
   "portraits": 1,
   "previous_images": 2856,
-  "rechecked_kept": 996,
-  "relevance_verified": 1926,
-  "removed_total": 164
+  "rechecked_kept": 740,
+  "relevance_verified": 2207,
+  "removed_total": 171
  },
  "totals": {
   "by_kind": {
-   "architecture_context": 365,
+   "architecture_context": 362,
    "event_documentation": 13,
    "project_installation": 37,
-   "project_media": 2502,
+   "project_media": 2530,
    "technical_documentation": 5
   },
   "by_provider": {
-   "commons": 2908,
+   "commons": 2933,
    "editor": 4,
    "openverse": 10
   },
   "by_role": {
-   "card": 200,
-   "context": 326,
-   "featured": 214,
-   "gallery": 2172,
+   "card": 202,
+   "context": 323,
+   "featured": 215,
+   "gallery": 2197,
    "hero": 10
   },
   "by_tier": {
    "1": 58,
-   "2": 466,
-   "3": 2007,
+   "2": 467,
+   "3": 2034,
    "4": 24,
-   "5": 367
+   "5": 364
   },
-  "images": 2922,
+  "images": 2947,
   "portraits": 1
  }
 }
