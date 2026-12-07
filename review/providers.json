@@ -1,10 +1,154 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors (keys never appear).",
- "at": "2026-12-07T14:30:31.721Z",
+ "at": "2026-12-07T20:40:47.390Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
    "message": "HTTP 403",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "k 문화 스테이션",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "hongje yuyeon",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "piknic",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "seoullo 7017 night lighting",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "leeum museum of art",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "teamlab borderless jeddah",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "light night leeds",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "energy line",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "tv in and tv out",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "flamigos",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "blackout",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "waterfall",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "the space of the book the sublime",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "luftzug",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "miner s lamp",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "solar orbit transit station",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "five planets",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "pittore in africa",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "seagrass",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "svetelny objekt pred nakupnim strediskem maj",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "passage",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "radiance",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "2 carres",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "error"
+  },
+  {
+   "key": "flowers for marl",
+   "message": "HTTP 504",
    "provider": "openverse",
    "status": "error"
   }
@@ -12,24 +156,24 @@
  "schema": 1,
  "stats": {
   "errors": {
-   "openverse": 1
+   "openverse": 25
   },
   "new_requests": {
-   "openverse": 3
+   "openverse": 43
   },
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 98,
-   "x-ratelimit-available-anon_sustained": 998
+   "x-ratelimit-available-anon_burst": 94,
+   "x-ratelimit-available-anon_sustained": 959
   },
   "rejected": {
-   "openverse:identity_unproven": 1023,
-   "openverse:interior_unrelated_to_work": 10,
-   "openverse:name": 5,
-   "openverse:rights": 1,
-   "openverse:subject": 91
+   "openverse:identity_unproven": 4054,
+   "openverse:interior_unrelated_to_work": 34,
+   "openverse:name": 39,
+   "openverse:rights": 21,
+   "openverse:subject": 628
   },
   "requests": {
-   "openverse": 470
+   "openverse": 798
   }
  }
 }
