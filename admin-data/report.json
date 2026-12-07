@@ -1,39 +1,3882 @@
 {
  "cache": {
-  "hits": 20122,
-  "misses": 2,
+  "hits": 12255,
+  "misses": 155,
   "sizes": {
    "commons-category": 315,
-   "commons-category-item": 1279,
-   "commons-depicts": 591,
+   "commons-category-item": 1324,
+   "commons-depicts": 593,
    "commons-file-cats": 15,
-   "commons-file-depicts": 4301,
-   "commons-files": 4300,
-   "commons-geotags": 396,
+   "commons-file-depicts": 4310,
+   "commons-files": 4306,
+   "commons-geotags": 402,
    "commons-members": 875,
-   "commons-parents": 407,
+   "commons-parents": 421,
    "commons-search": 72,
    "entities": 1153,
-   "entities-aux": 3415,
+   "entities-aux": 3448,
    "labels": 91,
    "links": 653,
-   "openverse": 848,
+   "openverse": 849,
    "overpass": 381,
-   "quality": 1406,
+   "quality": 1418,
    "sparql": 361,
-   "visual": 2332,
-   "wiki-pageimages": 42,
+   "visual": 2345,
    "wiki-pages": 287,
    "wiki-search": 53,
    "wikidata-articles": 1,
    "wikidata-search": 20
   },
-  "stale": 474,
-  "writes": 375
+  "stale": 1076,
+  "writes": 970
  },
  "changes": {
-  "carried_over": [],
-  "changed": [],
+  "carried_over": [
+   {
+    "id": "Q101623588",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102079902",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080964",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q105623405",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q105817457",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110044129",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110474409",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110482101",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919576",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919648",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919697",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q11825476",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609542",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q119222001",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122933893",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123001919",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123001920",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124498125",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q126723036",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587204",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587279",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587590",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587709",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587796",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587833",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587842",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588164",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130492393",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338379",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338384",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338397",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338403",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338410",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338418",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q132797212",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q133834642",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q133838071",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q136565365",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q13668707",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q137170403",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q137433690",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q137458983",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q139502938",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q141655422",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q142214264",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q17011583",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q22254429",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q2920487",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q29885992",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q4167",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q4173984",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5374168",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5445785",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q55956590",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471084",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q87719549",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q97590510",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q97933052",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q98520082",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q100386500",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080206",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080596",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102082194",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110646148",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q113509569",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q113552842",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115205489",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609523",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609549",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122172761",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123301665",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123653566",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587049",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587463",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587838",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587849",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588017",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588105",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070134",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070390",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070642",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338387",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338394",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338400",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338408",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338413",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q133097394",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q139973326",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140923042",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140934536",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140934587",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q15014400",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q18335816",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q19275762",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q26156861",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q28864047",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q28864054",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q33993",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5445799",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5451541",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q54854997",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q55373598",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q60191880",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471087",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7555863",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7937834",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q882517",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q96943615",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q99213573",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080979",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102082094",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q1068874",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q114245074",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919336",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116621737",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609665",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122178982",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122916102",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123705149",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123859743",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124300145",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124360402",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124360594",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124362637",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124428397",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q12618343",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127586928",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587277",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587303",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587527",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588009",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q12859650",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130069911",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070063",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070254",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070597",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070760",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338382",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338391",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338399",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338416",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131632211",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q134126751",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q136219703",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q139969474",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140062281",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q1636567",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q1710238",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q18302297",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q18659265",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q18662775",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q22316310",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23045109",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q28864051",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q30181397",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3207118",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3230585",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471082",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471103",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q63862072",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7627440",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q885975",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102079626",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102079873",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080622",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080921",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080990",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q105621899",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919182",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919407",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919696",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609613",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609716",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122934178",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122934884",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123001918",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123001921",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q126682295",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q126899330",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587065",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587241",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587832",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588107",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q129856004",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130069835",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070002",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070125",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338378",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338385",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338396",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338402",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338411",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338419",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338420",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q132167502",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q133098362",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q134487534",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q137997359",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q138786110",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140934358",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q142214265",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q15107562",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q19289172",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q20741456",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q20741764",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q22703904",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23638005",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q24046100",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3070027",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q328491",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3577528",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5197843",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5839725",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q626425",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q678361",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80200605",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q87749075",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "CAT-05MF2O1",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q101623614",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q101965745",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102080946",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110820897",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q111023439",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q111305324",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116484",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116662666",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609573",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122933457",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123760692",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123766012",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124428368",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124498198",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587060",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587129",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587301",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587792",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587846",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587851",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587965",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588168",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588173",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338380",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338388",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338393",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338407",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338414",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131359226",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131632082",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q133097083",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q133838093",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q134613455",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q134964386",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q136085207",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q136261144",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q136563132",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q136926489",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q137264744",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q1385120",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140923540",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140933888",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q141221829",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q141673318",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q142132856",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q1800283",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q20741479",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q20888385",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q265292",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3207426",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q47902176",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q51097424",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q56089114",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471080",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471088",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q6388883",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80192871",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80312363",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q96055560",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q98523821",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q99509370",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q100437097",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q102079949",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q105621912",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q107136388",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q108655183",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110645974",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110646144",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919023",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116621736",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609527",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609570",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609615",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122934802",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q123597350",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124360348",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124418980",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124498096",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124539982",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127586914",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587052",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587203",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587210",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587225",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587276",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587526",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587966",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588109",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588170",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070237",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131324056",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338390",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338398",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338417",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q137285496",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q138025051",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q138025082",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q138505573",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q139969264",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140922593",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140923279",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140933380",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q18084747",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q20681664",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q2071621",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q20888386",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23389493",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23762717",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q24522389",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q2655782",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q2961245",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q327650",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q4413586",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q48757176",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q54856397",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471098",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q6703298",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7422981",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7715933",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7841560",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7899954",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q796012",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80196674",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80198034",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80199477",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q86086779",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q87658285",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q96409917",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q97163414",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q100510647",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q108139453",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q108865330",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q109369046",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110475431",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q111707926",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q11524427",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115918854",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116207399",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q117729090",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609584",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609706",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q12522664",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q125740412",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127413446",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127586803",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127586999",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587206",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587794",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588063",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588166",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588175",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q129159614",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070522",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070661",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070759",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130706467",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338386",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338395",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338409",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338412",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q136244644",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q138718345",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140054569",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140934443",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q140934506",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q142342532",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q191212",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q22912864",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23759783",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23759848",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q2494975",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q28864055",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3148738",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q351126",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q41980149",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5054749",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q5057595",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q56696077",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q63319303",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q63860935",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q66116253",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80201137",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q857662",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q96409321",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q104042899",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q110474369",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q113527000",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q114053490",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115347055",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115918729",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q115919249",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116278022",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116504811",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q116636378",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q118609617",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q122933508",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124351351",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q124838702",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q125124583",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q126689470",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587050",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587058",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587201",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587238",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587388",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587678",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127587847",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q127588161",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130069822",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130070420",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q130271090",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131325314",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338381",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338389",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338392",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131338424",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131452414",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q131619992",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q135264093",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q135276616",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q135289104",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q138024906",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q138025044",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q142203492",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q142342643",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q15076316",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q1823573",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q18658760",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q18694056",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q22266340",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23638012",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q23946926",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q28648698",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q28864049",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q28864052",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q2934058",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q29912653",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3149976",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q3267304",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q4677658",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q4948958",
+    "reason": "source_not_complete",
+    "sources": [
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q52035646",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q56401421",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471081",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q62471092",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q63860886",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q6731738",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q7864703",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80188532",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80198623",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q80201211",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q85261195",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q87172790",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q96739513",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   },
+   {
+    "id": "Q99203673",
+    "reason": "source_not_complete",
+    "sources": [
+     "wikidata",
+     "enrich"
+    ]
+   }
+  ],
+  "changed": [
+   "Q101435284",
+   "Q102079622",
+   "Q102079673",
+   "Q10224945",
+   "Q10457263",
+   "Q105658382",
+   "Q105749709",
+   "Q105765811",
+   "Q107265489",
+   "Q110169084",
+   "Q110264446",
+   "Q11242901",
+   "Q113318895",
+   "Q114669123",
+   "Q116823022",
+   "Q117225588",
+   "Q117248257",
+   "Q11756714",
+   "Q11783870",
+   "Q1188708",
+   "Q120508549",
+   "Q120798485",
+   "Q122440749",
+   "Q122689319",
+   "Q122944544",
+   "Q123313602",
+   "Q124819554",
+   "Q125675831",
+   "Q125715",
+   "Q12640281",
+   "Q126924742",
+   "Q127586812",
+   "Q127588061",
+   "Q128211807",
+   "Q130070499",
+   "Q131314431",
+   "Q133137484",
+   "Q134006872",
+   "Q136702043",
+   "Q137796942",
+   "Q140069746",
+   "Q140937471",
+   "Q15140473",
+   "Q16034471",
+   "Q17051597",
+   "Q1806570",
+   "Q18219743",
+   "Q1823431",
+   "Q184921",
+   "Q18536617",
+   "Q2001578",
+   "Q20103498",
+   "Q20888882",
+   "Q24190312",
+   "Q270746",
+   "Q28873401",
+   "Q3224819",
+   "Q4923257",
+   "Q5445787",
+   "Q54856189",
+   "Q56316887",
+   "Q60741120",
+   "Q61473821",
+   "Q62024042",
+   "Q72941537",
+   "Q862407",
+   "Q89596354",
+   "REG-FR-0001",
+   "REG-FR-0002",
+   "REG-FR-0003",
+   "REG-GB-0002",
+   "REG-JP-0001",
+   "REG-KR-0008",
+   "REG-KR-0019",
+   "REG-KR-0044",
+   "REG-KR-0049",
+   "REG-KR-0137",
+   "REG-KR-0231",
+   "REG-NL-0001",
+   "REG-SA-0001",
+   "REG-SG-0001",
+   "REG-TW-0001",
+   "SEOUL006",
+   "SEOUL018",
+   "SEOUL022",
+   "SEOUL025",
+   "SEOUL027",
+   "SEOUL033",
+   "SEOUL035",
+   "SEOUL043",
+   "SEOUL044",
+   "SEOUL045",
+   "SEOUL046",
+   "SEOUL048"
+  ],
   "merges": [
    {
     "a": "REG-KR-0057",
@@ -41,30 +3884,58 @@
     "rule": "editorial_merge"
    }
   ],
-  "new": [],
+  "new": [
+   "CAT-08VX4AM",
+   "CAT-0LW7VGW",
+   "CAT-0M67H5V",
+   "CAT-0MQ6OJT",
+   "CAT-0OYNWS3",
+   "CAT-0P833SK",
+   "CAT-0PI2PHJ",
+   "CAT-0XZQYTI",
+   "CAT-12M7NDT",
+   "CAT-1B947PC",
+   "CAT-1HPTKTH",
+   "CAT-1KKOU2O",
+   "CAT-1KUOFRN",
+   "CAT-1L4O1GM",
+   "CAT-1LENN5L",
+   "CAT-1LON8UK",
+   "CAT-1LYMUJJ",
+   "CAT-1MIM1XH",
+   "CAT-1NCKV0E",
+   "CAT-1NMKGPD",
+   "CAT-1QYCJJ2",
+   "CAT-1R8C581",
+   "CAT-1RIBQX0",
+   "CAT-1RSBCLZ",
+   "CAT-1S2AYAY",
+   "CAT-1SCAJZX",
+   "Q1629853"
+  ],
   "removed": []
  },
  "counts": {
   "candidates_awaiting_review": 13,
-  "carried_over": 0,
-  "changed": 0,
-  "collected": 1658,
-  "eligible": 1025,
-  "excluded": 633,
-  "foreign": 729,
-  "hero_candidates_awaiting_review": 212,
+  "carried_over": 473,
+  "changed": 94,
+  "collected": 1651,
+  "eligible": 579,
+  "excluded": 1072,
+  "foreign": 756,
+  "hero_candidates_awaiting_review": 186,
   "kr": 296,
   "kr_with_region": 296,
   "merged": 1,
-  "new": 0,
+  "new": 27,
   "observations": 1725,
-  "observations_kept": 1711,
-  "projects_built": 1658,
-  "published": 1025,
+  "observations_kept": 1698,
+  "projects_built": 1651,
+  "published": 1052,
   "removed": 0,
   "stale": 0,
   "with_hero": 10,
-  "with_images": 389
+  "with_images": 407
  },
  "decisions": [
   {
@@ -443,9 +4314,8 @@
    "by": "claude (visual review of live run 20261020T114517Z)",
    "file": "2026-10-20T12-50-042-set_hero.json",
    "note": "Contact sheet #90 reviewed visually: Bright Brussels: projection across a palace facade.",
-   "project": "Q63319303",
    "reasons": [],
-   "status": "applied",
+   "status": "target_not_found",
    "target": "Q63319303"
   },
   {
@@ -477,11 +4347,8 @@
    "by": "claude (visual review of live run 20261020T114517Z)",
    "file": "2026-10-20T12-50-045-set_hero.json",
    "note": "Contact sheet #72 reviewed visually: A Symphony of Lights: the Hong Kong skyline light and laser show.",
-   "project": "Q1068874",
-   "reasons": [
-    "not_hero:original_too_small"
-   ],
-   "status": "applied",
+   "reasons": [],
+   "status": "target_not_found",
    "target": "Q1068874"
   },
   {
@@ -503,7 +4370,7 @@
    "note": "Contact sheet #1 reviewed visually: Banpo Bridge Moonlight Rainbow Fountain lit at night.",
    "project": "SEOUL045",
    "reasons": [
-    "not_hero:no_media_evidence"
+    "image_not_a_usable_candidate:Banpo Bridge Moonlight Rainbow Fountain at night - 2023-08-14.jpg"
    ],
    "status": "applied",
    "target": "SEOUL045"
@@ -525,9 +4392,8 @@
    "by": "claude (visual review of live run 20261020T114517Z)",
    "file": "2026-10-20T12-50-049-set_hero.json",
    "note": "Contact sheet #83 reviewed visually: Jerusalem Festival of Light: light art on the Old City walls.",
-   "project": "Q4173984",
    "reasons": [],
-   "status": "applied",
+   "status": "target_not_found",
    "target": "Q4173984"
   },
   {
@@ -556,9 +4422,8 @@
    "by": "claude (visual review of contact sheets, run 39417193771)",
    "file": "2026-10-25T14-30-002-unset_hero.json",
    "note": "A neon sign, not the LED media facade of Tauron Arena; my earlier hero choice was wrong.",
-   "project": "Q15014400",
    "reasons": [],
-   "status": "applied",
+   "status": "target_not_found",
    "target": "Q15014400"
   },
   {
@@ -6008,7 +9873,12 @@
    "target": "Q4948958"
   }
  ],
- "errors": [],
+ "errors": [
+  {
+   "message": "time budget exhausted (enrich)",
+   "stage": "enrich"
+  }
+ ],
  "hero_list": [
   {
    "image": "049 Llum BCN, projecció a la façana de l'Ajuntament, pl. Sant Jaume.JPG",
@@ -6029,7 +9899,7 @@
    "note": "Reviewed on hero-candidates contact sheet #90: Bright Brussels: projection across a palace facade.",
    "project": "Q63319303",
    "reasons": [],
-   "status": "hero"
+   "status": "project_not_published"
   },
   {
    "image": "Gabriel Poirier-Galarneau et Vincent Bilodeau, 9X-MTL-, 2015 (18433093181).jpg",
@@ -6042,10 +9912,8 @@
    "image": "Hk-Symphony of Lights 3420.jpg",
    "note": "Reviewed on hero-candidates contact sheet #72: A Symphony of Lights: the Hong Kong skyline light and laser show.",
    "project": "Q1068874",
-   "reasons": [
-    "original_too_small"
-   ],
-   "status": "not_eligible"
+   "reasons": [],
+   "status": "project_not_published"
   },
   {
    "image": "Bucuresti, Romania, Cercul Militar National (2), B-II-m-A-19201.JPG",
@@ -6058,10 +9926,8 @@
    "image": "Banpo Bridge Moonlight Rainbow Fountain at night - 2023-08-14.jpg",
    "note": "Reviewed on hero-candidates contact sheet #1: Banpo Bridge Moonlight Rainbow Fountain lit at night.",
    "project": "SEOUL045",
-   "reasons": [
-    "no_media_evidence"
-   ],
-   "status": "not_eligible"
+   "reasons": [],
+   "status": "image_not_a_usable_candidate"
   },
   {
    "image": "Urba Morphic-Volume 1 - 05.jpg",
@@ -6075,7 +9941,7 @@
    "note": "Reviewed on hero-candidates contact sheet #83: Jerusalem Festival of Light: light art on the Old City walls.",
    "project": "Q4173984",
    "reasons": [],
-   "status": "hero"
+   "status": "project_not_published"
   },
   {
    "image": "보성차밭 빛 축제 (11).jpg",
@@ -6096,21 +9962,21 @@
    "note": "Reviewed on hero-commons-01 contact sheet #3 (2026-10-27): Jinju Namgang Yudeung Festival 2015, lit lantern figures at night; 3264x2448, S97 B11 T2 V54.",
    "project": "Q12618343",
    "reasons": [],
-   "status": "hero"
+   "status": "project_not_published"
   }
  ],
  "http": {
   "api.openverse.org": {
-   "bytes": 194109,
-   "cached": 799,
+   "bytes": 393006,
+   "cached": 438,
    "errors": 1,
    "last_error": "HTTP 403",
-   "ms": 42472,
+   "ms": 98293,
    "not_modified": 0,
-   "ok": 15,
-   "requests": 16,
+   "ok": 31,
+   "requests": 32,
    "statuses": {
-    "200": 15,
+    "200": 31,
     "403": 1
    }
   },
@@ -6126,37 +9992,35 @@
    "statuses": {}
   },
   "commons.wikimedia.org": {
-   "bytes": 757928,
-   "cached": 810,
-   "errors": 0,
-   "last_error": null,
-   "ms": 136612,
+   "bytes": 1776461,
+   "cached": 366,
+   "errors": 1,
+   "last_error": "time budget exhausted (rate_limit_wait)",
+   "ms": 112747,
    "not_modified": 0,
-   "ok": 149,
-   "requests": 149,
+   "ok": 126,
+   "requests": 127,
    "statuses": {
-    "200": 149
+    "200": 126
    }
   },
   "de.wikipedia.org": {
-   "bytes": 2643,
+   "bytes": 0,
    "cached": 2,
    "errors": 0,
    "last_error": null,
-   "ms": 1076,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 2,
-   "requests": 2,
-   "statuses": {
-    "200": 2
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   },
   "en.wikipedia.org": {
-   "bytes": 3264,
-   "cached": 3,
+   "bytes": 2344,
+   "cached": 4,
    "errors": 0,
    "last_error": null,
-   "ms": 321,
+   "ms": 438,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6187,15 +10051,17 @@
    "statuses": {}
   },
   "it.wikipedia.org": {
-   "bytes": 0,
-   "cached": 2,
+   "bytes": 73,
+   "cached": 1,
    "errors": 0,
    "last_error": null,
-   "ms": 0,
+   "ms": 530,
    "not_modified": 0,
-   "ok": 0,
-   "requests": 0,
-   "statuses": {}
+   "ok": 1,
+   "requests": 1,
+   "statuses": {
+    "200": 1
+   }
   },
   "ja.wikipedia.org": {
    "bytes": 0,
@@ -6209,24 +10075,24 @@
    "statuses": {}
   },
   "ko.wikipedia.org": {
-   "bytes": 223,
-   "cached": 20,
+   "bytes": 17069,
+   "cached": 18,
    "errors": 0,
    "last_error": null,
-   "ms": 622,
+   "ms": 9117,
    "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
+   "ok": 10,
+   "requests": 10,
    "statuses": {
-    "200": 1
+    "200": 10
    }
   },
   "live.staticflickr.com": {
-   "bytes": 21741574,
+   "bytes": 20790975,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 2733,
+   "ms": 22777,
    "not_modified": 0,
    "ok": 122,
    "requests": 122,
@@ -6250,20 +10116,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 2142,
-   "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
-   "statuses": {
-    "200": 1
-   }
-  },
-  "overpass-api.de": {
-   "bytes": 767,
-   "cached": 0,
-   "errors": 0,
-   "last_error": null,
-   "ms": 41547,
+   "ms": 1210,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6283,6 +10136,56 @@
    "statuses": {}
   },
   "pt.wikipedia.org": {
+   "bytes": 73,
+   "cached": 2,
+   "errors": 0,
+   "last_error": null,
+   "ms": 602,
+   "not_modified": 0,
+   "ok": 1,
+   "requests": 1,
+   "statuses": {
+    "200": 1
+   }
+  },
+  "query.wikidata.org": {
+   "bytes": 136021,
+   "cached": 76,
+   "errors": 0,
+   "last_error": null,
+   "ms": 123058,
+   "not_modified": 0,
+   "ok": 43,
+   "requests": 43,
+   "statuses": {
+    "200": 43
+   }
+  },
+  "ru.wikipedia.org": {
+   "bytes": 0,
+   "cached": 1,
+   "errors": 0,
+   "last_error": null,
+   "ms": 0,
+   "not_modified": 0,
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
+  },
+  "thumb.wikimedia.org": {
+   "bytes": 15606806,
+   "cached": 0,
+   "errors": 0,
+   "last_error": null,
+   "ms": 48805,
+   "not_modified": 0,
+   "ok": 442,
+   "requests": 442,
+   "statuses": {
+    "200": 442
+   }
+  },
+  "tr.wikipedia.org": {
    "bytes": 0,
    "cached": 3,
    "errors": 0,
@@ -6293,64 +10196,12 @@
    "requests": 0,
    "statuses": {}
   },
-  "query.wikidata.org": {
-   "bytes": 36068,
-   "cached": 85,
-   "errors": 0,
-   "last_error": null,
-   "ms": 214129,
-   "not_modified": 0,
-   "ok": 49,
-   "requests": 49,
-   "statuses": {
-    "200": 49
-   }
-  },
-  "ru.wikipedia.org": {
-   "bytes": 2560,
-   "cached": 1,
-   "errors": 0,
-   "last_error": null,
-   "ms": 394,
-   "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
-   "statuses": {
-    "200": 1
-   }
-  },
-  "thumb.wikimedia.org": {
-   "bytes": 12811971,
-   "cached": 0,
-   "errors": 0,
-   "last_error": null,
-   "ms": 23088,
-   "not_modified": 0,
-   "ok": 417,
-   "requests": 417,
-   "statuses": {
-    "200": 417
-   }
-  },
-  "tr.wikipedia.org": {
-   "bytes": 2595,
-   "cached": 3,
-   "errors": 0,
-   "last_error": null,
-   "ms": 400,
-   "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
-   "statuses": {
-    "200": 1
-   }
-  },
   "upload.wikimedia.org": {
    "bytes": 4385656,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 413,
+   "ms": 476,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6359,16 +10210,16 @@
    }
   },
   "www.wikidata.org": {
-   "bytes": 11963,
+   "bytes": 20044,
    "cached": 20,
-   "errors": 6,
+   "errors": 10,
    "last_error": "api error maxlag",
-   "ms": 10078,
+   "ms": 17564,
    "not_modified": 0,
    "ok": 0,
-   "requests": 24,
+   "requests": 41,
    "statuses": {
-    "200": 24
+    "200": 41
    }
   },
   "zh.wikipedia.org": {
@@ -6386,88 +10237,87 @@
  "image_audit": {
   "cards": {
    "all": {
-    "projects": 1025,
-    "rate_pct": 37.9,
-    "with_valid_card": 388
+    "projects": 1052,
+    "rate_pct": 38.5,
+    "with_valid_card": 405
    },
    "korea": {
     "projects": 296,
-    "rate_pct": 8.1,
-    "with_valid_card": 24
+    "rate_pct": 6.1,
+    "with_valid_card": 18
    },
    "world": {
-    "projects": 729,
-    "rate_pct": 49.9,
-    "with_valid_card": 364
+    "projects": 756,
+    "rate_pct": 51.2,
+    "with_valid_card": 387
    }
   },
   "duplicates_removed": 0,
-  "duplicates_this_run": 14,
-  "images": 2856,
-  "low_res_rejected": 96,
-  "mislinked_rejected": 73,
+  "duplicates_this_run": 10,
+  "images": 2922,
+  "low_res_rejected": 51,
+  "mislinked_rejected": 17,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
-  "person_rejected": 726,
+  "newly_added_valid": 230,
+  "person_rejected": 122,
   "person_removed": 0,
-  "portraits": 3,
+  "portraits": 1,
   "previous_images": 2856,
-  "rechecked_kept": 0,
-  "relevance_verified": 2856,
-  "removed_total": 0
+  "rechecked_kept": 996,
+  "relevance_verified": 1926,
+  "removed_total": 164
  },
  "image_inventory": {
   "all": {
    "by_category": {
-    "1_no_candidate": 306,
-    "2_identity_unverified": 5,
-    "3_rights_review": 4,
-    "4_quality_below": 8,
-    "5_b_usable": 33,
-    "6_context_only": 30,
-    "7_permission_needed": 52,
-    "8_access_needed": 270,
-    "rep_a": 317
+    "1_no_candidate": 312,
+    "2_identity_unverified": 1,
+    "4_quality_below": 2,
+    "5_b_usable": 34,
+    "6_context_only": 40,
+    "7_permission_needed": 57,
+    "8_access_needed": 275,
+    "rep_a": 331
    },
    "by_next_action": {
-    "add_tourapi_key": 270,
+    "add_tourapi_key": 275,
     "approve_review": 1,
-    "request_permission": 63,
-    "search_commons": 341
+    "request_permission": 72,
+    "search_commons": 339
    },
    "by_reason": {
-    "api_key_missing": 270,
-    "context_only": 30,
-    "identity_unclear": 4,
-    "no_candidate": 292,
+    "api_key_missing": 275,
+    "context_only": 40,
+    "no_candidate": 303,
     "no_source_link": 66,
     "pending_review": 1,
-    "resolution_low": 8,
-    "rights_unclear": 4
+    "resolution_low": 2
    },
    "by_status": {
-    "context_only": 37,
-    "none": 636,
+    "context_only": 40,
+    "none": 645,
     "other_only": 2,
-    "representative": 350
+    "representative": 365
    },
    "identity_review": 1,
    "images": {
-    "A": 2031,
-    "B": 293,
-    "C": 532
+    "A": 2209,
+    "B": 324,
+    "C": 389
    },
-   "permission_targets": 63,
-   "projects": 1025,
-   "rate_pct": 34.1,
-   "rep_grade_a": 317,
-   "rep_grade_b": 33,
-   "representative": 350,
-   "rights_review": 15,
-   "without_images": 636
+   "permission_targets": 72,
+   "projects": 1052,
+   "rate_pct": 34.7,
+   "rep_grade_a": 331,
+   "rep_grade_b": 34,
+   "representative": 365,
+   "rights_review": 3,
+   "without_images": 645
   },
   "changes": {
-   "gained": [],
+   "gained": [
+    "Q124819554"
+   ],
    "image_decision_files": [
     "2026-10-25T14-30-000-block_image.json",
     "2026-10-25T14-30-001-block_image.json",
@@ -6910,118 +10760,127 @@
     "2026-11-25T15-30-001-block_image.json"
    ],
    "image_decisions_applied": 439,
-   "lost": [],
-   "net": 0,
+   "lost": [
+    "REG-FR-0001",
+    "REG-FR-0002",
+    "REG-FR-0003",
+    "REG-GB-0002",
+    "REG-KR-0019",
+    "REG-KR-0049",
+    "REG-NL-0001",
+    "SEOUL006",
+    "SEOUL027",
+    "SEOUL035",
+    "SEOUL044",
+    "SEOUL045",
+    "SEOUL046"
+   ],
+   "net": -12,
    "new_image_approvals": 0,
    "new_image_decisions": 0,
-   "previous_at": "2026-12-06T13:49:52.923Z",
+   "previous_at": "2026-12-06T20:00:12.132Z",
    "previous_representative": 350
   },
   "definition": "representative = a project with at least one photo of grade A or B (rights, identity and quality per art-photo-policy.js); rate = representative / published projects; grade C context photos never count",
   "korea": {
    "by_category": {
     "2_identity_unverified": 1,
-    "4_quality_below": 2,
     "5_b_usable": 2,
-    "6_context_only": 5,
-    "8_access_needed": 270,
-    "rep_a": 16
+    "6_context_only": 9,
+    "7_permission_needed": 1,
+    "8_access_needed": 275,
+    "rep_a": 8
    },
    "by_next_action": {
-    "add_tourapi_key": 270,
+    "add_tourapi_key": 275,
     "approve_review": 1,
-    "request_permission": 4,
-    "search_commons": 3
+    "request_permission": 8,
+    "search_commons": 2
    },
    "by_reason": {
-    "api_key_missing": 270,
-    "context_only": 5,
-    "pending_review": 1,
-    "resolution_low": 2
+    "api_key_missing": 275,
+    "context_only": 9,
+    "no_candidate": 1,
+    "pending_review": 1
    },
    "by_status": {
-    "context_only": 6,
-    "none": 271,
+    "context_only": 9,
+    "none": 276,
     "other_only": 1,
-    "representative": 18
+    "representative": 10
    },
    "identity_review": 1,
    "images": {
-    "A": 62,
+    "A": 53,
     "B": 5,
-    "C": 118
+    "C": 53
    },
-   "permission_targets": 4,
+   "permission_targets": 8,
    "projects": 296,
-   "rate_pct": 6.1,
-   "rep_grade_a": 16,
+   "rate_pct": 3.4,
+   "rep_grade_a": 8,
    "rep_grade_b": 2,
-   "representative": 18,
-   "rights_review": 2,
-   "without_images": 271
+   "representative": 10,
+   "rights_review": 1,
+   "without_images": 276
   },
   "tourapi_key": false,
   "world": {
    "by_category": {
-    "1_no_candidate": 306,
-    "2_identity_unverified": 4,
-    "3_rights_review": 4,
-    "4_quality_below": 6,
-    "5_b_usable": 31,
-    "6_context_only": 25,
-    "7_permission_needed": 52,
-    "rep_a": 301
+    "1_no_candidate": 312,
+    "4_quality_below": 2,
+    "5_b_usable": 32,
+    "6_context_only": 31,
+    "7_permission_needed": 56,
+    "rep_a": 323
    },
    "by_next_action": {
-    "request_permission": 59,
-    "search_commons": 338
+    "request_permission": 64,
+    "search_commons": 337
    },
    "by_reason": {
-    "context_only": 25,
-    "identity_unclear": 4,
-    "no_candidate": 292,
+    "context_only": 31,
+    "no_candidate": 302,
     "no_source_link": 66,
-    "resolution_low": 6,
-    "rights_unclear": 4
+    "resolution_low": 2
    },
    "by_status": {
     "context_only": 31,
-    "none": 365,
+    "none": 369,
     "other_only": 1,
-    "representative": 332
+    "representative": 355
    },
    "identity_review": 0,
    "images": {
-    "A": 1969,
-    "B": 288,
-    "C": 414
+    "A": 2156,
+    "B": 319,
+    "C": 336
    },
-   "permission_targets": 59,
-   "projects": 729,
-   "rate_pct": 45.5,
-   "rep_grade_a": 301,
-   "rep_grade_b": 31,
-   "representative": 332,
-   "rights_review": 13,
-   "without_images": 365
+   "permission_targets": 64,
+   "projects": 756,
+   "rate_pct": 47,
+   "rep_grade_a": 323,
+   "rep_grade_b": 32,
+   "representative": 355,
+   "rights_review": 2,
+   "without_images": 369
   }
  },
  "images": {
   "awaiting_review": 0,
-  "below_threshold": 18,
+  "below_threshold": 7,
   "by_provider": {
-   "commons": 2842,
+   "commons": 1914,
    "editor": 4,
-   "openverse": 10
+   "openverse": 8
   },
-  "candidates": 7509,
+  "candidates": 5205,
   "contact_sheets": [
    "hero-commons-01.jpg",
    "hero-commons-02.jpg",
    "hero-commons-03.jpg",
    "hero-commons-04.jpg",
    "hero-commons-05.jpg",
-   "hero-commons-06.jpg",
    "hero-editor-01.jpg",
    "hero-openverse-01.jpg",
    "featured-commons-01.jpg",
@@ -7033,8 +10892,6 @@
    "featured-commons-07.jpg",
    "featured-commons-08.jpg",
    "featured-commons-09.jpg",
-   "featured-commons-10.jpg",
-   "featured-commons-11.jpg",
    "featured-editor-01.jpg",
    "cards-01.jpg",
    "cards-02.jpg",
@@ -7042,86 +10899,80 @@
    "cards-04.jpg",
    "cards-05.jpg",
    "cards-06.jpg",
-   "cards-07.jpg",
-   "cards-08.jpg",
-   "cards-09.jpg",
    "review-openverse-01.jpg",
    "review-openverse-02.jpg",
    "review-openverse-03.jpg"
   ],
   "depicts_errors": 0,
-  "depicts_searches": 20,
-  "duplicates": 14,
+  "depicts_searches": 4,
+  "duplicates": 10,
   "hero": 4,
-  "identity_rejected": 4442,
-  "institution_context": 103,
+  "identity_rejected": 977,
+  "institution_context": 28,
   "kept_demoted_context": 0,
   "kept_dropped_irrelevant": 0,
   "kept_dropped_person": 0,
   "kept_dropped_unverified": 0,
   "kept_previous": 0,
   "measure_errors": 0,
-  "measured": 0,
-  "none": 636,
+  "measured": 13,
+  "none": 351,
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 99,
-   "x-ratelimit-available-anon_sustained": 985
+   "x-ratelimit-available-anon_burst": 90,
+   "x-ratelimit-available-anon_sustained": 969
   },
-  "pageimage_projects": 6,
-  "pageimage_requests": 6,
-  "portraits": 3,
-  "processed": 1025,
+  "pageimage_projects": 0,
+  "pageimage_requests": 0,
+  "portraits": 0,
+  "processed": 579,
   "provider_errors": {
    "openverse": 1
   },
   "provider_new_requests": {
-   "openverse": 16
+   "openverse": 32
   },
   "provider_rejected": {
-   "openverse:identity_unproven": 4442,
-   "openverse:interior_unrelated_to_work": 35,
-   "openverse:name": 43,
-   "openverse:rights": 33,
-   "openverse:subject": 666
+   "openverse:identity_unproven": 977,
+   "openverse:interior_unrelated_to_work": 8,
+   "openverse:name": 4,
+   "openverse:rights": 1,
+   "openverse:subject": 86
   },
   "provider_requests": {
-   "openverse": 815
+   "openverse": 470
   },
-  "provider_unverified": 488,
-  "quality_fetched": 0,
-  "quality_measured": 0,
+  "provider_unverified": 459,
+  "quality_fetched": 12,
+  "quality_measured": 12,
   "rejected": {
-   "extreme_aspect": 26,
-   "interior_unrelated_to_work": 6,
-   "missing_file": 1,
-   "rights:commons_deletion_or_permission_issue": 3,
-   "rights:foreign_no_freedom_of_panorama": 4,
-   "rights:license_not_allowed": 40,
-   "subject:object_or_animal": 15,
-   "subject:people_or_event": 61,
-   "subject:person": 8,
-   "too_small": 76
+   "extreme_aspect": 21,
+   "interior_unrelated_to_work": 4,
+   "rights:license_not_allowed": 10,
+   "subject:object_or_animal": 6,
+   "subject:people_or_event": 33,
+   "subject:person": 2,
+   "too_small": 35
   },
   "review_tiles": 120,
-  "review_waiting": 150,
-  "thumbnails_fetched": 0
+  "review_waiting": 169,
+  "thumbnails_fetched": 13
  },
  "invalid_records": [],
  "places": {
-  "aggregate_name": 23,
+  "aggregate_name": 22,
   "by_rule": {
    "file_geotags": 16,
-   "parent_category": 92,
-   "parent_item": 23
+   "parent_category": 127,
+   "parent_item": 26
   },
-  "candidates": 294,
+  "candidates": 284,
   "capped": 0,
-  "conflict": 16,
-  "duplicate_of_project": 2,
-  "geotag_requests": 0,
-  "no_evidence": 94,
-  "part_of_project": 28,
-  "recovered": 131,
+  "conflict": 14,
+  "duplicate_of_project": 3,
+  "geotag_requests": 17,
+  "no_evidence": 20,
+  "partial": true,
+  "recovered": 169,
   "region_candidates": 2
  },
  "public_data": {
@@ -7158,7 +11009,6 @@
   "live.staticflickr.com": "reachable",
   "nl.wikipedia.org": "reachable",
   "openapi.seoul.go.kr:8088": "reachable",
-  "overpass-api.de": "reachable",
   "pl.wikipedia.org": "reachable",
   "pt.wikipedia.org": "reachable",
   "query.wikidata.org": "reachable",
@@ -7209,18 +11059,18 @@
  },
  "review_queue": {
   "candidates": 13,
-  "hero_candidates": 212
+  "hero_candidates": 186
  },
  "run": {
   "budget_minutes": 35,
   "build_id": "20261206T024401Z-1efeac93",
   "drop_guard": null,
-  "duration_ms": 1385521,
-  "finished_at": "2026-12-06T20:23:17.653Z",
-  "number": 236,
-  "publish": "unchanged",
-  "started_at": "2026-12-06T20:00:12.132Z",
-  "status": "partial",
+  "duration_ms": 1527527,
+  "finished_at": "2026-12-07T02:35:58.830Z",
+  "number": 237,
+  "publish": "kept_previous_enrich_incomplete",
+  "started_at": "2026-12-07T02:10:31.303Z",
+  "status": "kept_previous_enrich_incomplete",
   "user_agent": "LightArchitectureArchive/0.18 (+https://remona8787.github.io/; remona56@hanmail.net)",
   "validation_errors": []
  },
@@ -7228,11 +11078,11 @@
  "sources": {
   "commons": {
    "consecutive_failures": 0,
-   "duration_ms": 16578,
+   "duration_ms": 17377,
    "errors": [],
    "items": 387,
    "korea_items": 4,
-   "last_success": "2026-12-06T20:00:12.132Z",
+   "last_success": "2026-12-07T02:10:31.303Z",
    "status": "ok",
    "warnings": []
   },
@@ -7240,52 +11090,40 @@
    "consecutive_failures": 0,
    "errors": [],
    "items": 370,
-   "last_success": "2026-12-06T20:00:12.132Z",
+   "last_success": "2026-12-07T02:10:31.303Z",
    "status": "ok"
   },
   "enrich": {
    "consecutive_failures": 0,
-   "duration_ms": 282604,
+   "duration_ms": 671687,
    "errors": [
     {
-     "ids": "Q12595995|Q137534503|Q7676551|Q105621899|Q110044129|Q111082059|Q11242901|Q115918854|Q115919407|Q116504811|Q118609491|Q118609538|Q118609564|Q118609622|Q120720724|Q121422614|Q122440749|Q123760692|Q124362637|Q124498096|Q124498198|Q127387179|Q127586812|Q127587241|Q127587526",
-     "message": "maxlag: Waiting for wdqs1011: 177.81666666667 seconds lagged.",
-     "stage": "enrich"
-    },
-    {
-     "ids": "Q127587678|Q127587966|Q130069822|Q130392129|Q131325314|Q131338387|Q131338388|Q131619992|Q133097083|Q134487534|Q135232969|Q137592110|Q137803901|Q1385120|Q138515200|Q139714874|Q139831357|Q140933380|Q141221829|Q20741456|Q2372570|Q27766940|Q28864054|Q327650|Q351126",
-     "message": "maxlag: Waiting for wdqs1013: 179.81666666667 seconds lagged.",
-     "stage": "enrich"
-    },
-    {
-     "ids": "Q60191880|Q604945|Q6586927|Q7915891|Q87172790|Q882517|Q92413923|Q92413936|Q96409321|Q96943615|Q96994640|Q98523821|Q98823844",
-     "message": "maxlag: Waiting for wdqs1011: 180.81666666667 seconds lagged.",
-     "stage": "enrich"
+     "message": "time budget exhausted (enrich)"
     }
    ],
-   "items": 1111,
+   "items": 0,
    "last_success": "2026-12-06T07:39:36.223Z",
    "status": "partial"
   },
   "links": {
    "consecutive_failures": 0,
    "errors": [],
-   "from_cache": 608,
-   "items": 44,
-   "last_success": "2026-12-06T20:00:12.132Z",
+   "from_cache": 520,
+   "items": 26,
+   "last_success": "2026-12-07T02:10:31.303Z",
    "status": "ok",
    "unchecked": 0
   },
   "overpass": {
    "consecutive_failures": 0,
    "errors": [],
-   "items": 6,
-   "last_success": "2026-12-06T20:00:12.132Z",
+   "items": 0,
+   "last_success": "2026-12-07T02:10:31.303Z",
    "status": "ok"
   },
   "seoul_events": {
    "consecutive_failures": 0,
-   "duration_ms": 2144,
+   "duration_ms": 1211,
    "errors": [],
    "items": 0,
    "last_success": null,
@@ -7304,24 +11142,24 @@
   },
   "web": {
    "consecutive_failures": 0,
-   "duration_ms": 75589,
+   "duration_ms": 75350,
    "errors": [
     {
      "http_status": null,
      "message": "network error: fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))",
-     "rule": "gdelt:GDELT pt · media facade",
+     "rule": "gdelt:GDELT zh · media facade",
      "stage": "web_fetch",
-     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Aportuguese&mode=ArtList&format=json&maxrecords=250&timespan=39h&sort=DateDesc"
+     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Achinese&mode=ArtList&format=json&maxrecords=250&timespan=39h&sort=DateDesc"
     },
     {
-     "http_status": null,
-     "message": "network error: fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))",
-     "rule": "gdelt:GDELT ru · media facade",
+     "http_status": 429,
+     "message": "HTTP 429",
+     "rule": "gdelt:GDELT tr · media facade",
      "stage": "web_fetch",
-     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Arussian&mode=ArtList&format=json&maxrecords=250&timespan=39h&sort=DateDesc"
+     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Aturkish&mode=ArtList&format=json&maxrecords=250&timespan=13d&sort=DateDesc"
     }
    ],
-   "items": 10,
+   "items": 9,
    "last_success": "2026-12-06T02:44:01.106Z",
    "rules": [
     {
@@ -7333,7 +11171,7 @@
      "errors": 1,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT pt · media facade",
+     "key": "gdelt:GDELT zh · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
@@ -7348,7 +11186,7 @@
      "errors": 1,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT ru · media facade",
+     "key": "gdelt:GDELT tr · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
@@ -7373,11 +11211,11 @@
      "dropped": {
       "duplicate_url": 0,
       "invalid": 0,
-      "prefilter": 9
+      "prefilter": 10
      },
      "errors": 0,
      "fetched": 10,
-     "kept": 1,
+     "kept": 0,
      "key": "rss:designboom",
      "kind": "rss",
      "not_modified": false,
@@ -7501,12 +11339,12 @@
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT tr · media facade",
+     "key": "gdelt:GDELT pt · media facade",
      "reason": "rotation",
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT zh · media facade",
+     "key": "gdelt:GDELT ru · media facade",
      "reason": "rotation",
      "status": "skipped"
     }
@@ -7515,18 +11353,18 @@
   },
   "wikidata": {
    "consecutive_failures": 0,
-   "duration_ms": 480626,
+   "duration_ms": 397426,
    "errors": [
     {
-     "message": "maxlag: Waiting for wdqs1011: 169.81666666667 seconds lagged.",
+     "message": "maxlag: Waiting for wdqs1011: 540.8 seconds lagged.",
      "stage": "discovery"
     },
     {
-     "message": "maxlag: Waiting for wdqs1011: 171.8 seconds lagged.",
+     "message": "maxlag: Waiting for wdqs1011: 541.8 seconds lagged.",
      "stage": "discovery"
     },
     {
-     "message": "maxlag: Waiting for wdqs1011: 172.8 seconds lagged.",
+     "message": "maxlag: Waiting for wdqs1011: 543.8 seconds lagged.",
      "stage": "korea_probes"
     }
    ],
@@ -7539,45 +11377,45 @@
   },
   "wikipedia": {
    "consecutive_failures": 0,
-   "duration_ms": 5473,
+   "duration_ms": 12332,
    "errors": [],
    "items": 286,
    "korea_items": 90,
-   "last_success": "2026-12-06T20:00:12.132Z",
+   "last_success": "2026-12-07T02:10:31.303Z",
    "status": "ok"
   }
  },
  "stages": {
   "contact_sheets": {
-   "duration_ms": 153245,
+   "duration_ms": 143238,
    "status": "ok"
   },
   "enrich": {
-   "duration_ms": 282604,
+   "duration_ms": 671688,
    "status": "ok"
   },
   "images": {
-   "duration_ms": 169924,
+   "duration_ms": 191048,
    "status": "ok"
   },
   "links": {
-   "duration_ms": 252040,
+   "duration_ms": 100033,
    "status": "ok"
   },
   "overpass": {
-   "duration_ms": 41551,
+   "duration_ms": 1,
    "status": "ok"
   },
   "places": {
-   "duration_ms": 2894,
-   "status": "ok"
+   "duration_ms": 22604,
+   "status": "partial"
   },
   "resolve": {
-   "duration_ms": 205,
+   "duration_ms": 131,
    "status": "ok"
   },
   "sources": {
-   "duration_ms": 480626,
+   "duration_ms": 397427,
    "status": "ok"
   }
  },

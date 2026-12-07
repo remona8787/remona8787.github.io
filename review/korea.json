@@ -1,6 +1,6 @@
 {
  "about": "Korea first: the live first-level divisions of South Korea (wd:Q884 p:P150 with ISO 3166-2 codes) and the region each maps to, the configured expectations compared with them, the Korean class instances per class, and the kr_region decision of every Korean project with the rule that made it.",
- "at": "2026-12-06T20:00:12.132Z",
+ "at": "2026-12-07T02:10:31.303Z",
  "class_instances": {
   "Q110409771": 0,
   "Q1136999": 0,
@@ -80,36 +80,7 @@
    "rule": "commons_parent_gazetteer_place"
   },
   {
-   "id": "Q12618343",
-   "name": "진주남강유등축제",
-   "qid": "Q12618343",
-   "region": "busan_ulsan_gyeongnam",
-   "rule": "p131",
-   "via": "Q41151"
-  },
-  {
-   "id": "Q12859650",
-   "matches": [
-    {
-     "region": "seoul",
-     "token": "seoul"
-    }
-   ],
-   "name": "서울빛초롱축제",
-   "qid": "Q12859650",
-   "region": "seoul",
-   "rule": "city_gazetteer_division"
-  },
-  {
-   "id": "Q15076316",
-   "name": "Tower Infinity",
-   "qid": "Q15076316",
-   "region": "gyeonggi_incheon",
-   "rule": "p131",
-   "via": "Q20934"
-  },
-  {
-   "id": "Q3247002",
+   "id": "Q18732882",
    "matches": [
     {
      "region": "seoul",
@@ -120,14 +91,27 @@
      "token": "seoul"
     }
    ],
-   "name": "정월 대보름",
-   "qid": "Q3247002",
+   "name": "Daeboreum",
+   "qid": "Q18732882",
    "region": "seoul",
    "rule": "commons_parent_gazetteer_division"
   },
   {
+   "id": "Q55248927",
+   "matches": [
+    {
+     "region": "seoul",
+     "token": "seoul"
+    }
+   ],
+   "name": "Seoul Lantern Festival",
+   "qid": "Q55248927",
+   "region": "seoul",
+   "rule": "city_gazetteer_division"
+  },
+  {
    "id": "Q625724",
-   "name": "연등회",
+   "name": "Lotus Lantern Festival",
    "qid": "Q625724",
    "region": null,
    "rule": "unknown"
@@ -2410,12 +2394,12 @@
  },
  "probes": [],
  "regions": {
-  "busan_ulsan_gyeongnam": 49,
+  "busan_ulsan_gyeongnam": 48,
   "daegu_gyeongbuk": 28,
   "daejeon_sejong_chungcheong": 36,
   "gangwon": 16,
   "gwangju_jeolla": 37,
-  "gyeonggi_incheon": 42,
+  "gyeonggi_incheon": 41,
   "jeju": 13,
   "seoul": 76
  },
@@ -2424,15 +2408,11 @@
   "decisions": [
    {
     "accepted": false,
-    "name": "유등로",
-    "p31_labels": [
-     "road"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q117431666",
     "reasons": [
-     "not_a_place",
-     "no_place_event_or_work_class",
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:유등"
@@ -2440,27 +2420,24 @@
    },
    {
     "accepted": false,
-    "name": "유등면",
-    "p31_labels": [
-     "myeon"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q12609732",
     "reasons": [
-     "no_place_event_or_work_class",
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:유등"
     ]
    },
    {
-    "accepted": true,
-    "name": "진주남강유등축제",
-    "p31_labels": [
-     "festival"
-    ],
+    "accepted": false,
+    "name": null,
+    "p31_labels": [],
     "qid": "Q12618343",
-    "reasons": [],
+    "reasons": [
+     "no_wikidata_facts"
+    ],
     "terms": [
      "lantern festival",
      "label:유등",
@@ -2468,13 +2445,13 @@
     ]
    },
    {
-    "accepted": true,
-    "name": "서울빛초롱축제",
-    "p31_labels": [
-     "festival"
-    ],
+    "accepted": false,
+    "name": null,
+    "p31_labels": [],
     "qid": "Q12859650",
-    "reasons": [],
+    "reasons": [
+     "no_wikidata_facts"
+    ],
     "terms": [
      "lantern festival",
      "label:빛초롱"
@@ -2482,15 +2459,11 @@
    },
    {
     "accepted": false,
-    "name": "벨벳톡",
-    "p31_labels": [
-     "website"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q140384772",
     "reasons": [
-     "excluded_class:website",
-     "not_a_place",
-     "no_place_event_or_work_class"
+     "no_wikidata_facts"
     ],
     "terms": [
      "몰입형"
@@ -2498,15 +2471,11 @@
    },
    {
     "accepted": false,
-    "name": "여수 연등동 벅수",
-    "p31_labels": [
-     "cultural heritage"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q19349631",
     "reasons": [
-     "not_a_place",
-     "no_place_event_or_work_class",
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:연등"
@@ -2514,14 +2483,11 @@
    },
    {
     "accepted": false,
-    "name": "유등초등학교",
-    "p31_labels": [
-     "primary school"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q19657389",
     "reasons": [
-     "no_place_event_or_work_class",
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:유등"
@@ -2529,15 +2495,11 @@
    },
    {
     "accepted": false,
-    "name": "송도달빛축제공원역",
-    "p31_labels": [
-     "metro station",
-     "terminus",
-     "underground station"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q31178299",
     "reasons": [
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:빛축제"
@@ -2545,15 +2507,11 @@
    },
    {
     "accepted": false,
-    "name": "부산 연등사 영산회상도",
-    "p31_labels": [
-     "cultural heritage"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q55730415",
     "reasons": [
-     "not_a_place",
-     "no_place_event_or_work_class",
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:연등"
@@ -2561,28 +2519,24 @@
    },
    {
     "accepted": false,
-    "name": "부산 연등사 석조지장보살좌상",
-    "p31_labels": [
-     "cultural heritage"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q61093278",
     "reasons": [
-     "not_a_place",
-     "no_place_event_or_work_class",
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:연등"
     ]
    },
    {
-    "accepted": true,
-    "name": "연등회",
-    "p31_labels": [
-     "festival"
-    ],
+    "accepted": false,
+    "name": null,
+    "p31_labels": [],
     "qid": "Q625724",
-    "reasons": [],
+    "reasons": [
+     "no_wikidata_facts"
+    ],
     "terms": [
      "lantern festival",
      "label:연등"
@@ -2590,15 +2544,11 @@
    },
    {
     "accepted": false,
-    "name": "부산 연등사 석가영산회상도",
-    "p31_labels": [
-     "cultural heritage"
-    ],
+    "name": null,
+    "p31_labels": [],
     "qid": "Q65255554",
     "reasons": [
-     "not_a_place",
-     "no_place_event_or_work_class",
-     "label_match_not_work_or_event"
+     "no_wikidata_facts"
     ],
     "terms": [
      "label:연등"
