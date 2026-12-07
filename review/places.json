@@ -1,6 +1,6 @@
 {
  "about": "Country and location recovery (lib/places.mjs): projects whose only eligibility failures were a missing country or location, the evidence found (parent categories and their items, the category name, file geotags inside country borders, the item coordinates; the Wikipedia language as weak corroboration only) and the decision. Conflicting evidence leaves a project excluded.",
- "at": "2026-12-07T08:20:11.467Z",
+ "at": "2026-12-07T14:30:31.721Z",
  "decisions": [
   {
    "before": {
@@ -85,20 +85,52 @@
   },
   {
    "before": {
-    "country": "KR",
+    "country": null,
     "located": false
    },
-   "category": "Category:Daeboreum",
+   "category": "Category:Infinity mirrors",
    "corroborated": false,
    "country": null,
+   "evidence": [],
+   "geotags": {
+    "center": null,
+    "countries": {
+     "AT": 2,
+     "BE": 1,
+     "ES": 2,
+     "IN": 1,
+     "LA": 1,
+     "RU": 1,
+     "SG": 1,
+     "TR": 2,
+     "US": 2
+    },
+    "n": 13
+   },
+   "id": "Q11412391",
+   "name": "infinity mirror",
+   "outcome": "conflict",
+   "qid": "Q11412391",
+   "reason": "geotags in several countries: {\"BE\":1,\"AT\":2,\"US\":2,\"LA\":1,\"ES\":2,\"TR\":2,\"IN\":1,\"RU\":1,\"SG\":1}",
+   "rule": null,
+   "votes": {}
+  },
+  {
+   "before": {
+    "country": "JP",
+    "located": false
+   },
+   "category": "Category:Tanabata",
+   "corroborated": false,
+   "country": "JP",
    "evidence": [
     {
-     "city": "Seoul",
-     "country": "KR",
+     "city": null,
+     "country": "JP",
      "detail": {
-      "category": "Category:Festivals in Seoul",
+      "category": "Category:August in Japan",
       "matched": [
-       "Seoul"
+       "Japan"
       ]
      },
      "kind": "parent_category",
@@ -106,59 +138,160 @@
     },
     {
      "city": null,
-     "country": "KR",
+     "country": "JP",
      "detail": {
-      "category": "Category:Lantern festivals in South Korea",
+      "category": "Category:Festivals of lights in Japan",
       "matched": [
-       "South Korea"
+       "Japan"
       ]
      },
      "kind": "parent_category",
      "strength": "strong"
     },
     {
-     "city": "Seoul",
-     "country": "KR",
+     "city": null,
+     "country": "JP",
      "detail": {
-      "category": "Category:Night in Seoul",
+      "category": "Category:July in Japan",
       "matched": [
-       "Seoul"
+       "Japan"
       ]
      },
      "kind": "parent_category",
      "strength": "strong"
     },
     {
-     "country": "KP",
+     "city": null,
+     "country": "JP",
      "detail": {
-      "item": "Q505203",
-      "via": "Q423"
+      "category": "Category:Paper lanterns in Japan",
+      "matched": [
+       "Japan"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "JP",
+     "detail": {
+      "category": "Category:Prayer in Japan",
+      "matched": [
+       "Japan"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "JP",
+     "detail": {
+      "category": "Category:Religious festivals in Japan",
+      "matched": [
+       "Japan"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "JP",
+     "detail": {
+      "category": "Category:Summer traditions in Japan",
+      "matched": [
+       "Japan"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "country": "JP",
+     "detail": {
+      "item": "Q1193996",
+      "via": "Q17"
      },
      "kind": "parent_item",
+     "strength": "strong"
+    },
+    {
+     "country": "JP",
+     "detail": {
+      "item": "Q13423122",
+      "via": "Q17"
+     },
+     "kind": "parent_item",
+     "strength": "strong"
+    },
+    {
+     "country": "JP",
+     "detail": {
+      "countries": {
+       "BR": 1,
+       "JP": 17,
+       "US": 1
+      },
+      "files": 19
+     },
+     "kind": "file_geotags",
      "strength": "strong"
     }
    ],
    "geotags": {
     "center": null,
+    "countries": {
+     "BR": 1,
+     "JP": 17,
+     "US": 1
+    },
+    "n": 19
+   },
+   "id": "Q1193996",
+   "located_after": false,
+   "name": "Tanabata",
+   "outcome": "recovered",
+   "qid": "Q1193996",
+   "reason": null,
+   "rule": "parent_category",
+   "votes": {
+    "JP": [
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "parent_item",
+     "parent_item",
+     "file_geotags"
+    ]
+   }
+  },
+  {
+   "before": {
+    "country": null,
+    "located": false
+   },
+   "category": "Category:Dreamachine",
+   "corroborated": false,
+   "country": null,
+   "evidence": [],
+   "geotags": {
+    "center": null,
     "countries": {},
     "n": 0
    },
-   "id": "Q18732882",
-   "name": "Daeboreum",
-   "outcome": "conflict",
-   "qid": "Q18732882",
-   "reason": "strong evidence names KP and KR",
+   "id": "Q60393",
+   "name": "Dreamachine",
+   "outcome": "no_evidence",
+   "qid": "Q60393",
+   "reason": null,
    "rule": null,
-   "votes": {
-    "KP": [
-     "parent_item"
-    ],
-    "KR": [
-     "parent_category",
-     "parent_category",
-     "parent_category"
-    ]
-   }
+   "votes": {}
   },
   {
    "before": {
@@ -942,6 +1075,57 @@
     "country": null,
     "located": false
    },
+   "category": "Category:Classical spectacular",
+   "city": "Melbourne",
+   "corroborated": false,
+   "country": "AU",
+   "evidence": [
+    {
+     "city": "Melbourne",
+     "country": "AU",
+     "detail": {
+      "category": "Category:Events in Melbourne",
+      "matched": [
+       "Melbourne"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "country": "AU",
+     "detail": {
+      "item": "Q222878",
+      "via": "Q408"
+     },
+     "kind": "parent_item",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": null,
+    "countries": {},
+    "n": 0
+   },
+   "id": "CAT-05MF2O1",
+   "located_after": true,
+   "name": "Classical spectacular",
+   "outcome": "recovered",
+   "qid": null,
+   "reason": null,
+   "rule": "parent_category",
+   "votes": {
+    "AU": [
+     "parent_category",
+     "parent_item"
+    ]
+   }
+  },
+  {
+   "before": {
+    "country": null,
+    "located": false
+   },
    "category": "Category:150 ans du Viaduc de Morlaix",
    "corroborated": false,
    "country": "FR",
@@ -1385,9 +1569,8 @@
     "located": false
    },
    "category": "Category:Cathédrale Saint-Jean de Lyon lors de la Fête des Lumières",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -1420,11 +1603,11 @@
     "n": 0
    },
    "id": "CAT-08VX4AM",
-   "located_after": true,
    "name": "Cathédrale Saint-Jean de Lyon lors de la Fête des Lumières",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -3278,9 +3461,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2005",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -3325,11 +3507,11 @@
     "n": 0
    },
    "id": "CAT-0LW7VGW",
-   "located_after": true,
    "name": "Fête des lumières 2005",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -3395,9 +3577,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2004",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -3454,11 +3635,11 @@
     "n": 0
    },
    "id": "CAT-0M67H5V",
-   "located_after": true,
    "name": "Fête des lumières 2004",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -3562,9 +3743,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2006",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -3609,11 +3789,11 @@
     "n": 0
    },
    "id": "CAT-0MQ6OJT",
-   "located_after": true,
    "name": "Fête des lumières 2006",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -3792,9 +3972,8 @@
     "located": false
    },
    "category": "Category:Place des Terreaux durant la Fête des Lumières",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -3841,11 +4020,11 @@
     "n": 2
    },
    "id": "CAT-0OYNWS3",
-   "located_after": true,
    "name": "Place des Terreaux durant la Fête des Lumières",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -3861,9 +4040,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2009",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -3908,11 +4086,11 @@
     "n": 0
    },
    "id": "CAT-0P833SK",
-   "located_after": true,
    "name": "Fête des lumières 2009",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -3978,9 +4156,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2008",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -4027,11 +4204,11 @@
     "n": 1
    },
    "id": "CAT-0PI2PHJ",
-   "located_after": true,
    "name": "Fête des lumières 2008",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -4822,13 +4999,8 @@
     "located": false
    },
    "category": "Category:Place Bellecour pendant la Fête des Lumières",
-   "center": {
-    "file": "Lyon 2e - Place Bellecour - Installations pour la fête des lumières 2021.jpeg",
-    "lat": 45.758587,
-    "lng": 4.831498
-   },
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "country": "FR",
@@ -4854,11 +5026,11 @@
     "n": 8
    },
    "id": "CAT-0XZQYTI",
-   "located_after": true,
    "name": "Place Bellecour pendant la Fête des Lumières",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "file_geotags",
    "votes": {
     "FR": [
@@ -5014,6 +5186,86 @@
    "reason": "geotags in several countries: {\"TW\":2,\"AT\":1,\"IN\":15,\"IT\":2,\"DE\":28,\"TR\":1,\"PT\":1,\"US\":1,\"JP\":1,\"ES\":1,\"LA\":1}",
    "rule": null,
    "votes": {}
+  },
+  {
+   "before": {
+    "country": null,
+    "located": true
+   },
+   "category": "Category:Sports venues in Russia",
+   "corroborated": false,
+   "country": null,
+   "evidence": [
+    {
+     "city": null,
+     "country": "RU",
+     "detail": {
+      "category": "Category:Entertainment venues in Russia",
+      "matched": [
+       "Russia"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "RU",
+     "detail": {
+      "category": "Category:Event venues in Russia",
+      "matched": [
+       "Russia"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "RU",
+     "detail": {
+      "category": "Category:Sports in Russia",
+      "matched": [
+       "Russia"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "RU",
+     "detail": {
+      "category": "Category:Sports venues in Russia",
+      "matched": [
+       "Russia"
+      ]
+     },
+     "kind": "category_name",
+     "strength": "strong"
+    }
+   ],
+   "geotags": {
+    "center": null,
+    "countries": {
+     "RU": 1
+    },
+    "n": 1
+   },
+   "id": "CAT-0ZEDHAY",
+   "name": "Sports venues in Russia",
+   "outcome": "aggregate_name",
+   "qid": null,
+   "reason": "a category of things in a country",
+   "rule": "parent_category",
+   "votes": {
+    "RU": [
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "category_name"
+    ]
+   }
   },
   {
    "before": {
@@ -5346,13 +5598,8 @@
     "located": false
    },
    "category": "Category:Fontaine des Jacobins pendant la fête des Lumières",
-   "center": {
-    "file": "La fontaine des Jacobins pendant la fête des lumières 2010 à Lyon (2ème arrondissement).JPG",
-    "lat": 45.760472,
-    "lng": 4.833556
-   },
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "country": "FR",
@@ -5387,11 +5634,11 @@
     "n": 3
    },
    "id": "CAT-12M7NDT",
-   "located_after": true,
    "name": "Fontaine des Jacobins pendant la fête des Lumières",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_item",
    "votes": {
     "FR": [
@@ -6823,9 +7070,8 @@
     "located": false
    },
    "category": "Category:Convergence-Sébastien Kottelat-Geneva Lux",
-   "city": "Geneva",
    "corroborated": false,
-   "country": "CH",
+   "country": null,
    "evidence": [
     {
      "city": "Geneva",
@@ -6858,11 +7104,11 @@
     "n": 0
    },
    "id": "CAT-1B947PC",
-   "located_after": true,
    "name": "Convergence-Sébastien Kottelat-Geneva Lux",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q3070027",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q3070027",
    "rule": "parent_category",
    "votes": {
     "CH": [
@@ -8156,9 +8402,8 @@
     "located": false
    },
    "category": "Category:Sharjah Light Festival 2023",
-   "city": "Sharjah",
    "corroborated": false,
-   "country": "AE",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -8229,11 +8474,11 @@
     "n": 3
    },
    "id": "CAT-1HPTKTH",
-   "located_after": true,
    "name": "Sharjah Light Festival 2023",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q116823022",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q116823022",
    "rule": "parent_category",
    "votes": {
     "AE": [
@@ -8576,9 +8821,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2012",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -8623,11 +8867,11 @@
     "n": 0
    },
    "id": "CAT-1KKOU2O",
-   "located_after": true,
    "name": "Fête des lumières 2012",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -8708,9 +8952,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2013",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -8772,11 +9015,11 @@
     "n": 4
    },
    "id": "CAT-1KUOFRN",
-   "located_after": true,
    "name": "Fête des lumières 2013",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -8793,9 +9036,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2010",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -8845,11 +9087,11 @@
     "n": 11
    },
    "id": "CAT-1L4O1GM",
-   "located_after": true,
    "name": "Fête des lumières 2010",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -8865,9 +9107,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2011",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -8912,11 +9153,11 @@
     "n": 0
    },
    "id": "CAT-1LENN5L",
-   "located_after": true,
    "name": "Fête des lumières 2011",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -8995,9 +9236,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2016",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9030,11 +9270,11 @@
     "n": 0
    },
    "id": "CAT-1LON8UK",
-   "located_after": true,
    "name": "Fête des lumières 2016",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9089,9 +9329,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2017",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9126,11 +9365,11 @@
     "n": 1
    },
    "id": "CAT-1LYMUJJ",
-   "located_after": true,
    "name": "Fête des lumières 2017",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9145,9 +9384,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2015",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9180,11 +9418,11 @@
     "n": 0
    },
    "id": "CAT-1MIM1XH",
-   "located_after": true,
    "name": "Fête des lumières 2015",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9199,9 +9437,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2018",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9251,11 +9488,11 @@
     "n": 4
    },
    "id": "CAT-1NCKV0E",
-   "located_after": true,
    "name": "Fête des lumières 2018",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9271,9 +9508,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2019",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9323,11 +9559,11 @@
     "n": 14
    },
    "id": "CAT-1NMKGPD",
-   "located_after": true,
    "name": "Fête des lumières 2019",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9805,9 +10041,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2025",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9830,11 +10065,11 @@
     "n": 1
    },
    "id": "CAT-1QYCJJ2",
-   "located_after": true,
    "name": "Fête des lumières 2025",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9848,9 +10083,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2024",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9871,11 +10105,11 @@
     "n": 0
    },
    "id": "CAT-1R8C581",
-   "located_after": true,
    "name": "Fête des lumières 2024",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9889,9 +10123,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2023",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -9941,11 +10174,11 @@
     "n": 98
    },
    "id": "CAT-1RIBQX0",
-   "located_after": true,
    "name": "Fête des lumières 2023",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -9961,9 +10194,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2022",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -10013,11 +10245,11 @@
     "n": 99
    },
    "id": "CAT-1RSBCLZ",
-   "located_after": true,
    "name": "Fête des lumières 2022",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -10034,7 +10266,7 @@
    },
    "category": "Category:Fête des Lumières-related deletion requests",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": null,
@@ -10055,11 +10287,11 @@
     "n": 0
    },
    "id": "CAT-1RSZIO9",
-   "located_after": false,
    "name": "Fête des Lumières-related deletion requests",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -10139,9 +10371,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2021",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -10191,11 +10422,11 @@
     "n": 5
    },
    "id": "CAT-1S2AYAY",
-   "located_after": true,
    "name": "Fête des lumières 2021",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -10211,9 +10442,8 @@
     "located": false
    },
    "category": "Category:Fête des lumières 2020",
-   "city": "Lyon",
    "corroborated": false,
-   "country": "FR",
+   "country": null,
    "evidence": [
     {
      "city": "Lyon",
@@ -10248,11 +10478,11 @@
     "n": 1
    },
    "id": "CAT-1SCAJZX",
-   "located_after": true,
    "name": "Fête des lumières 2020",
-   "outcome": "recovered",
+   "outcome": "part_of_project",
+   "part_of": "Q4167",
    "qid": null,
-   "reason": null,
+   "reason": "part of Q4167",
    "rule": "parent_category",
    "votes": {
     "FR": [
@@ -11053,7 +11283,7 @@
    },
    "id": "Q10224945",
    "located_after": true,
-   "name": "Guangzhou International Light Festival",
+   "name": "Guangzhou International Light  Festival",
    "outcome": "recovered",
    "qid": "Q10224945",
    "reason": null,
@@ -11064,63 +11294,6 @@
      "parent_category",
      "parent_category",
      "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Colour by numbers",
-   "corroborated": false,
-   "country": "SE",
-   "evidence": [
-    {
-     "country": "SE",
-     "detail": {
-      "item": "Q10457263",
-      "via": "Q34"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "SE",
-     "detail": {
-      "item": "Q10552317",
-      "via": "Q34"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "SE",
-     "detail": {
-      "item": "Q15093715",
-      "via": "Q34"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q10457263",
-   "located_after": true,
-   "name": "Colour by numbers",
-   "outcome": "recovered",
-   "qid": "Q10457263",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "SE": [
-     "parent_item",
-     "parent_item",
-     "parent_item"
     ]
    }
   },
@@ -11160,543 +11333,6 @@
    "rule": "parent_category",
    "votes": {
     "US": [
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Centrum Beeldende Kunst Rotterdam",
-   "city": "Rotterdam",
-   "corroborated": false,
-   "country": "NL",
-   "evidence": [
-    {
-     "city": "Rotterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Art galleries in Rotterdam",
-      "matched": [
-       "Rotterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Rotterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Art of Rotterdam",
-      "matched": [
-       "Rotterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Rotterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:History of Henkes building (Rotterdam)",
-      "matched": [
-       "Rotterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Rotterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Kunstuitleen in Rotterdam",
-      "matched": [
-       "Rotterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q110169084",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q27861183",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q141739790",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Rotterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Centrum Beeldende Kunst Rotterdam",
-      "matched": [
-       "Rotterdam"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q110169084",
-   "located_after": true,
-   "name": "Centrum Beeldende Kunst Rotterdam",
-   "outcome": "recovered",
-   "qid": "Q110169084",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "NL": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "parent_item",
-     "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "JP",
-    "located": false
-   },
-   "category": "Category:Sendai Pageant of Starlight",
-   "city": "Sendai",
-   "corroborated": false,
-   "country": "JP",
-   "evidence": [
-    {
-     "city": "Sendai",
-     "country": "JP",
-     "detail": {
-      "category": "Category:Festivals in Sendai",
-      "matched": [
-       "Sendai"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Festivals of lights in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Sendai",
-     "country": "JP",
-     "detail": {
-      "category": "Category:Night in Sendai",
-      "matched": [
-       "Sendai"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "item": "Q11242901",
-      "via": "Q17"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Sendai",
-     "country": "JP",
-     "detail": {
-      "category": "Category:Sendai Pageant of Starlight",
-      "matched": [
-       "Sendai"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "countries": {
-       "JP": 4
-      },
-      "files": 4
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Temporary smoking room & a sales promotion of \"glo\" at the 2016 SENDAI Pageant of Starlight in Kōtōdai-kōen Park.jpg",
-     "lat": 38.266778,
-     "lng": 140.871722
-    },
-    "countries": {
-     "JP": 4
-    },
-    "n": 4
-   },
-   "id": "Q11242901",
-   "located_after": true,
-   "name": "Sendai Pageant of Starlight",
-   "outcome": "recovered",
-   "qid": "Q11242901",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "JP": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "category_name",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:TeamLab",
-   "corroborated": false,
-   "country": "JP",
-   "evidence": [
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Installation art of Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "item": "Q11318607",
-      "via": "Q17"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "JP": 1
-    },
-    "n": 1
-   },
-   "id": "Q11318607",
-   "located_after": false,
-   "name": "TeamLab",
-   "outcome": "recovered",
-   "qid": "Q11318607",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "JP": [
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "GB",
-    "located": false
-   },
-   "category": "Category:Illuminated River",
-   "city": "London",
-   "corroborated": false,
-   "country": "GB",
-   "evidence": [
-    {
-     "city": null,
-     "country": "GB",
-     "detail": {
-      "category": "Category:2019 establishments in the United Kingdom",
-      "matched": [
-       "United Kingdom"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "London",
-     "country": "GB",
-     "detail": {
-      "category": "Category:Bridges in London at night",
-      "matched": [
-       "London"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "GB",
-     "detail": {
-      "category": "Category:Illuminated bridges in the United Kingdom",
-      "matched": [
-       "United Kingdom"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "GB",
-     "detail": {
-      "category": "Category:Light art in the United Kingdom",
-      "matched": [
-       "United Kingdom"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "London",
-     "country": "GB",
-     "detail": {
-      "category": "Category:Public art by or on the River Thames in London",
-      "matched": [
-       "London"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "London",
-     "country": "GB",
-     "detail": {
-      "category": "Category:River Thames in London at night",
-      "matched": [
-       "London"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "GB",
-     "detail": {
-      "item": "Q113318895",
-      "via": "Q145"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "GB": 1
-    },
-    "n": 1
-   },
-   "id": "Q113318895",
-   "located_after": true,
-   "name": "Illuminated River",
-   "outcome": "recovered",
-   "qid": "Q113318895",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "GB": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Infinity mirrors",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "AT": 2,
-     "BE": 1,
-     "ES": 2,
-     "IN": 1,
-     "LA": 1,
-     "RU": 1,
-     "SG": 1,
-     "TR": 2,
-     "US": 2
-    },
-    "n": 13
-   },
-   "id": "Q11412391",
-   "name": "Infinity mirrors",
-   "outcome": "conflict",
-   "qid": "Q11412391",
-   "reason": "geotags in several countries: {\"BE\":1,\"AT\":2,\"US\":2,\"LA\":1,\"ES\":2,\"TR\":2,\"IN\":1,\"RU\":1,\"SG\":1}",
-   "rule": null,
-   "votes": {}
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Sharjah Light Festival",
-   "city": "Sharjah",
-   "corroborated": false,
-   "country": "AE",
-   "evidence": [
-    {
-     "city": "Sharjah",
-     "country": "AE",
-     "detail": {
-      "category": "Category:Events in Sharjah",
-      "matched": [
-       "Sharjah"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "AE",
-     "detail": {
-      "item": "Q116823022",
-      "via": "Q878"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Sharjah",
-     "country": "AE",
-     "detail": {
-      "category": "Category:Sharjah Light Festival",
-      "matched": [
-       "Sharjah"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q116823022",
-   "located_after": true,
-   "name": "Sharjah Light Festival",
-   "outcome": "recovered",
-   "qid": "Q116823022",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "AE": [
-     "parent_category",
-     "parent_item",
-     "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Claudia Reh",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Female artists from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q117011395",
-   "located_after": false,
-   "name": "Claudia Reh",
-   "outcome": "recovered",
-   "qid": "Q117011395",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
      "parent_category"
     ]
    }
@@ -11752,81 +11388,6 @@
     "SE": [
      "parent_category",
      "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:SkyBlues",
-   "corroborated": false,
-   "country": "NZ",
-   "evidence": [
-    {
-     "country": "NZ",
-     "detail": {
-      "item": "Q117248257",
-      "via": "Q664"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NZ",
-     "detail": {
-      "item": "Q139639538",
-      "via": "Q664"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NZ",
-     "detail": {
-      "item": "Q116176194",
-      "via": "Q664"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NZ",
-     "detail": {
-      "countries": {
-       "NZ": 8
-      },
-      "files": 8
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "SkyBlues 05.jpg",
-     "lat": -41.284881,
-     "lng": 174.777131
-    },
-    "countries": {
-     "NZ": 8
-    },
-    "n": 8
-   },
-   "id": "Q117248257",
-   "located_after": true,
-   "name": "SkyBlues",
-   "outcome": "recovered",
-   "qid": "Q117248257",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "NZ": [
-     "parent_item",
-     "parent_item",
-     "parent_item",
-     "file_geotags"
     ]
    }
   },
@@ -11938,781 +11499,6 @@
   },
   {
    "before": {
-    "country": "PL",
-    "located": false
-   },
-   "category": "Category:International Light Festival Skyway",
-   "center": {
-    "file": "Untitled, Globule Ubiquity Vibrations by Bruno Peinado on International Light Festival Skyway'09 in Toruń.jpg",
-    "lat": 53.009822,
-    "lng": 18.601931
-   },
-   "corroborated": false,
-   "country": "PL",
-   "evidence": [
-    {
-     "city": null,
-     "country": "PL",
-     "detail": {
-      "category": "Category:Festivals of lights in Poland",
-      "matched": [
-       "Poland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "PL",
-     "detail": {
-      "item": "Q11783870",
-      "via": "Q36"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "PL",
-     "detail": {
-      "countries": {
-       "PL": 3
-      },
-      "files": 3
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Untitled, Globule Ubiquity Vibrations by Bruno Peinado on International Light Festival Skyway'09 in Toruń.jpg",
-     "lat": 53.009822,
-     "lng": 18.601931
-    },
-    "countries": {
-     "PL": 3
-    },
-    "n": 3
-   },
-   "id": "Q11783870",
-   "located_after": true,
-   "name": "International Light Festival Skyway",
-   "outcome": "recovered",
-   "qid": "Q11783870",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "PL": [
-     "parent_category",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:P.I.W.O. Light Shows",
-   "corroborated": false,
-   "country": "PL",
-   "evidence": [
-    {
-     "country": "PL",
-     "detail": {
-      "item": "Q11825476",
-      "via": "Q36"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q11825476",
-   "located_after": false,
-   "name": "P.I.W.O. Light Shows",
-   "outcome": "recovered",
-   "qid": "Q11825476",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "PL": [
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "JP",
-    "located": false
-   },
-   "category": "Category:Tanabata",
-   "corroborated": false,
-   "country": "JP",
-   "evidence": [
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:August in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Festivals of lights in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:July in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Paper lanterns in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Prayer in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Religious festivals in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Summer traditions in Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "item": "Q1193996",
-      "via": "Q17"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "item": "Q13423122",
-      "via": "Q17"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "countries": {
-       "BR": 1,
-       "JP": 17,
-       "US": 1
-      },
-      "files": 19
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "BR": 1,
-     "JP": 17,
-     "US": 1
-    },
-    "n": 19
-   },
-   "id": "Q1193996",
-   "located_after": false,
-   "name": "Tanabata",
-   "outcome": "recovered",
-   "qid": "Q1193996",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "JP": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "NL",
-    "located": false
-   },
-   "category": "Category:China Light Rotterdam",
-   "city": "Rotterdam",
-   "corroborated": false,
-   "country": "NL",
-   "evidence": [
-    {
-     "city": "Rotterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Events in Rotterdam",
-      "matched": [
-       "Rotterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Festivals of lights in the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q120508549",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Rotterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:China Light Rotterdam",
-      "matched": [
-       "Rotterdam"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "NL": 1
-    },
-    "n": 1
-   },
-   "id": "Q120508549",
-   "located_after": true,
-   "name": "China Light Rotterdam",
-   "outcome": "recovered",
-   "qid": "Q120508549",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "NL": [
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Eyelight Lane",
-   "corroborated": false,
-   "country": "NZ",
-   "evidence": [
-    {
-     "city": null,
-     "country": "NZ",
-     "detail": {
-      "category": "Category:2014 sculptures in New Zealand",
-      "matched": [
-       "New Zealand"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Auckland",
-     "country": "NZ",
-     "detail": {
-      "category": "Category:Auckland Council Art Collection",
-      "matched": [
-       "Auckland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Auckland",
-     "country": "NZ",
-     "detail": {
-      "category": "Category:Sculptures in Auckland",
-      "matched": [
-       "Auckland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "NZ",
-     "detail": {
-      "item": "Q122689319",
-      "via": "Q664"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NZ",
-     "detail": {
-      "item": "Q121849545",
-      "via": "Q664"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NZ",
-     "detail": {
-      "item": "Q135227853",
-      "via": "Q664"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NZ",
-     "detail": {
-      "countries": {
-       "NZ": 2
-      },
-      "files": 2
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Eyelight Lane 20240114 161357 01.jpg",
-     "lat": -36.845981,
-     "lng": 174.767162
-    },
-    "countries": {
-     "NZ": 2
-    },
-    "n": 2
-   },
-   "id": "Q122689319",
-   "located_after": true,
-   "name": "Eyelight Lane",
-   "outcome": "recovered",
-   "qid": "Q122689319",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "NZ": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Lichtbrunnen (Linz)",
-   "corroborated": false,
-   "country": "AT",
-   "evidence": [
-    {
-     "city": "Linz",
-     "country": "AT",
-     "detail": {
-      "category": "Category:Fountains in Linz",
-      "matched": [
-       "Linz"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Linz",
-     "country": "AT",
-     "detail": {
-      "category": "Category:Hofgasse (Linz)",
-      "matched": [
-       "Linz"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Linz",
-     "country": "AT",
-     "detail": {
-      "category": "Category:Public art in Linz-Innenstadt",
-      "matched": [
-       "Linz"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "AT",
-     "detail": {
-      "item": "Q122944544",
-      "via": "Q40"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "AT",
-     "detail": {
-      "item": "Q106635011",
-      "via": "Q40"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Linz",
-     "country": "AT",
-     "detail": {
-      "category": "Category:Lichtbrunnen (Linz)",
-      "matched": [
-       "Linz"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "AT",
-     "detail": {
-      "countries": {
-       "AT": 5
-      },
-      "files": 5
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Linz-Hofberg-Lichtbrunnen-05505.jpg",
-     "lat": 48.305852,
-     "lng": 14.284424
-    },
-    "countries": {
-     "AT": 5
-    },
-    "n": 5
-   },
-   "id": "Q122944544",
-   "located_after": true,
-   "name": "Lichtbrunnen",
-   "outcome": "recovered",
-   "qid": "Q122944544",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "AT": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "category_name",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Copenhagen Light Festival",
-   "corroborated": false,
-   "country": null,
-   "duplicate_of": "REG-DK-0001",
-   "evidence": [
-    {
-     "city": "Copenhagen",
-     "country": "DK",
-     "detail": {
-      "category": "Category:Culture of Copenhagen",
-      "matched": [
-       "Copenhagen"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DK",
-     "detail": {
-      "category": "Category:Festivals in Denmark",
-      "matched": [
-       "Denmark"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DK",
-     "detail": {
-      "item": "Q124539982",
-      "via": "Q35"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Copenhagen",
-     "country": "DK",
-     "detail": {
-      "category": "Category:Copenhagen Light Festival",
-      "matched": [
-       "Copenhagen"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "DK",
-     "detail": {
-      "countries": {
-       "DK": 9
-      },
-      "files": 9
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Copenhagen 2017-02-03 (39173892605).jpg",
-     "lat": 55.667135,
-     "lng": 12.576105
-    },
-    "countries": {
-     "DK": 9
-    },
-    "n": 9
-   },
-   "id": "Q124539982",
-   "name": "Copenhagen Light Festival",
-   "outcome": "duplicate_of_project",
-   "qid": "Q124539982",
-   "reason": "same name and country as REG-DK-0001",
-   "rule": "parent_category",
-   "votes": {
-    "DK": [
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "category_name",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Tumbilotohe",
-   "corroborated": false,
-   "country": "ID",
-   "evidence": [
-    {
-     "city": null,
-     "country": "ID",
-     "detail": {
-      "category": "Category:Festivals in Indonesia",
-      "matched": [
-       "Indonesia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "ID",
-     "detail": {
-      "item": "Q12522664",
-      "via": "Q252"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q12522664",
-   "located_after": false,
-   "name": "Tumbilotohe",
-   "outcome": "recovered",
-   "qid": "Q12522664",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "ID": [
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Monument to the Sun in Zadar",
-   "corroborated": false,
-   "country": "HR",
-   "evidence": [
-    {
-     "country": "HR",
-     "detail": {
-      "item": "Q12640281",
-      "via": "Q224"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "HR",
-     "detail": {
-      "countries": {
-       "HR": 34
-      },
-      "files": 34
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Pozdrav Suncu 迎日廣場 - panoramio.jpg",
-     "lat": 44.117521,
-     "lng": 15.219999
-    },
-    "countries": {
-     "HR": 34
-    },
-    "n": 34
-   },
-   "id": "Q12640281",
-   "located_after": true,
-   "name": "Monument to the Sun in Zadar",
-   "outcome": "recovered",
-   "qid": "Q12640281",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "HR": [
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "DE",
     "located": false
    },
@@ -12776,326 +11562,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Krzysztof Wodiczko",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Artists from Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Warsaw",
-     "country": "PL",
-     "detail": {
-      "category": "Category:Births in Warsaw",
-      "matched": [
-       "Warsaw"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "PL",
-     "detail": {
-      "category": "Category:Contemporary artists from Poland",
-      "matched": [
-       "Poland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "PL",
-     "detail": {
-      "category": "Category:Officers of the Order of Polonia Restituta",
-      "matched": [
-       "Polonia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Video artists from Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 4,
-       "IT": 1
-      },
-      "files": 5
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Krzysztof Wodiczko, Homeless Projection, 2014 (15542756829).jpg",
-     "lat": 45.508004,
-     "lng": -73.565912
-    },
-    "countries": {
-     "CA": 4,
-     "IT": 1
-    },
-    "n": 5
-   },
-   "id": "Q1284738",
-   "name": "Krzysztof Wodiczko",
-   "outcome": "conflict",
-   "qid": "Q1284738",
-   "reason": "strong evidence names CA and PL",
-   "rule": null,
-   "votes": {
-    "CA": [
-     "parent_category",
-     "parent_category",
-     "file_geotags"
-    ],
-    "PL": [
-     "parent_category",
-     "parent_category",
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Mori Building Digital Art Museum: teamLab Borderless",
-   "corroborated": false,
-   "country": "JP",
-   "evidence": [
-    {
-     "city": "Tokyo",
-     "country": "JP",
-     "detail": {
-      "category": "Category:Art museums in Minato, Tokyo",
-      "matched": [
-       "Tokyo"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "item": "Q131314431",
-      "via": "Q17"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "item": "Q11318607",
-      "via": "Q17"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "countries": {
-       "JP": 4
-      },
-      "files": 4
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "TeamLab Borderless Azabudai Hills.jpg",
-     "lat": 35.66185,
-     "lng": 139.741842
-    },
-    "countries": {
-     "JP": 4
-    },
-    "n": 4
-   },
-   "id": "Q131314431",
-   "located_after": true,
-   "name": "Mori Building Digital Art Museum: teamLab Borderless",
-   "outcome": "recovered",
-   "qid": "Q131314431",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "JP": [
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "HR",
-    "located": false
-   },
-   "category": "Category:Festival of Lights, Zagreb",
-   "city": "Zagreb",
-   "corroborated": false,
-   "country": "HR",
-   "evidence": [
-    {
-     "city": "Zagreb",
-     "country": "HR",
-     "detail": {
-      "category": "Category:Art events in Zagreb",
-      "matched": [
-       "Zagreb"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Zagreb",
-     "country": "HR",
-     "detail": {
-      "category": "Category:Cultural events in Zagreb",
-      "matched": [
-       "Zagreb"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "HR",
-     "detail": {
-      "category": "Category:Festivals of lights in Croatia",
-      "matched": [
-       "Croatia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Zagreb",
-     "country": "HR",
-     "detail": {
-      "category": "Category:Illuminated buildings in Zagreb",
-      "matched": [
-       "Zagreb"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "HR",
-     "detail": {
-      "category": "Category:Light art in Croatia",
-      "matched": [
-       "Croatia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Zagreb",
-     "country": "HR",
-     "detail": {
-      "category": "Category:Zagreb in the 21st century",
-      "matched": [
-       "Zagreb"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "HR",
-     "detail": {
-      "item": "Q134006872",
-      "via": "Q224"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Zagreb",
-     "country": "HR",
-     "detail": {
-      "category": "Category:Festival of Lights, Zagreb",
-      "matched": [
-       "Zagreb"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q134006872",
-   "located_after": true,
-   "name": "Festival of Lights, Zagreb",
-   "outcome": "recovered",
-   "qid": "Q134006872",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "HR": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "DE",
     "located": false
    },
@@ -13137,7 +11603,7 @@
     "located": false
    },
    "category": "Category:Koshōgatsu",
-   "corroborated": false,
+   "corroborated": true,
    "country": "JP",
    "evidence": [
     {
@@ -13232,6 +11698,14 @@
      },
      "kind": "parent_item",
      "strength": "strong"
+    },
+    {
+     "country": "JP",
+     "detail": [
+      "ja"
+     ],
+     "kind": "sitelink_language",
+     "strength": "weak"
     }
    ],
    "geotags": {
@@ -13241,7 +11715,7 @@
    },
    "id": "Q137803901",
    "located_after": false,
-   "name": "Koshōgatsu",
+   "name": "koshōgatsu",
    "outcome": "recovered",
    "qid": "Q137803901",
    "reason": null,
@@ -13261,43 +11735,6 @@
   },
   {
    "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:ExtraSchicht",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q1385120",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q1385120",
-   "located_after": false,
-   "name": "ExtraSchicht",
-   "outcome": "recovered",
-   "qid": "Q1385120",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "DE": [
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": null,
     "located": false
    },
@@ -13311,7 +11748,7 @@
     "n": 0
    },
    "id": "Q1396323",
-   "name": "Color organs",
+   "name": "Color organ",
    "outcome": "no_evidence",
    "qid": "Q1396323",
    "reason": null,
@@ -13365,7 +11802,7 @@
    },
    "id": "Q140937471",
    "located_after": true,
-   "name": "Lesbian Simulator",
+   "name": "Lesbian Simulator (art project)",
    "outcome": "recovered",
    "qid": "Q140937471",
    "reason": null,
@@ -13374,179 +11811,6 @@
     "NL": [
      "parent_category",
      "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "FR",
-    "located": false
-   },
-   "category": "Category:Tim White-Sobieski",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:20th-century lithographers from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:21st-century lithographers from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Warsaw",
-     "country": "PL",
-     "detail": {
-      "category": "Category:Births in Warsaw",
-      "matched": [
-       "Warsaw"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Contemporary artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Installation artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "FR",
-     "detail": {
-      "category": "Category:Light art in France",
-      "matched": [
-       "France"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Male painters from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Male sculptors from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Multimedia artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:New media artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Video artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q15443196",
-   "name": "Tim White-Sobieski",
-   "outcome": "conflict",
-   "qid": "Q15443196",
-   "reason": "strong evidence names FR and PL and US",
-   "rule": null,
-   "votes": {
-    "FR": [
-     "parent_category"
-    ],
-    "PL": [
-     "parent_category"
-    ],
-    "US": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category"
     ]
    }
   },
@@ -13741,259 +12005,6 @@
     "country": null,
     "located": false
    },
-   "category": "Category:Horst Rellecke",
-   "center": {
-    "file": "SO-Wegmarken am Hellweg Nr10.jpg",
-    "lat": 51.491351,
-    "lng": 8.062445
-   },
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Male sculptors from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "countries": {
-       "DE": 3
-      },
-      "files": 3
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "SO-Wegmarken am Hellweg Nr10.jpg",
-     "lat": 51.491351,
-     "lng": 8.062445
-    },
-    "countries": {
-     "DE": 3
-    },
-    "n": 3
-   },
-   "id": "Q1629853",
-   "located_after": true,
-   "name": "Horst Rellecke",
-   "outcome": "recovered",
-   "qid": "Q1629853",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "CA",
-    "located": false
-   },
-   "category": "Category:Moment Factory",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": "Montreal",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Companies based in Montreal",
-      "matched": [
-       "Montreal"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Projection mapping in Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "ES",
-     "detail": {
-      "countries": {
-       "CA": 1,
-       "ES": 7
-      },
-      "files": 8
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "La Sagrada Familia - Barcelona - 2012 - panoramio.jpg",
-     "lat": 41.404001,
-     "lng": 2.175135
-    },
-    "countries": {
-     "CA": 1,
-     "ES": 7
-    },
-    "n": 8
-   },
-   "id": "Q16467728",
-   "name": "Moment Factory",
-   "outcome": "conflict",
-   "qid": "Q16467728",
-   "reason": "strong evidence names CA and ES",
-   "rule": null,
-   "votes": {
-    "CA": [
-     "parent_category",
-     "parent_category"
-    ],
-    "ES": [
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Bruce Nauman",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Installation artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Male sculptors from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Berlin",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Members of the Academy of the Arts, Berlin",
-      "matched": [
-       "Berlin"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Printmakers from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Rome",
-     "country": "IT",
-     "detail": {
-      "category": "Category:Rome Prize winners",
-      "matched": [
-       "Rome"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Video artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "(20260614 104236560 HDR) Hamburger Bahnhof Berlin.jpg",
-     "lat": 52.52916,
-     "lng": 13.372195
-    },
-    "countries": {
-     "DE": 4,
-     "GB": 1,
-     "US": 2
-    },
-    "n": 7
-   },
-   "id": "Q168665",
-   "name": "Bruce Nauman",
-   "outcome": "conflict",
-   "qid": "Q168665",
-   "reason": "strong evidence names DE and IT and US",
-   "rule": null,
-   "votes": {
-    "DE": [
-     "parent_category"
-    ],
-    "IT": [
-     "parent_category"
-    ],
-    "US": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
    "category": "Category:Luminaries",
    "corroborated": false,
    "country": null,
@@ -14008,7 +12019,7 @@
     "n": 3
    },
    "id": "Q17051001",
-   "name": "Luminaries",
+   "name": "luminaria",
    "outcome": "conflict",
    "qid": "Q17051001",
    "reason": "geotags in several countries: {\"DE\":1,\"CA\":1,\"US\":1}",
@@ -14017,20 +12028,21 @@
   },
   {
    "before": {
-    "country": null,
-    "located": true
+    "country": "DE",
+    "located": false
    },
-   "category": "Category:Wandering Church (Juan Garaizabal)",
+   "category": "Category:Stern des Südens",
+   "city": "Munich",
    "corroborated": false,
    "country": "DE",
    "evidence": [
     {
-     "city": "Berlin",
+     "city": "Munich",
      "country": "DE",
      "detail": {
-      "category": "Category:2010s sculptures in Berlin",
+      "category": "Category:2009 in Munich",
       "matched": [
-       "Berlin"
+       "Munich"
       ]
      },
      "kind": "parent_category",
@@ -14040,45 +12052,9 @@
      "city": null,
      "country": "DE",
      "detail": {
-      "category": "Category:2012 sculptures in Germany",
+      "category": "Category:Christmas 2009 in Germany",
       "matched": [
        "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Berlin",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Bethlehemkirchplatz (Berlin-Mitte)",
-      "matched": [
-       "Berlin"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Berlin",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Bethlehemskirche (Berlin-Mitte)",
-      "matched": [
-       "Berlin"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Berlin",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Churches in Berlin in art",
-      "matched": [
-       "Berlin"
       ]
      },
      "kind": "parent_category",
@@ -14088,7 +12064,7 @@
      "city": null,
      "country": "DE",
      "detail": {
-      "category": "Category:Installation art of Germany",
+      "category": "Category:Light art in Germany",
       "matched": [
        "Germany"
       ]
@@ -14097,108 +12073,25 @@
      "strength": "strong"
     },
     {
-     "city": "Berlin",
      "country": "DE",
      "detail": {
-      "category": "Category:Outdoor sculptures in Berlin",
-      "matched": [
-       "Berlin"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Berlin",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Public art in Berlin",
-      "matched": [
-       "Berlin"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Berlin",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Sculptures in Berlin-Mitte",
-      "matched": [
-       "Berlin"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Berlin",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Steel sculptures in Berlin",
-      "matched": [
-       "Berlin"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q17051597",
+      "item": "Q2583639",
       "via": "Q183"
      },
      "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q39011",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q14236388",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "countries": {
-       "DE": 3
-      },
-      "files": 3
-     },
-     "kind": "file_geotags",
      "strength": "strong"
     }
    ],
    "geotags": {
-    "center": {
-     "file": "Skulptur Bethlehemkirchplatz (Mitte) Houseball&Claes Oldenburg Coosje van Bruggen&1997.jpg",
-     "lat": 52.509167,
-     "lng": 13.388889
-    },
-    "countries": {
-     "DE": 3
-    },
-    "n": 3
+    "center": null,
+    "countries": {},
+    "n": 0
    },
-   "id": "Q17051597",
+   "id": "Q1710238",
    "located_after": true,
-   "name": "Wandering Church",
+   "name": "Stern des Südens",
    "outcome": "recovered",
-   "qid": "Q17051597",
+   "qid": "Q1710238",
    "reason": null,
    "rule": "parent_category",
    "votes": {
@@ -14206,17 +12099,7 @@
      "parent_category",
      "parent_category",
      "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "parent_item",
-     "file_geotags"
+     "parent_item"
     ]
    }
   },
@@ -14337,46 +12220,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Susanne Rottenbacher",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Female artists from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q1724115",
-   "located_after": false,
-   "name": "Susanne Rottenbacher",
-   "outcome": "recovered",
-   "qid": "Q1724115",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": "DE",
     "located": false
    },
@@ -14399,7 +12242,7 @@
   },
   {
    "before": {
-    "country": null,
+    "country": "AU",
     "located": false
    },
    "category": "Category:Spectra (Ryoji Ikeda)",
@@ -14431,88 +12274,6 @@
    "votes": {
     "AU": [
      "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:Lichtfest Leipzig",
-   "city": "Leipzig",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": "Leipzig",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Events in Leipzig in the 21st century",
-      "matched": [
-       "Leipzig"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q1823431",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Leipzig",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Lichtfest Leipzig",
-      "matched": [
-       "Leipzig"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "countries": {
-       "DE": 6
-      },
-      "files": 6
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Lichtfest Leipzig 2023-10-09.jpg",
-     "lat": 51.339539,
-     "lng": 12.381014
-    },
-    "countries": {
-     "DE": 6
-    },
-    "n": 6
-   },
-   "id": "Q1823431",
-   "located_after": true,
-   "name": "Lichtfest Leipzig",
-   "outcome": "recovered",
-   "qid": "Q1823431",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category",
-     "parent_item",
-     "category_name",
-     "file_geotags"
     ]
    }
   },
@@ -14553,692 +12314,6 @@
    "votes": {
     "DE": [
      "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Zeilgalerie",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": "Frankfurt",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Buildings in Frankfurt am Main by name",
-      "matched": [
-       "Frankfurt"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Frankfurt",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Buildings in Frankfurt-Innenstadt",
-      "matched": [
-       "Frankfurt"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Frankfurt",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Built in Frankfurt am Main in 1992",
-      "matched": [
-       "Frankfurt"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Frankfurt",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Demolished buildings in Frankfurt-Innenstadt",
-      "matched": [
-       "Frankfurt"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Frankfurt",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Shopping malls in Frankfurt am Main",
-      "matched": [
-       "Frankfurt"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q184921",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "countries": {
-       "DE": 3
-      },
-      "files": 3
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Frankfurtzeil.jpg",
-     "lat": 50.113431,
-     "lng": 8.679828
-    },
-    "countries": {
-     "DE": 3
-    },
-    "n": 3
-   },
-   "id": "Q184921",
-   "located_after": true,
-   "name": "Zeilgalerie",
-   "outcome": "recovered",
-   "qid": "Q184921",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Rhizomatiks",
-   "corroborated": false,
-   "country": "JP",
-   "evidence": [
-    {
-     "city": null,
-     "country": "JP",
-     "detail": {
-      "category": "Category:Media companies of Japan",
-      "matched": [
-       "Japan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "JP",
-     "detail": {
-      "item": "Q20017650",
-      "via": "Q17"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q20017650",
-   "located_after": false,
-   "name": "Rhizomatiks",
-   "outcome": "recovered",
-   "qid": "Q20017650",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "JP": [
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Classical spectacular",
-   "city": "Melbourne",
-   "corroborated": false,
-   "country": "AU",
-   "evidence": [
-    {
-     "city": "Melbourne",
-     "country": "AU",
-     "detail": {
-      "category": "Category:Events in Melbourne",
-      "matched": [
-       "Melbourne"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "AU",
-     "detail": {
-      "item": "Q222878",
-      "via": "Q408"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q21157037",
-   "located_after": true,
-   "name": "Classical spectacular",
-   "outcome": "recovered",
-   "qid": "Q21157037",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "AU": [
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "US",
-    "located": false
-   },
-   "category": "Category:Star Wars: A Galactic Spectacular",
-   "center": {
-    "file": "Opening Night Show (27461793640).jpg",
-    "lat": 28.357277,
-    "lng": -81.560075
-   },
-   "corroborated": false,
-   "country": "US",
-   "evidence": [
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Projection mapping in the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "US",
-     "detail": {
-      "countries": {
-       "US": 9
-      },
-      "files": 9
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Opening Night Show (27461793640).jpg",
-     "lat": 28.357277,
-     "lng": -81.560075
-    },
-    "countries": {
-     "US": 9
-    },
-    "n": 9
-   },
-   "id": "Q22912864",
-   "located_after": true,
-   "name": "Star Wars: A Galactic Spectacular",
-   "outcome": "recovered",
-   "qid": "Q22912864",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "US": [
-     "parent_category",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "NL",
-    "located": false
-   },
-   "category": "Category:Amsterdam Light Festival",
-   "city": "Amsterdam",
-   "corroborated": false,
-   "country": "NL",
-   "evidence": [
-    {
-     "city": "Amsterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Events in Amsterdam",
-      "matched": [
-       "Amsterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Festivals of lights in the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Light art in the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Amsterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Night in Amsterdam",
-      "matched": [
-       "Amsterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q26156861",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Amsterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Amsterdam Light Festival",
-      "matched": [
-       "Amsterdam"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "countries": {
-       "NL": 24
-      },
-      "files": 24
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Amsterdam Light Festival 2020, foto 5.JPG",
-     "lat": 52.365801,
-     "lng": 4.908805
-    },
-    "countries": {
-     "NL": 24
-    },
-    "n": 24
-   },
-   "id": "Q26156861",
-   "located_after": true,
-   "name": "Amsterdam Light Festival",
-   "outcome": "recovered",
-   "qid": "Q26156861",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "NL": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "category_name",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Peter Struycken",
-   "city": "The Hague",
-   "corroborated": false,
-   "country": "NL",
-   "evidence": [
-    {
-     "city": "The Hague",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Births in The Hague",
-      "matched": [
-       "The Hague"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Installation artists from the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Male sculptors from the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "countries": {
-       "NL": 2
-      },
-      "files": 2
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "NL": 2
-    },
-    "n": 2
-   },
-   "id": "Q2706817",
-   "located_after": true,
-   "name": "Peter Struycken",
-   "outcome": "recovered",
-   "qid": "Q2706817",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "NL": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "DK",
-    "located": false
-   },
-   "category": "Category:Hesitation of Light",
-   "center": {
-    "file": "Lysets tøven.jpg",
-    "lat": 56.148933,
-    "lng": 10.185819
-   },
-   "corroborated": false,
-   "country": "DK",
-   "evidence": [
-    {
-     "city": null,
-     "country": "DK",
-     "detail": {
-      "category": "Category:Bridges in Denmark at night",
-      "matched": [
-       "Denmark"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DK",
-     "detail": {
-      "category": "Category:Light art in Denmark",
-      "matched": [
-       "Denmark"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DK",
-     "detail": {
-      "item": "Q28648698",
-      "via": "Q35"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DK",
-     "detail": {
-      "item": "Q12333526",
-      "via": "Q35"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DK",
-     "detail": {
-      "countries": {
-       "DK": 2
-      },
-      "files": 2
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Lysets tøven.jpg",
-     "lat": 56.148933,
-     "lng": 10.185819
-    },
-    "countries": {
-     "DK": 2
-    },
-    "n": 2
-   },
-   "id": "Q28648698",
-   "located_after": true,
-   "name": "Hesitation of Light",
-   "outcome": "recovered",
-   "qid": "Q28648698",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DK": [
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Nederlands Instituut voor Mediakunst Montevideo",
-   "corroborated": false,
-   "country": "NL",
-   "evidence": [
-    {
-     "city": "Amsterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Art in Amsterdam",
-      "matched": [
-       "Amsterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Amsterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Former museums in Amsterdam",
-      "matched": [
-       "Amsterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Amsterdam",
-     "country": "NL",
-     "detail": {
-      "category": "Category:Keizersgracht 264, Amsterdam",
-      "matched": [
-       "Amsterdam"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q2920487",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q17291082",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "countries": {
-       "NL": 6
-      },
-      "files": 6
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "WLANL - PjotrP - NIMK - Annja Krautgasser.jpg",
-     "lat": 52.371688,
-     "lng": 4.88451
-    },
-    "countries": {
-     "NL": 6
-    },
-    "n": 6
-   },
-   "id": "Q2920487",
-   "located_after": true,
-   "name": "Nederlands Instituut voor Mediakunst Montevideo",
-   "outcome": "recovered",
-   "qid": "Q2920487",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "NL": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "file_geotags"
     ]
    }
   },
@@ -15315,1206 +12390,6 @@
      "parent_category",
      "parent_category",
      "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Malte Kebbel",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Contemporary artists from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Designers from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Media artists from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "CA": 1
-    },
-    "n": 1
-   },
-   "id": "Q30302882",
-   "name": "Malte Kebbel",
-   "outcome": "conflict",
-   "qid": "Q30302882",
-   "reason": "geotags: {\"CA\":1}",
-   "rule": null,
-   "votes": {
-    "DE": [
-     "parent_category",
-     "parent_category",
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "CH",
-    "located": false
-   },
-   "category": "Category:Geneva Lux",
-   "city": "Geneva",
-   "corroborated": false,
-   "country": "CH",
-   "evidence": [
-    {
-     "city": "Geneva",
-     "country": "CH",
-     "detail": {
-      "category": "Category:Festivals in Geneva",
-      "matched": [
-       "Geneva"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "CH",
-     "detail": {
-      "category": "Category:Festivals of lights in Switzerland",
-      "matched": [
-       "Switzerland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Geneva",
-     "country": "CH",
-     "detail": {
-      "category": "Category:Night in Geneva",
-      "matched": [
-       "Geneva"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Geneva",
-     "country": "CH",
-     "detail": {
-      "category": "Category:Public art in the canton of Geneva",
-      "matched": [
-       "Geneva"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CH",
-     "detail": {
-      "item": "Q3070027",
-      "via": "Q39"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Geneva",
-     "country": "CH",
-     "detail": {
-      "category": "Category:Geneva Lux",
-      "matched": [
-       "Geneva"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q3070027",
-   "located_after": true,
-   "name": "Geneva Lux",
-   "outcome": "recovered",
-   "qid": "Q3070027",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CH": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:IllumiNations: Reflections of Earth",
-   "center": {
-    "file": "Illuminations (5310039535).jpg",
-    "lat": 28.37052,
-    "lng": -81.55161
-   },
-   "corroborated": false,
-   "country": "US",
-   "evidence": [
-    {
-     "country": "US",
-     "detail": {
-      "item": "Q3148738",
-      "via": "Q30"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "US",
-     "detail": {
-      "item": "Q6858807",
-      "via": "Q30"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "US",
-     "detail": {
-      "countries": {
-       "US": 61
-      },
-      "files": 61
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Illuminations (5310039535).jpg",
-     "lat": 28.37052,
-     "lng": -81.55161
-    },
-    "countries": {
-     "US": 61
-    },
-    "n": 61
-   },
-   "id": "Q3148738",
-   "located_after": true,
-   "name": "IllumiNations: Reflections of Earth",
-   "outcome": "recovered",
-   "qid": "Q3148738",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "US": [
-     "parent_item",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Cinescenie",
-   "corroborated": false,
-   "country": "FR",
-   "evidence": [
-    {
-     "city": null,
-     "country": "FR",
-     "detail": {
-      "category": "Category:Fireworks in France",
-      "matched": [
-       "France"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "FR",
-     "detail": {
-      "item": "Q3207426",
-      "via": "Q142"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "FR",
-     "detail": {
-      "countries": {
-       "FR": 27
-      },
-      "files": 27
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "2013-Sept.- Le Puy du Fou Cinescenie (12).JPG",
-     "lat": 46.889602,
-     "lng": -0.928116
-    },
-    "countries": {
-     "FR": 27
-    },
-    "n": 27
-   },
-   "id": "Q3207426",
-   "located_after": true,
-   "name": "Cinescenie",
-   "outcome": "recovered",
-   "qid": "Q3207426",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "FR": [
-     "parent_category",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "ES",
-    "located": false
-   },
-   "category": "Category:Juan Garaizabal",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "ES",
-     "detail": {
-      "category": "Category:20th-century sculptors from Spain",
-      "matched": [
-       "Spain"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Madrid",
-     "country": "ES",
-     "detail": {
-      "category": "Category:Births in Madrid",
-      "matched": [
-       "Madrid"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "ES",
-     "detail": {
-      "category": "Category:Contemporary artists from Spain",
-      "matched": [
-       "Spain"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "ES",
-     "detail": {
-      "category": "Category:Light art in Spain",
-      "matched": [
-       "Spain"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "ES",
-     "detail": {
-      "item": "Q8062384",
-      "via": "Q29"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "DE": 1
-    },
-    "n": 1
-   },
-   "id": "Q325698",
-   "name": "Juan Garaizabal",
-   "outcome": "conflict",
-   "qid": "Q325698",
-   "reason": "geotags: {\"DE\":1}",
-   "rule": null,
-   "votes": {
-    "ES": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "CA",
-    "located": false
-   },
-   "category": "Category:Luminato",
-   "city": "Toronto",
-   "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:2007 establishments in Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Art festivals in Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Toronto",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Art of Toronto",
-      "matched": [
-       "Toronto"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Toronto",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Festivals in Toronto",
-      "matched": [
-       "Toronto"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Festivals of lights in Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "item": "Q3267304",
-      "via": "Q16"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q3267304",
-   "located_after": true,
-   "name": "Luminato",
-   "outcome": "recovered",
-   "qid": "Q3267304",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:Luminale",
-   "city": "Frankfurt",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": "Frankfurt",
-     "country": "DE",
-     "detail": {
-      "category": "Category:Events in Frankfurt am Main",
-      "matched": [
-       "Frankfurt"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Light art in Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q327650",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "countries": {
-       "DE": 2
-      },
-      "files": 2
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Kiefer Frankfurt Osthafenbrücke, Luminale 2014 (13639467835).jpg",
-     "lat": 50.106238,
-     "lng": 8.711182
-    },
-    "countries": {
-     "DE": 2
-    },
-    "n": 2
-   },
-   "id": "Q327650",
-   "located_after": true,
-   "name": "Luminale",
-   "outcome": "recovered",
-   "qid": "Q327650",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Bayer-Hochhaus",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q328491",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "DE": 1
-    },
-    "n": 1
-   },
-   "id": "Q328491",
-   "located_after": true,
-   "name": "Bayer-Hochhaus",
-   "outcome": "recovered",
-   "qid": "Q328491",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "DE": [
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:Anja Christine Roß",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Contemporary artists from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Light art in Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q33133506",
-   "located_after": false,
-   "name": "Anja Christine Roß",
-   "outcome": "recovered",
-   "qid": "Q33133506",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category",
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Kazan Arena",
-   "corroborated": false,
-   "country": "RU",
-   "evidence": [
-    {
-     "city": null,
-     "country": "RU",
-     "detail": {
-      "category": "Category:Association football venues in Russia",
-      "matched": [
-       "Russia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "RU",
-     "detail": {
-      "category": "Category:Built in Russia in 2013",
-      "matched": [
-       "Russia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Kazan",
-     "country": "RU",
-     "detail": {
-      "category": "Category:Chistopol street (Kazan)",
-      "matched": [
-       "Kazan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Kazan",
-     "country": "RU",
-     "detail": {
-      "category": "Category:FC Rubin Kazan",
-      "matched": [
-       "Kazan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Kazan",
-     "country": "RU",
-     "detail": {
-      "category": "Category:Stadiums in Kazan",
-      "matched": [
-       "Kazan"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "RU",
-     "detail": {
-      "item": "Q33993",
-      "via": "Q159"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "RU",
-     "detail": {
-      "item": "Q4438148",
-      "via": "Q159"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "city": "Kazan",
-     "country": "RU",
-     "detail": {
-      "category": "Category:Kazan Arena",
-      "matched": [
-       "Kazan"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    },
-    {
-     "country": "RU",
-     "detail": {
-      "countries": {
-       "RU": 15
-      },
-      "files": 15
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Kazan Arena 08-2016.jpg",
-     "lat": 55.800917,
-     "lng": 49.128639
-    },
-    "countries": {
-     "RU": 15
-    },
-    "n": 15
-   },
-   "id": "Q33993",
-   "located_after": true,
-   "name": "Kazan Arena",
-   "outcome": "recovered",
-   "qid": "Q33993",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "RU": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "parent_item",
-     "category_name",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Project Blinkenlights",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q351126",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q351126",
-   "located_after": true,
-   "name": "Project Blinkenlights",
-   "outcome": "recovered",
-   "qid": "Q351126",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "DE": [
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Adriaan Geuze",
-   "corroborated": false,
-   "country": "NL",
-   "evidence": [
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Kinetic artists from the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Landscape or garden designers from the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Members of the Royal Netherlands Academy of Arts",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "NL",
-     "detail": {
-      "item": "Q693119",
-      "via": "Q55"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q367547",
-   "located_after": false,
-   "name": "Adriaan Geuze",
-   "outcome": "recovered",
-   "qid": "Q367547",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "NL": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "FR",
-    "located": false
-   },
-   "category": "Category:Fête des lumières",
-   "city": "Lyon",
-   "corroborated": false,
-   "country": "FR",
-   "evidence": [
-    {
-     "city": "Lyon",
-     "country": "FR",
-     "detail": {
-      "category": "Category:Cultural events in Lyon",
-      "matched": [
-       "Lyon"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "FR",
-     "detail": {
-      "category": "Category:Festivals of lights in France",
-      "matched": [
-       "France"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "FR",
-     "detail": {
-      "category": "Category:Illuminated buildings in France",
-      "matched": [
-       "France"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "FR",
-     "detail": {
-      "category": "Category:Light art in France",
-      "matched": [
-       "France"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Lyon",
-     "country": "FR",
-     "detail": {
-      "category": "Category:Night in Lyon",
-      "matched": [
-       "Lyon"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "FR",
-     "detail": {
-      "category": "Category:Projection mapping in France",
-      "matched": [
-       "France"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Lyon",
-     "country": "FR",
-     "detail": {
-      "category": "Category:Tourism in Lyon",
-      "matched": [
-       "Lyon"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "FR",
-     "detail": {
-      "item": "Q4167",
-      "via": "Q142"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q4167",
-   "located_after": true,
-   "name": "Fête des lumières",
-   "outcome": "recovered",
-   "qid": "Q4167",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "FR": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "IL",
-    "located": false
-   },
-   "category": "Category:Light Festival, Jerusalem",
-   "center": {
-    "file": "פסטיבל האור -מצג על בתי מחסה.jpg",
-    "lat": 31.77443,
-    "lng": 35.23207
-   },
-   "corroborated": false,
-   "country": "IL",
-   "evidence": [
-    {
-     "city": null,
-     "country": "IL",
-     "detail": {
-      "category": "Category:Festivals of lights in Israel",
-      "matched": [
-       "Israel"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "IL",
-     "detail": {
-      "category": "Category:Installation art of Israel",
-      "matched": [
-       "Israel"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "IL",
-     "detail": {
-      "item": "Q4173984",
-      "via": "Q801"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "IL",
-     "detail": {
-      "countries": {
-       "IL": 4
-      },
-      "files": 4
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "פסטיבל האור -מצג על בתי מחסה.jpg",
-     "lat": 31.77443,
-     "lng": 35.23207
-    },
-    "countries": {
-     "IL": 4
-    },
-    "n": 4
-   },
-   "id": "Q4173984",
-   "located_after": true,
-   "name": "Light Festival, Jerusalem",
-   "outcome": "recovered",
-   "qid": "Q4173984",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "IL": [
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Dorothy Tanner",
-   "city": "New York",
-   "corroborated": false,
-   "country": "US",
-   "evidence": [
-    {
-     "city": "New York",
-     "country": "US",
-     "detail": {
-      "category": "Category:Artists from New York (state)",
-      "matched": [
-       "New York"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "New York",
-     "country": "US",
-     "detail": {
-      "category": "Category:Births in the Bronx, New York City",
-      "matched": [
-       "New York City"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q45921773",
-   "located_after": true,
-   "name": "Dorothy Tanner",
-   "outcome": "recovered",
-   "qid": "Q45921773",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "US": [
-     "parent_category",
-     "parent_category"
     ]
    }
   },
@@ -16597,66 +12472,6 @@
      "parent_category",
      "parent_category",
      "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:Kronach leuchtet",
-   "center": {
-    "file": "Kronach - Stadtgraben - Kronach leuchtet 2015 - 4 - 2015-05.jpg",
-    "lat": 50.239844,
-    "lng": 11.324403
-   },
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q48757176",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "countries": {
-       "DE": 8
-      },
-      "files": 8
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Kronach - Stadtgraben - Kronach leuchtet 2015 - 4 - 2015-05.jpg",
-     "lat": 50.239844,
-     "lng": 11.324403
-    },
-    "countries": {
-     "DE": 8
-    },
-    "n": 8
-   },
-   "id": "Q48757176",
-   "located_after": true,
-   "name": "Kronach leuchtet",
-   "outcome": "recovered",
-   "qid": "Q48757176",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "DE": [
-     "parent_item",
-     "file_geotags"
     ]
    }
   },
@@ -16747,190 +12562,6 @@
   },
   {
    "before": {
-    "country": "CA",
-    "located": false
-   },
-   "category": "Category:Cavalcade of Lights",
-   "city": "Toronto",
-   "corroborated": false,
-   "country": "CA",
-   "evidence": [
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Christmas in Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Toronto",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Christmas lights in Toronto",
-      "matched": [
-       "Toronto"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Toronto",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Events at Toronto City Hall",
-      "matched": [
-       "Toronto"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Toronto",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Festivals in Toronto",
-      "matched": [
-       "Toronto"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "CA",
-     "detail": {
-      "category": "Category:Festivals of lights in Canada",
-      "matched": [
-       "Canada"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Toronto",
-     "country": "CA",
-     "detail": {
-      "category": "Category:Night in Toronto",
-      "matched": [
-       "Toronto"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "item": "Q5054749",
-      "via": "Q16"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "CA",
-     "detail": {
-      "countries": {
-       "CA": 3
-      },
-      "files": 3
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Red (3123536873).jpg",
-     "lat": 43.652483,
-     "lng": -79.38394
-    },
-    "countries": {
-     "CA": 3
-    },
-    "n": 3
-   },
-   "id": "Q5054749",
-   "located_after": true,
-   "name": "Cavalcade of Lights",
-   "outcome": "recovered",
-   "qid": "Q5054749",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "CA": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "US",
-    "located": false
-   },
-   "category": "Category:Celebrate the Magic",
-   "corroborated": false,
-   "country": "US",
-   "evidence": [
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Projection mapping in the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "US",
-     "detail": {
-      "item": "Q5057595",
-      "via": "Q30"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q5057595",
-   "located_after": false,
-   "name": "Celebrate the Magic",
-   "outcome": "recovered",
-   "qid": "Q5057595",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "US": [
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
     "country": null,
     "located": false
    },
@@ -17000,239 +12631,6 @@
    "reason": "geotags in several countries: {\"GB\":6,\"AU\":8}",
    "rule": null,
    "votes": {}
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Imagine Peace Tower",
-   "corroborated": false,
-   "country": "IS",
-   "evidence": [
-    {
-     "city": "Reykjavik",
-     "country": "IS",
-     "detail": {
-      "category": "Category:Monuments and memorials in Reykjavík",
-      "matched": [
-       "Reykjavik"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": "Reykjavik",
-     "country": "IS",
-     "detail": {
-      "category": "Category:Night in Reykjavík",
-      "matched": [
-       "Reykjavik"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "IS",
-     "detail": {
-      "item": "Q116492",
-      "via": "Q189"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "IS",
-     "detail": {
-      "countries": {
-       "IS": 10
-      },
-      "files": 10
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Iceland - Peace Tower 21 (6571373193).jpg",
-     "lat": 64.163333,
-     "lng": -21.859166
-    },
-    "countries": {
-     "IS": 10
-    },
-    "n": 10
-   },
-   "id": "Q55246811",
-   "located_after": true,
-   "name": "Imagine Peace Tower",
-   "outcome": "recovered",
-   "qid": "Q55246811",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "IS": [
-     "parent_category",
-     "parent_category",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:Stern des Südens",
-   "city": "Munich",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": "Munich",
-     "country": "DE",
-     "detail": {
-      "category": "Category:2009 in Munich",
-      "matched": [
-       "Munich"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Christmas 2009 in Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Light art in Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q2583639",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q55271535",
-   "located_after": true,
-   "name": "Stern des Südens",
-   "outcome": "recovered",
-   "qid": "Q55271535",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Olafur Eliasson",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "DK",
-     "detail": {
-      "category": "Category:Artists from Denmark",
-      "matched": [
-       "Denmark"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "IS",
-     "detail": {
-      "category": "Category:Artists from Iceland",
-      "matched": [
-       "Iceland"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Recipients of the Cross of the Order of Merit of the Federal Republic of Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "DE": 1,
-     "DK": 1,
-     "GB": 3,
-     "NO": 3,
-     "SE": 1
-    },
-    "n": 9
-   },
-   "id": "Q55299000",
-   "name": "Olafur Eliasson",
-   "outcome": "conflict",
-   "qid": "Q55299000",
-   "reason": "strong evidence names DE and DK and IS",
-   "rule": null,
-   "votes": {
-    "DE": [
-     "parent_category"
-    ],
-    "DK": [
-     "parent_category"
-    ],
-    "IS": [
-     "parent_category"
-    ]
-   }
   },
   {
    "before": {
@@ -17369,104 +12767,6 @@
     "country": null,
     "located": false
    },
-   "category": "Category:Audri Phillips",
-   "center": {
-    "file": "Visuals by Audri (2013-10-26 22.08.48 by Sam Howzit).jpg",
-    "lat": 34.055006,
-    "lng": -118.260591
-   },
-   "corroborated": false,
-   "country": "US",
-   "evidence": [
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Art directors from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "US",
-     "detail": {
-      "category": "Category:Video artists from the United States",
-      "matched": [
-       "United States"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "US",
-     "detail": {
-      "countries": {
-       "US": 3
-      },
-      "files": 3
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Visuals by Audri (2013-10-26 22.08.48 by Sam Howzit).jpg",
-     "lat": 34.055006,
-     "lng": -118.260591
-    },
-    "countries": {
-     "US": 3
-    },
-    "n": 3
-   },
-   "id": "Q59611063",
-   "located_after": true,
-   "name": "Audri Phillips",
-   "outcome": "recovered",
-   "qid": "Q59611063",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "US": [
-     "parent_category",
-     "parent_category",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Dreamachine",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q60393",
-   "name": "Dreamachine",
-   "outcome": "no_evidence",
-   "qid": "Q60393",
-   "reason": null,
-   "rule": null,
-   "votes": {}
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
    "category": "Category:Drone display",
    "corroborated": false,
    "country": null,
@@ -17486,92 +12786,12 @@
     "n": 32
    },
    "id": "Q60744298",
-   "name": "Drone display",
+   "name": "drone display",
    "outcome": "conflict",
    "qid": "Q60744298",
    "reason": "geotags in several countries: {\"BR\":3,\"TR\":14,\"DE\":1,\"KR\":1,\"TW\":10,\"JP\":1,\"CL\":1,\"KP\":1}",
    "rule": null,
    "votes": {}
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Sports venues in Russia",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "RU",
-     "detail": {
-      "category": "Category:Entertainment venues in Russia",
-      "matched": [
-       "Russia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "RU",
-     "detail": {
-      "category": "Category:Event venues in Russia",
-      "matched": [
-       "Russia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "RU",
-     "detail": {
-      "category": "Category:Sports in Russia",
-      "matched": [
-       "Russia"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "RU",
-     "detail": {
-      "category": "Category:Sports venues in Russia",
-      "matched": [
-       "Russia"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "RU": 1
-    },
-    "n": 1
-   },
-   "id": "Q6586927",
-   "name": "Sports venues in Russia",
-   "outcome": "aggregate_name",
-   "qid": "Q6586927",
-   "reason": "a category of things in a country",
-   "rule": "parent_category",
-   "votes": {
-    "RU": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "category_name"
-    ]
-   }
   },
   {
    "before": {
@@ -17588,7 +12808,7 @@
     "n": 0
    },
    "id": "Q6703289",
-   "name": "Lumino Kinetic art",
+   "name": "Lumino kinetic art",
    "outcome": "no_evidence",
    "qid": "Q6703289",
    "reason": null,
@@ -17597,44 +12817,7 @@
   },
   {
    "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Luminosity — Ignite the Night!",
-   "corroborated": false,
-   "country": "US",
-   "evidence": [
-    {
-     "country": "US",
-     "detail": {
-      "item": "Q6703298",
-      "via": "Q30"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q6703298",
-   "located_after": true,
-   "name": "Luminosity — Ignite the Night!",
-   "outcome": "recovered",
-   "qid": "Q6703298",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "US": [
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
+    "country": "US",
     "located": false
    },
    "category": "Category:Sensation (event)",
@@ -17824,38 +13007,6 @@
   },
   {
    "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Contemporary art",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": {
-     "file": "03.-Micro historia ambiental 01 Arboles - obstaculos. Ags. Méx. Marzo 2021.jpg",
-     "lat": 21.90644,
-     "lng": -102.31726
-    },
-    "countries": {
-     "AZ": 1,
-     "FI": 1,
-     "FR": 1,
-     "MX": 9,
-     "US": 1
-    },
-    "n": 13
-   },
-   "id": "Q7083695",
-   "name": "Contemporary art",
-   "outcome": "conflict",
-   "qid": "Q7083695",
-   "reason": "geotags in several countries: {\"AZ\":1,\"FR\":1,\"MX\":9,\"US\":1,\"FI\":1}",
-   "rule": null,
-   "votes": {}
-  },
-  {
-   "before": {
     "country": "DE",
     "located": false
    },
@@ -17903,111 +13054,6 @@
      "parent_item"
     ]
    }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Culture of the Netherlands",
-   "corroborated": false,
-   "country": null,
-   "evidence": [
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Culture of the Kingdom of the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Netherlands by topic",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "NL",
-     "detail": {
-      "category": "Category:Culture of the Netherlands",
-      "matched": [
-       "Netherlands"
-      ]
-     },
-     "kind": "category_name",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "HU": 1,
-     "NL": 1
-    },
-    "n": 2
-   },
-   "id": "Q7282201",
-   "name": "Culture of the Netherlands",
-   "outcome": "conflict",
-   "qid": "Q7282201",
-   "reason": "geotags: {\"HU\":1,\"NL\":1}",
-   "rule": null,
-   "votes": {
-    "NL": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
-     "category_name"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Video art",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "DE": 1
-    },
-    "n": 1
-   },
-   "id": "Q7412099",
-   "name": "Video art",
-   "outcome": "no_evidence",
-   "qid": "Q7412099",
-   "reason": null,
-   "rule": null,
-   "votes": {}
   },
   {
    "before": {
@@ -18114,124 +13160,6 @@
   },
   {
    "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:Lichtskulpturen Beethoven 2020 (Bonn)",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "country": "DE",
-     "detail": {
-      "item": "Q80201211",
-      "via": "Q183"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q80201211",
-   "located_after": false,
-   "name": "Lichtskulpturen Beethoven 2020",
-   "outcome": "recovered",
-   "qid": "Q80201211",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "DE": [
-     "parent_item"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Diwali",
-   "corroborated": false,
-   "country": "IN",
-   "evidence": [
-    {
-     "city": null,
-     "country": "IN",
-     "detail": {
-      "category": "Category:Intangible Cultural Heritage of Humanity of India",
-      "matched": [
-       "India"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "country": "IN",
-     "detail": {
-      "countries": {
-       "GB": 1,
-       "IN": 3
-      },
-      "files": 4
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "GB": 1,
-     "IN": 3
-    },
-    "n": 4
-   },
-   "id": "Q8385615",
-   "located_after": false,
-   "name": "Diwali",
-   "outcome": "recovered",
-   "qid": "Q8385615",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "IN": [
-     "parent_category",
-     "file_geotags"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Internet art",
-   "corroborated": false,
-   "country": null,
-   "evidence": [],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "DE": 1,
-     "US": 1
-    },
-    "n": 2
-   },
-   "id": "Q8551596",
-   "name": "Internet art",
-   "outcome": "conflict",
-   "qid": "Q8551596",
-   "reason": "geotags in several countries: {\"US\":1,\"DE\":1}",
-   "rule": null,
-   "votes": {}
-  },
-  {
-   "before": {
     "country": null,
     "located": false
    },
@@ -18296,7 +13224,7 @@
    },
    "id": "Q857662",
    "located_after": true,
-   "name": "Lightart Biennale Austria 2010",
+   "name": "Light Art Biennale Austria 2010",
    "outcome": "recovered",
    "qid": "Q857662",
    "reason": null,
@@ -18312,57 +13240,88 @@
   },
   {
    "before": {
-    "country": "DE",
+    "country": "NL",
     "located": false
    },
-   "category": "Category:Blaue Nacht",
-   "center": {
-    "file": "Die blaue Nacht 2016 (001) Nürnberg.jpg",
-    "lat": 49.454042,
-    "lng": 11.077255
-   },
+   "category": "Category:Culture of the Netherlands",
    "corroborated": false,
-   "country": "DE",
+   "country": null,
    "evidence": [
     {
-     "country": "DE",
+     "city": null,
+     "country": "NL",
      "detail": {
-      "countries": {
-       "DE": 2
-      },
-      "files": 2
+      "category": "Category:Culture of the Kingdom of the Netherlands",
+      "matched": [
+       "Netherlands"
+      ]
      },
-     "kind": "file_geotags",
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "NL",
+     "detail": {
+      "category": "Category:Netherlands",
+      "matched": [
+       "Netherlands"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "NL",
+     "detail": {
+      "category": "Category:Netherlands by topic",
+      "matched": [
+       "Netherlands"
+      ]
+     },
+     "kind": "parent_category",
+     "strength": "strong"
+    },
+    {
+     "city": null,
+     "country": "NL",
+     "detail": {
+      "category": "Category:Culture of the Netherlands",
+      "matched": [
+       "Netherlands"
+      ]
+     },
+     "kind": "category_name",
      "strength": "strong"
     }
    ],
    "geotags": {
-    "center": {
-     "file": "Die blaue Nacht 2016 (001) Nürnberg.jpg",
-     "lat": 49.454042,
-     "lng": 11.077255
-    },
+    "center": null,
     "countries": {
-     "DE": 2
+     "HU": 1,
+     "NL": 1
     },
     "n": 2
    },
-   "id": "Q882517",
-   "located_after": true,
-   "name": "Blaue Nacht",
-   "outcome": "recovered",
-   "qid": "Q882517",
-   "reason": null,
-   "rule": "file_geotags",
+   "id": "Q924524",
+   "name": "culture of the Netherlands",
+   "outcome": "conflict",
+   "qid": "Q924524",
+   "reason": "geotags: {\"HU\":1,\"NL\":1}",
+   "rule": null,
    "votes": {
-    "DE": [
-     "file_geotags"
+    "NL": [
+     "parent_category",
+     "parent_category",
+     "parent_category",
+     "category_name"
     ]
    }
   },
   {
    "before": {
-    "country": null,
+    "country": "CZ",
     "located": false
    },
    "category": "Category:Transmission (festival)",
@@ -18433,140 +13392,6 @@
      "parent_item"
     ],
     "SK": [
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": "DE",
-    "located": false
-   },
-   "category": "Category:Gisela Meyer-Hahn",
-   "corroborated": false,
-   "country": "DE",
-   "evidence": [
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Female sculptors from Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "DE",
-     "detail": {
-      "category": "Category:Light art in Germany",
-      "matched": [
-       "Germany"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {},
-    "n": 0
-   },
-   "id": "Q95204866",
-   "located_after": false,
-   "name": "Gisela Meyer-Hahn",
-   "outcome": "recovered",
-   "qid": "Q95204866",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "DE": [
-     "parent_category",
-     "parent_category"
-    ]
-   }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": false
-   },
-   "category": "Category:Stepan Ryabchenko",
-   "corroborated": false,
-   "country": "UA",
-   "evidence": [
-    {
-     "city": null,
-     "country": "UA",
-     "detail": {
-      "category": "Category:Contemporary artists from Ukraine",
-      "matched": [
-       "Ukraine"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "UA",
-     "detail": {
-      "category": "Category:Male artists from Ukraine",
-      "matched": [
-       "Ukraine"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "UA",
-     "detail": {
-      "category": "Category:Painters from Ukraine by name",
-      "matched": [
-       "Ukraine"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    },
-    {
-     "city": null,
-     "country": "UA",
-     "detail": {
-      "category": "Category:Sculptors from Ukraine by name",
-      "matched": [
-       "Ukraine"
-      ]
-     },
-     "kind": "parent_category",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": null,
-    "countries": {
-     "UA": 1
-    },
-    "n": 1
-   },
-   "id": "Q96206982",
-   "located_after": false,
-   "name": "Stepan Ryabchenko",
-   "outcome": "recovered",
-   "qid": "Q96206982",
-   "reason": null,
-   "rule": "parent_category",
-   "votes": {
-    "UA": [
-     "parent_category",
-     "parent_category",
-     "parent_category",
      "parent_category"
     ]
    }
@@ -18683,88 +13508,24 @@
      "file_geotags"
     ]
    }
-  },
-  {
-   "before": {
-    "country": null,
-    "located": true
-   },
-   "category": "Category:Lichttunnel von Gerry Ammann, Bregenz",
-   "corroborated": false,
-   "country": "AT",
-   "evidence": [
-    {
-     "country": "AT",
-     "detail": {
-      "item": "Q99213573",
-      "via": "Q40"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "AT",
-     "detail": {
-      "item": "Q108883133",
-      "via": "Q40"
-     },
-     "kind": "parent_item",
-     "strength": "strong"
-    },
-    {
-     "country": "AT",
-     "detail": {
-      "countries": {
-       "AT": 2
-      },
-      "files": 2
-     },
-     "kind": "file_geotags",
-     "strength": "strong"
-    }
-   ],
-   "geotags": {
-    "center": {
-     "file": "Hafeneinfahrt Bregenz.jpg",
-     "lat": 47.508742,
-     "lng": 9.746669
-    },
-    "countries": {
-     "AT": 2
-    },
-    "n": 2
-   },
-   "id": "Q99213573",
-   "located_after": true,
-   "name": "Lichttunnel von Gerry Ammann, Bregenz",
-   "outcome": "recovered",
-   "qid": "Q99213573",
-   "reason": null,
-   "rule": "parent_item",
-   "votes": {
-    "AT": [
-     "parent_item",
-     "parent_item",
-     "file_geotags"
-    ]
-   }
   }
  ],
  "schema": 1,
  "stats": {
   "aggregate_name": 23,
   "by_rule": {
-   "file_geotags": 18,
-   "parent_category": 158,
-   "parent_item": 34
+   "file_geotags": 16,
+   "parent_category": 92,
+   "parent_item": 21
   },
-  "candidates": 284,
+  "candidates": 218,
   "capped": 0,
-  "conflict": 25,
-  "duplicate_of_project": 3,
-  "geotag_requests": 23,
-  "no_evidence": 23,
-  "recovered": 210,
+  "conflict": 15,
+  "duplicate_of_project": 2,
+  "geotag_requests": 4,
+  "no_evidence": 22,
+  "part_of_project": 27,
+  "recovered": 129,
   "region_candidates": 2
  }
 }
