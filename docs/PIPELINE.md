@@ -143,7 +143,7 @@ kept the previous dataset; it exits 1 only on a crash, and then the workflow com
 | `review/korea.json` | not published | the live first-level divisions of South Korea and their regions, the expected QIDs against them, Korean class instance counts, and the kr_region decision (rule, matches or conflict) of every Korean project |
 | `review/tourapi.json` | not published | every TourAPI item seen: the terms found in its title or overview, the classifier's verdict and the decision |
 | `review/images.json` | not published | per project: every image candidate (every provider) with rights, identity, keyword evidence, visual and quality measurements, width, tier, approval, the hero and featured decisions and the near-duplicates removed |
-| `review/providers.json` | not published | provider requests of the run: TourAPI name matches, caps reached, errors, rejections, Openverse rate-limit headers |
+| `review/providers.json` | not published | provider requests of the run: TourAPI name matches, caps reached, errors, searches answered from the cache after an error (stale), rejections, Openverse rate-limit headers |
 | `review/contact-sheets/*.jpg`, `index.json` | not published | one set of sheets per kind and provider (`hero-<provider>-NN.jpg`, `featured-<provider>-NN.jpg`, `cards-NN.jpg`), Korean projects first; each tile: `#n` and the image id, provider and the original's width × height, `S` sharpness `B` blockiness `T` tier `V` visual and `OK` / `R?` (needs approve_image) / `H?` (hero candidate), the project id, the project name in ASCII (Korean romanized) |
 | `review/web.json`, `http-log.json` | not published | web rule results; HTTP retries, maxlag waits and errors |
 | `review/live/` | not published | `report.json` and `<mobile|desktop>-<page>.jpg` of the last live check |
@@ -207,6 +207,9 @@ banner and region tiles.
     gallery. A batch that fails while enrichment goes on is still covered by its stale cache entries and counts as read.
     The kept run's cache writes help the next run finish.
   - A project that a failed or partial source no longer returns is carried over unchanged.
+  - A failed Openverse search (a 504, a refusal) answers with its last cached answer (stale-on-error, kept 30 days past
+    its TTL; `stale` in review/providers.json): on 2026-12-08 one 504 dropped an approved CC BY photo of the
+    Magnificent Mile Lights Festival whose expired answer was still cached.
   - A project missing although all its sources completed stays for 3 runs (listed as stale in quality.json), then it is removed.
   - Hidden or ineligible projects go at once.
 - **Idempotent.**

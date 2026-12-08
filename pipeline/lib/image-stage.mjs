@@ -57,7 +57,7 @@ export async function imageStage(ctx) {
   const waitingTiles = [], reviewTiles = []
   // Images of the previous dataset dropped by the recheck of kept images: {project, id, title, reason} (lib/image-audit.mjs).
   const keptDrops = []
-  const stats = { processed: 0, kept_previous: 0, none: 0, candidates: 0, rejected: {}, measured: 0, measure_errors: 0, quality_measured: 0, duplicates: 0, by_provider: {}, provider_requests: {}, provider_errors: {}, provider_rejected: {}, identity_rejected: 0, portraits: 0, depicts_errors: 0, provider_unverified: 0, kept_dropped_unverified: 0, institution_context: 0, kept_dropped_irrelevant: 0, kept_dropped_person: 0, kept_demoted_context: 0, below_threshold: 0, awaiting_review: 0 }
+  const stats = { processed: 0, kept_previous: 0, none: 0, candidates: 0, rejected: {}, measured: 0, measure_errors: 0, quality_measured: 0, duplicates: 0, by_provider: {}, provider_requests: {}, provider_errors: {}, provider_stale: {}, provider_rejected: {}, identity_rejected: 0, portraits: 0, depicts_errors: 0, provider_unverified: 0, kept_dropped_unverified: 0, institution_context: 0, kept_dropped_irrelevant: 0, kept_dropped_person: 0, kept_demoted_context: 0, below_threshold: 0, awaiting_review: 0 }
   const count = (o, k, n = 1) => { o[k] = (o[k] || 0) + n }
   let thumbsFetched = 0, depictsAsked = 0, qualityFetched = 0
   const used = {}
@@ -195,7 +195,8 @@ export async function imageStage(ctx) {
     }
     if (providerOn('openverse') && !(Object.values(openverseLimits).some((v) => v === 0))) {
       for (const q of uniq([en, korean ? ko : null, !en ? qn.other || ko : null]).slice(0, 2)) {
-        const r = await ask('openverse', 'openverse', q, () => openverseSearch(client, q, { cache, env, limits: openverseLimits }))
+        const onStale = (e) => { count(stats.provider_stale, 'openverse'); providerLog.push({ provider: 'openverse', key: q, status: 'stale', message: msg(e) }) }
+        const r = await ask('openverse', 'openverse', q, () => openverseSearch(client, q, { cache, env, limits: openverseLimits, onStale }))
         out.push(...(r || []))
       }
     }

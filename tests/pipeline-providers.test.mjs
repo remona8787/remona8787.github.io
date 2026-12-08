@@ -9,6 +9,7 @@ import { openLicense, openverseCandidate, openverseSearch, openverseUrl, flickrL
 import { identityOf, projectNames, queryNames, nameIn } from '../pipeline/lib/identity.mjs'
 import { measureQuality, hamming, laplacianVariance, blockiness, sharpnessScore, qualityScore, dhash } from '../pipeline/lib/quality.mjs'
 import { createClient } from '../pipeline/lib/net.mjs'
+import { Cache } from '../pipeline/lib/cache.mjs'
 import { loadSharp } from '../pipeline/lib/visual.mjs'
 import { fixtureEnvironment, FIXTURE_ENV } from './fixtures/pipeline/fake-fetch.mjs'
 
@@ -42,6 +43,30 @@ test('Openverse: the licence filter, candidates with creator, licence, page, ori
   assert.equal(list[1].rights.ok, false, 'CC BY-NC is refused')
   assert.equal(limits['x-ratelimit-available-anon_burst'], 19)
   assert.equal(openverseCandidate({ id: 'x', url: 'https://example.org/a.jpg', foreign_landing_url: 'https://example.org/', license: 'by', license_version: '4.0', creator: 'A' }).usage, 'cache', 'outside Flickr an open licence allows copies')
+})
+
+test('Openverse: a failed search answers with the last answer to the same query (stale-on-error); without one it still fails', async () => {
+  // 2026-12-08: a 504 on one search dropped an approved CC BY photo (Magnificent Mile Lights Festival) whose expired
+  // answer was still cached.
+  const env = fixtureEnvironment()
+  const cache = new Cache({ clock: env.clock })
+  // As in run.mjs: the client and the image stage share one cache.
+  const c = createClient({ fetch: env.fetch, clock: env.clock, sleep: env.sleep, cache })
+  const first = await openverseSearch(c, 'lotte world tower', { cache })
+  assert.ok(first.length, 'the fixture answers')
+  env.advance(20 * 24 * 3600e3) // past the 336 h TTL and its spread (×0.8–1.2)
+  assert.equal(cache.fresh('openverse', 'lotte world tower'), undefined, 'expired')
+  const failing = createClient({ fetch: async () => new Response('upstream request timeout', { status: 504 }), clock: env.clock, sleep: env.sleep, cache })
+  const seen = []
+  const again = await openverseSearch(failing, 'lotte world tower', { cache, onStale: (e) => seen.push(String(e.message)) })
+  assert.deepEqual(again.map((x) => x.source_id), first.map((x) => x.source_id), 'the last answer, filtered and mapped as before')
+  assert.equal(seen.length, 1)
+  assert.match(seen[0], /504/)
+  await assert.rejects(openverseSearch(failing, 'a query never asked', { cache, onStale: () => seen.push('x') }), /504/)
+  assert.equal(seen.length, 1, 'no stale answer, no stale mark')
+  const out = createClient({ fetch: env.fetch, clock: env.clock, sleep: env.sleep, cache, deadline: env.clock() - 1 })
+  await assert.rejects(openverseSearch(out, 'lotte world tower', { cache, onStale: () => seen.push('x') }), (e) => e.code === 'budget', 'the time budget is never answered from the cache')
+  assert.equal(seen.length, 1)
 })
 
 test('Flickr: licence ids from the live licence list, a bounding box around the project, every size up to the original', async () => {

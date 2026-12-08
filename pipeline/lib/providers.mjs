@@ -75,13 +75,24 @@ export function openverseCandidate(r) {
 }
 
 /** Openverse search (anonymous unless keyed). The answer's rate-limit headers are kept: available 0 stops the run's searches. */
-export async function openverseSearch(client, q, { cache, env = {}, ttlHours = 336, limits = null } = {}) {
+export async function openverseSearch(client, q, { cache, env = {}, ttlHours = 336, limits = null, onStale = null } = {}) {
   const token = await openverseAuth(client, env).catch(() => null)
-  const json = await client.json(openverseUrl(q), {
-    stage: 'images', retries: 1, cache: cache ? { ns: 'openverse', key: q, ttlMs: ttlHours * HOUR } : null,
-    headers: token ? { authorization: 'Bearer ' + token } : {},
-    onHeaders: (h) => { if (!limits) return; for (const [k, v] of h) if (/^x-ratelimit-available-/i.test(k)) limits[k.toLowerCase()] = Number(v) },
-  })
+  let json
+  try {
+    json = await client.json(openverseUrl(q), {
+      stage: 'images', retries: 1, cache: cache ? { ns: 'openverse', key: q, ttlMs: ttlHours * HOUR } : null,
+      headers: token ? { authorization: 'Bearer ' + token } : {},
+      onHeaders: (h) => { if (!limits) return; for (const [k, v] of h) if (/^x-ratelimit-available-/i.test(k)) limits[k.toLowerCase()] = Number(v) },
+    })
+  } catch (e) {
+    // A failed search (a 504, a refusal) answers with the last answer to the same query, as Wikidata batches do
+    // (stale-on-error): a photo an editor approved from it is not dropped for one bad answer. It lasts until the search
+    // answers again or lib/cache.mjs prunes the entry (30 days after it expired). The time budget is never caught.
+    const old = e?.code !== 'budget' && cache ? cache.any('openverse', q) : undefined
+    if (old === undefined) throw e
+    onStale?.(e)
+    json = old
+  }
   return (json?.results || []).filter((r) => !/wikimedia/i.test(String(r.provider || r.source || ''))).map(openverseCandidate).filter(Boolean)
 }
 
