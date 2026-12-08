@@ -1,6 +1,6 @@
 {
- "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors (keys never appear).",
- "at": "2026-12-08T02:05:48.793Z",
+ "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
+ "at": "2026-12-08T08:16:05.840Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
@@ -9,111 +9,114 @@
    "status": "error"
   },
   {
-   "key": "k 문화 스테이션",
+   "key": "castle of light",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
-   "key": "원주 고니골빛축제",
+   "key": "fiesta de la luz",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
-  },
-  {
-   "key": "piknic",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
    "key": "canal convergence",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
-   "key": "energy line",
+   "key": "for saam",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
-   "key": "tv in and tv out",
+   "key": "bus stops",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
-  },
-  {
-   "key": "miner s lamp",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "error"
-  },
-  {
-   "key": "solar orbit transit station",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
    "key": "five planets",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
    "key": "pittore in africa",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
    "key": "seagrass",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
    "key": "passage",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
-  },
-  {
-   "key": "les fourmis",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "error"
+   "status": "stale"
   },
   {
    "key": "magnificent mile lights festival",
    "message": "HTTP 504",
    "provider": "openverse",
-   "status": "error"
+   "status": "stale"
+  },
+  {
+   "key": "les fourmis",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
+   "key": "the ring of fire",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
+   "key": "lesser",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
+   "key": "bluebox",
+   "message": "HTTP 504",
+   "provider": "openverse",
+   "status": "stale"
   }
  ],
  "schema": 1,
  "stats": {
   "errors": {
-   "openverse": 15
+   "openverse": 1
   },
   "new_requests": {
-   "openverse": 42
+   "openverse": 26
   },
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 95,
-   "x-ratelimit-available-anon_sustained": 961
+   "x-ratelimit-available-anon_burst": 96,
+   "x-ratelimit-available-anon_sustained": 976
   },
   "rejected": {
-   "openverse:identity_unproven": 4314,
+   "openverse:identity_unproven": 4376,
    "openverse:interior_unrelated_to_work": 34,
    "openverse:name": 45,
-   "openverse:rights": 35,
-   "openverse:subject": 655
+   "openverse:rights": 36,
+   "openverse:subject": 658
   },
   "requests": {
-   "openverse": 815
+   "openverse": 810
+  },
+  "stale": {
+   "openverse": 14
   }
  }
 }

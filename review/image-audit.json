@@ -1,15 +1,41 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 0,
-  "examples": []
+  "count": 5,
+  "examples": [
+   {
+    "id": "img-077b19df864d",
+    "project": "Q6731738",
+    "title": "Magnificent Mile Lights Festival"
+   },
+   {
+    "id": "img-43c6dd8a0020",
+    "project": "REG-SG-0001",
+    "title": "The Cloud by Kenny Hong, Singapore"
+   },
+   {
+    "id": "img-ebcce8d933f6",
+    "project": "REG-SG-0001",
+    "title": "'Dandelion' by Supermachine Studio (Pitupong Chaowakul), Thailand"
+   },
+   {
+    "id": "img-3036e47f18c5",
+    "project": "REG-SG-0001",
+    "title": "Light display at the 2010 i Light Marina Bay festival"
+   },
+   {
+    "id": "img-44ab4a1bd81d",
+    "project": "REG-SG-0001",
+    "title": "Peering into Lampshade by Snøhetta, Norway"
+   }
+  ]
  },
- "at": "2026-12-08T02:05:48.793Z",
+ "at": "2026-12-08T08:16:05.840Z",
  "cards": {
   "all": {
    "projects": 1025,
-   "rate_pct": 37.8,
-   "with_valid_card": 387
+   "rate_pct": 38,
+   "with_valid_card": 389
   },
   "by_kr_region": {
    "busan_ulsan_gyeongnam": {
@@ -60,8 +86,8 @@
   },
   "world": {
    "projects": 729,
-   "rate_pct": 49.8,
-   "with_valid_card": 363
+   "rate_pct": 50.1,
+   "with_valid_card": 365
   }
  },
  "projects": [
@@ -106,7 +132,7 @@
   },
   {
    "card_kind": "project_media",
-   "card_tier": 2,
+   "card_tier": 1,
    "card_title": "The lantern light festival 4",
    "id": "Q12859650",
    "images": 12,
@@ -5431,7 +5457,7 @@
    "kr_region": null,
    "name": "TV In and TV Out",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -6783,7 +6809,7 @@
    "kr_region": null,
    "name": "Hive (Bleecker Street)",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -7275,7 +7301,7 @@
    "images": 2,
    "kr": false,
    "kr_region": null,
-   "name": "De Finishboog",
+   "name": "Finishboog",
    "previous_images": 2,
    "status": "scored",
    "valid_card": true
@@ -10072,7 +10098,7 @@
    "kr_region": null,
    "name": "Beyond Recall (Salzburg)",
    "previous_images": 12,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -10449,7 +10475,7 @@
    "kr_region": null,
    "name": "33 Questions Per Minute",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -10462,7 +10488,7 @@
    "kr_region": null,
    "name": "Field",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -10670,7 +10696,7 @@
    "kr_region": null,
    "name": "Scramble",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -11723,7 +11749,7 @@
    "kr_region": null,
    "name": "Anemometer",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -11736,7 +11762,7 @@
    "kr_region": null,
    "name": "Golden Angel",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -11762,7 +11788,7 @@
    "kr_region": null,
    "name": "Solidarity Grid",
    "previous_images": 12,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -11779,17 +11805,17 @@
    "valid_card": true
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "project_media",
+   "card_tier": 3,
+   "card_title": "Magnificent Mile Lights Festival",
    "id": "Q6731738",
-   "images": 0,
+   "images": 1,
    "kr": false,
    "kr_region": null,
    "name": "Magnificent Mile Lights Festival",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": "project_media",
@@ -12256,7 +12282,7 @@
    "kr_region": null,
    "name": "MQ Libelle",
    "previous_images": 12,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -13144,17 +13170,17 @@
    "valid_card": false
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "project_media",
+   "card_tier": 3,
+   "card_title": "The Cloud by Kenny Hong, Singapore",
    "id": "REG-SG-0001",
-   "images": 0,
+   "images": 4,
    "kr": false,
    "kr_region": null,
    "name": "i Light Singapore",
    "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": null,
@@ -13392,12 +13418,12 @@
   }
  ],
  "rejected": {
-  "identity": 4062,
+  "identity": 4141,
   "low_res": 96,
   "mislinked": 70,
   "other": 1,
-  "person": 716,
-  "rights": 74
+  "person": 717,
+  "rights": 75
  },
  "rejected_examples": {
   "identity": [
@@ -14015,6 +14041,13 @@
     ]
    },
    {
+    "key": "Moonflower sculpture at the 2017 i Light Marina Bay festival.jpg",
+    "project": "REG-SG-0001",
+    "reasons": [
+     "interior_unrelated_to_work"
+    ]
+   },
+   {
     "key": "img-fcfb07a050a6",
     "project": "REG-SG-0001",
     "reasons": [
@@ -14181,14 +14214,6 @@
     ]
    },
    {
-    "key": "img-a3c95e57032e",
-    "project": "Q23946926",
-    "reasons": [
-     "identity_unproven",
-     "subject:object_or_animal:food"
-    ]
-   },
-   {
     "key": "img-0a1a894fa139",
     "project": "Q29885992",
     "reasons": [
@@ -14210,14 +14235,6 @@
     "reasons": [
      "identity_unproven",
      "subject:object_or_animal:food"
-    ]
-   },
-   {
-    "key": "img-72c40ef2b434",
-    "project": "Q63862072",
-    "reasons": [
-     "identity_unproven",
-     "subject:object_or_animal:statues"
     ]
    },
    {
@@ -14282,6 +14299,14 @@
     "reasons": [
      "identity_unproven",
      "subject:object_or_animal:food"
+    ]
+   },
+   {
+    "key": "img-f0a231992015",
+    "project": "Q131338410",
+    "reasons": [
+     "identity_unproven",
+     "interior_unrelated_to_work"
     ]
    }
   ],
@@ -14752,6 +14777,14 @@
     ]
    },
    {
+    "key": "img-24d8cf679fdc",
+    "project": "Q127587709",
+    "reasons": [
+     "rights:no_creator",
+     "identity_unproven"
+    ]
+   },
+   {
     "key": "img-3ec959b31ebb",
     "project": "Q127588173",
     "reasons": [
@@ -14902,35 +14935,18 @@
     "reasons": [
      "rights:license_not_allowed"
     ]
-   },
-   {
-    "key": "Classical spectacular 2006.jpg",
-    "project": "CAT-05MF2O1",
-    "reasons": [
-     "rights:license_not_allowed"
-    ]
    }
   ]
  },
- "removed": {
-  "not_a_candidate_this_run": 1
- },
- "removed_examples": {
-  "not_a_candidate_this_run": [
-   {
-    "id": "img-077b19df864d",
-    "project": "Q6731738",
-    "title": "Magnificent Mile Lights Festival"
-   }
-  ]
- },
+ "removed": {},
+ "removed_examples": {},
  "schema": 1,
  "summary": {
   "cards": {
    "all": {
     "projects": 1025,
-    "rate_pct": 37.8,
-    "with_valid_card": 387
+    "rate_pct": 38,
+    "with_valid_card": 389
    },
    "korea": {
     "projects": 296,
@@ -14939,53 +14955,53 @@
    },
    "world": {
     "projects": 729,
-    "rate_pct": 49.8,
-    "with_valid_card": 363
+    "rate_pct": 50.1,
+    "with_valid_card": 365
    }
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 14,
-  "images": 2855,
+  "images": 2860,
   "low_res_rejected": 96,
   "mislinked_rejected": 70,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
-  "person_rejected": 716,
+  "newly_added_valid": 5,
+  "person_rejected": 717,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2856,
-  "rechecked_kept": 0,
-  "relevance_verified": 2855,
-  "removed_total": 1
+  "previous_images": 2855,
+  "rechecked_kept": 36,
+  "relevance_verified": 2824,
+  "removed_total": 0
  },
  "totals": {
   "by_kind": {
    "architecture_context": 452,
    "event_documentation": 14,
    "project_installation": 59,
-   "project_media": 2324,
+   "project_media": 2329,
    "technical_documentation": 6
   },
   "by_provider": {
-   "commons": 2842,
+   "commons": 2846,
    "editor": 4,
-   "openverse": 9
+   "openverse": 10
   },
   "by_role": {
-   "card": 199,
+   "card": 201,
    "context": 415,
    "featured": 197,
-   "gallery": 2034,
+   "gallery": 2037,
    "hero": 10
   },
   "by_tier": {
-   "1": 61,
-   "2": 420,
-   "3": 1873,
+   "1": 64,
+   "2": 417,
+   "3": 1878,
    "4": 47,
    "5": 454
   },
-  "images": 2855,
+  "images": 2860,
   "portraits": 3
  }
 }
