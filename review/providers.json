@@ -1,24 +1,12 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2026-12-08T14:59:42.931Z",
+ "at": "2026-12-08T18:34:30.526Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
    "message": "HTTP 403",
    "provider": "openverse",
    "status": "error"
-  },
-  {
-   "key": "canal convergence",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "neon digital arts festival",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
   }
  ],
  "schema": 1,
@@ -27,24 +15,22 @@
    "openverse": 1
   },
   "new_requests": {
-   "openverse": 12
+   "openverse": 17
   },
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 96,
-   "x-ratelimit-available-anon_sustained": 989
+   "x-ratelimit-available-anon_burst": 84,
+   "x-ratelimit-available-anon_sustained": 984
   },
   "rejected": {
-   "openverse:identity_unproven": 4439,
+   "openverse:identity_unproven": 4438,
    "openverse:interior_unrelated_to_work": 34,
    "openverse:name": 45,
    "openverse:rights": 36,
-   "openverse:subject": 667
+   "openverse:subject": 668
   },
   "requests": {
    "openverse": 815
   },
-  "stale": {
-   "openverse": 2
-  }
+  "stale": {}
  }
 }

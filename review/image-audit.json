@@ -1,10 +1,16 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 0,
-  "examples": []
+  "count": 1,
+  "examples": [
+   {
+    "id": "img-e32b79210a23",
+    "project": "SEOUL006",
+    "title": "Design Lab and Kia Soul exhibition in Dongdaemun Design Plaza & Park"
+   }
+  ]
  },
- "at": "2026-12-08T14:59:42.931Z",
+ "at": "2026-12-08T18:34:30.526Z",
  "cards": {
   "all": {
    "projects": 1025,
@@ -13392,12 +13398,12 @@
   }
  ],
  "rejected": {
-  "identity": 4194,
+  "identity": 4197,
   "low_res": 96,
-  "mislinked": 74,
+  "mislinked": 75,
   "other": 1,
   "person": 725,
-  "rights": 75
+  "rights": 76
  },
  "rejected_examples": {
   "identity": [
@@ -14621,6 +14627,13 @@
     ]
    },
    {
+    "key": "Dongdaemun Design Plaza & Park - 13461828345.jpg",
+    "project": "SEOUL006",
+    "reasons": [
+     "rights:commons_deletion_or_permission_issue"
+    ]
+   },
+   {
     "key": "롯대월드타워 - panoramio (3).jpg",
     "project": "SEOUL018",
     "reasons": [
@@ -14903,18 +14916,21 @@
     "reasons": [
      "rights:license_not_allowed"
     ]
-   },
-   {
-    "key": "Classical spectacular 2006 05.jpg",
-    "project": "CAT-05MF2O1",
-    "reasons": [
-     "rights:license_not_allowed"
-    ]
    }
   ]
  },
- "removed": {},
- "removed_examples": {},
+ "removed": {
+  "rights": 1
+ },
+ "removed_examples": {
+  "rights": [
+   {
+    "id": "img-bfcc09ee36c1",
+    "project": "SEOUL006",
+    "title": "Dongdaemun Design Plaza & Park - 13461828345"
+   }
+  ]
+ },
  "schema": 1,
  "summary": {
   "cards": {
@@ -14938,16 +14954,16 @@
   "duplicates_this_run": 14,
   "images": 2860,
   "low_res_rejected": 96,
-  "mislinked_rejected": 74,
+  "mislinked_rejected": 75,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
+  "newly_added_valid": 1,
   "person_rejected": 725,
   "person_removed": 0,
   "portraits": 3,
   "previous_images": 2860,
   "rechecked_kept": 0,
   "relevance_verified": 2860,
-  "removed_total": 0
+  "removed_total": 1
  },
  "totals": {
   "by_kind": {
