@@ -1,6 +1,6 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2026-12-08T08:49:15.354Z",
+ "at": "2026-12-08T14:59:42.931Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
@@ -9,25 +9,13 @@
    "status": "error"
   },
   {
-   "key": "castle of light",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "fiesta de la luz",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
    "key": "canal convergence",
    "message": "HTTP 504",
    "provider": "openverse",
    "status": "stale"
   },
   {
-   "key": "tv in and tv out",
+   "key": "neon digital arts festival",
    "message": "HTTP 504",
    "provider": "openverse",
    "status": "stale"
@@ -39,24 +27,24 @@
    "openverse": 1
   },
   "new_requests": {
-   "openverse": 16
+   "openverse": 12
   },
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 89,
-   "x-ratelimit-available-anon_sustained": 985
+   "x-ratelimit-available-anon_burst": 96,
+   "x-ratelimit-available-anon_sustained": 989
   },
   "rejected": {
-   "openverse:identity_unproven": 4458,
+   "openverse:identity_unproven": 4439,
    "openverse:interior_unrelated_to_work": 34,
-   "openverse:name": 46,
+   "openverse:name": 45,
    "openverse:rights": 36,
-   "openverse:subject": 668
+   "openverse:subject": 667
   },
   "requests": {
    "openverse": 815
   },
   "stale": {
-   "openverse": 4
+   "openverse": 2
   }
  }
 }
