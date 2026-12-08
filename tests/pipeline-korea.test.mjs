@@ -451,3 +451,43 @@ test('Wikidata search pages through every result (sroffset) up to the cap; the l
   const q = krLabelScanQuery(['유등', '빛의 벙커', 'a"b'], 'Q884', 300)
   for (const part of ['#aol:kr-label-scan', 'wdt:P17 wd:Q884', 'CONTAINS(?label, "유등")', 'CONTAINS(?label, "빛의 벙커")', 'CONTAINS(?label, "a\\"b")', 'LANG(?label) = "ko"', 'LIMIT 300']) assert.ok(q.includes(part), part)
 })
+
+test('a failed Korean label scan answers with its last answer; a festival item found by an untyped term stays a festival (live 서울빛초롱축제, 2026-12-08)', async () => {
+  const { readdir } = await import('node:fs/promises')
+  const dir = await mkdtemp(path.join(tmpdir(), 'aol-kr-stale-'))
+  const env = fixtureEnvironment()
+  // The search term that finds the lantern festival carries no type here, like the live "lantern festival".
+  const overrides = { ...FIXTURE_OVERRIDES, pipeline: { ...FIXTURE_OVERRIDES.pipeline, wikipedia: { term_rules: { 유등축제: { type: null } } } } }
+  const records = async () => {
+    const out = new Map()
+    for (const f of (await readdir(path.join(dir, 'site-data/projects'))).filter((x) => x.endsWith('.json'))) for (const p of JSON.parse(await readFile(path.join(dir, 'site-data/projects', f), 'utf8')).projects) out.set(p.id, p)
+    return out
+  }
+  await runPipeline({ dataDir: dir, editorialDir: null, fetch: env.fetch, clock: env.clock, sleep: env.sleep, overrides, env: FIXTURE_ENV, log: () => {} })
+  let k = JSON.parse(await readFile(path.join(dir, 'review/korea.json'), 'utf8'))
+  let dec = Object.fromEntries(k.search.decisions.map((d) => [d.qid, d]))
+  const rules = loadConfig(overrides).pipeline.wikipedia.term_rules
+  assert.ok(dec.Q99000506.terms.includes('유등축제') && dec.Q99000506.terms.includes('label:유등'), JSON.stringify(dec.Q99000506.terms))
+  assert.ok(dec.Q99000506.terms.every((t) => !rules[t.replace(/^label:/, '')]?.type), 'no term of it has a type')
+  assert.equal((await records()).get('Q99000506')?.project_type, 'festival_program', 'its own class (P31 festival) types it, not the media facade default')
+  assert.equal(k.search.label_scan.stale, undefined)
+  // A day later the label scan times out (WDQS lag): its expired answer stands in; the error stays recorded.
+  env.advance(30 * 3600e3)
+  let scans = 0
+  const failing = async (url, init = {}) => {
+    if (String(url).startsWith('https://query.wikidata.org/') && String(init.body || '').includes('kr-label-scan')) { scans++; return new Response('upstream request timeout', { status: 504 }) }
+    return env.fetch(url, init)
+  }
+  await runPipeline({ dataDir: dir, editorialDir: null, fetch: failing, clock: env.clock, sleep: env.sleep, overrides, env: FIXTURE_ENV, log: () => {} })
+  assert.ok(scans >= 1, 'the scan was asked again and failed')
+  k = JSON.parse(await readFile(path.join(dir, 'review/korea.json'), 'utf8'))
+  dec = Object.fromEntries(k.search.decisions.map((d) => [d.qid, d]))
+  assert.equal(k.search.label_scan.stale, true)
+  assert.ok(k.search.errors.some((e) => e.stage === 'korea_label_scan' && e.stale === true), JSON.stringify(k.search.errors))
+  assert.deepEqual(dec.Q99000508.terms, ['label:빛축제'], 'found by the label scan alone, still found')
+  assert.equal(dec.Q99000508.accepted, true)
+  assert.ok(dec.Q99000506.terms.includes('label:유등'), 'its label term kept')
+  const after = await records()
+  assert.equal(after.get('Q99000506')?.project_type, 'festival_program')
+  assert.equal(after.get('Q99000508')?.project_type, 'festival_program')
+})

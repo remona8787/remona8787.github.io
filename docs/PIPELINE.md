@@ -210,6 +210,9 @@ banner and region tiles.
   - A failed Openverse search (a 504, a refusal) answers with its last cached answer (stale-on-error, kept 30 days past
     its TTL; `stale` in review/providers.json): on 2026-12-08 one 504 dropped an approved CC BY photo of the
     Magnificent Mile Lights Festival whose expired answer was still cached.
+  - A failed Korean label scan (WDQS) answers with its last answer too (`label_scan.stale` and a `stale` error in
+    review/korea.json); a Korean search hit whose own class is a festival, event or show is a festival program whatever
+    term found it. On 2026-12-08 a scan timeout took `label:빛초롱` away and 서울빛초롱축제 was published as a media facade.
   - A project missing although all its sources completed stays for 3 runs (listed as stale in quality.json), then it is removed.
   - Hidden or ineligible projects go at once.
 - **Idempotent.**

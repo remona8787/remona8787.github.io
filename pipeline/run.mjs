@@ -204,7 +204,18 @@ export async function runPipeline(o) {
             const scanTerms = (KC.label_scan_terms || []).filter((t) => /\p{Script=Hangul}/u.test(t))
             if (scanTerms.length) {
               try {
-                const rows = await sparql(client, krLabelScanQuery(scanTerms, KC.country.qid, KC.label_scan_limit ?? 500), { stage: 'korea', cache: { ns: 'sparql', key: 'kr-label-scan:' + scanTerms.join('|'), ttlMs: (ttl.sparql ?? 24) * 3600e3 } })
+                const scanKey = 'kr-label-scan:' + scanTerms.join('|')
+                // A failed scan answers with its last answer (stale-on-error): on 2026-12-08 a timeout took the
+                // label:빛초롱 term away and the Seoul Lantern Festival was published as a media facade. The error stays
+                // recorded (the source is partial); the time budget is never caught.
+                let stale = false
+                const rows = await sparql(client, krLabelScanQuery(scanTerms, KC.country.qid, KC.label_scan_limit ?? 500), { stage: 'korea', cache: { ns: 'sparql', key: scanKey, ttlMs: (ttl.sparql ?? 24) * 3600e3 } }).catch((x) => {
+                  const old = isBudget(x) ? undefined : cache.any('sparql', scanKey)?.results?.bindings
+                  if (!Array.isArray(old)) throw x
+                  stale = true
+                  krSearch.errors.push({ stage: 'korea_label_scan', message: msg(x), stale: true })
+                  return old
+                })
                 const limit = KC.label_scan_limit ?? 500, byTerm = Object.fromEntries(scanTerms.map((t) => [t, 0]))
                 let n = 0
                 for (const r of rows) {
@@ -215,7 +226,7 @@ export async function runPipeline(o) {
                   if (!krSearch.byQid.has(q)) n++
                   krSearch.byQid.set(q, uniq([...(krSearch.byQid.get(q) || []), ...hit.map((t) => 'label:' + t)]))
                 }
-                krSearch.label_scan = { rows: rows.length, new_items: n, limit, truncated: rows.length >= limit, by_term: byTerm }
+                krSearch.label_scan = { rows: rows.length, new_items: n, limit, truncated: rows.length >= limit, by_term: byTerm, ...(stale ? { stale: true } : {}) }
               } catch (x) { if (isBudget(x)) throw x; krSearch.errors.push({ stage: 'korea_label_scan', message: msg(x) }) }
             }
             e.push(...krSearch.errors)
@@ -469,6 +480,9 @@ export async function runPipeline(o) {
     if (f && labelOnly && workOrEventKr && !(f.p31_labels || []).some((l) => workOrEventKr.test(l))) reasons.push('label_match_not_work_or_event')
     ev.accepted = reasons.length === 0
     ev.entity_reasons = reasons
+    // As for Wikipedia hits: an item that is itself a festival, event or show is a festival program, whatever term
+    // found it (no typed term made it a media facade, the default of projectType).
+    if (ev.accepted && !ev.type && f.p31_labels.some((l) => /\b(festival|event|show)\b/i.test(l))) ev.type = 'festival_program'
     krSearchDecisions.push({ qid: x.qid, name: f?.name_ko || f?.name_en || null, terms: ev.terms, accepted: ev.accepted, reasons, p31_labels: f?.p31_labels || [] })
   }
   for (const x of observations.filter((y) => y.origin === 'wikipedia' && y.evidence[0].lang === 'ko' && y.evidence[0].accepted)) {
