@@ -1,36 +1,10 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 5,
-  "examples": [
-   {
-    "id": "img-077b19df864d",
-    "project": "Q6731738",
-    "title": "Magnificent Mile Lights Festival"
-   },
-   {
-    "id": "img-43c6dd8a0020",
-    "project": "REG-SG-0001",
-    "title": "The Cloud by Kenny Hong, Singapore"
-   },
-   {
-    "id": "img-ebcce8d933f6",
-    "project": "REG-SG-0001",
-    "title": "'Dandelion' by Supermachine Studio (Pitupong Chaowakul), Thailand"
-   },
-   {
-    "id": "img-3036e47f18c5",
-    "project": "REG-SG-0001",
-    "title": "Light display at the 2010 i Light Marina Bay festival"
-   },
-   {
-    "id": "img-44ab4a1bd81d",
-    "project": "REG-SG-0001",
-    "title": "Peering into Lampshade by Snøhetta, Norway"
-   }
-  ]
+  "count": 0,
+  "examples": []
  },
- "at": "2026-12-08T08:16:05.840Z",
+ "at": "2026-12-08T08:49:15.354Z",
  "cards": {
   "all": {
    "projects": 1025,
@@ -132,7 +106,7 @@
   },
   {
    "card_kind": "project_media",
-   "card_tier": 1,
+   "card_tier": 2,
    "card_title": "The lantern light festival 4",
    "id": "Q12859650",
    "images": 12,
@@ -5457,7 +5431,7 @@
    "kr_region": null,
    "name": "TV In and TV Out",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -6809,7 +6783,7 @@
    "kr_region": null,
    "name": "Hive (Bleecker Street)",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -10098,7 +10072,7 @@
    "kr_region": null,
    "name": "Beyond Recall (Salzburg)",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -10475,7 +10449,7 @@
    "kr_region": null,
    "name": "33 Questions Per Minute",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -10488,7 +10462,7 @@
    "kr_region": null,
    "name": "Field",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -10696,7 +10670,7 @@
    "kr_region": null,
    "name": "Scramble",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11749,7 +11723,7 @@
    "kr_region": null,
    "name": "Anemometer",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11762,7 +11736,7 @@
    "kr_region": null,
    "name": "Golden Angel",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11788,7 +11762,7 @@
    "kr_region": null,
    "name": "Solidarity Grid",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11813,7 +11787,7 @@
    "kr": false,
    "kr_region": null,
    "name": "Magnificent Mile Lights Festival",
-   "previous_images": 0,
+   "previous_images": 1,
    "status": "scored",
    "valid_card": true
   },
@@ -12282,7 +12256,7 @@
    "kr_region": null,
    "name": "MQ Libelle",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -13178,7 +13152,7 @@
    "kr": false,
    "kr_region": null,
    "name": "i Light Singapore",
-   "previous_images": 0,
+   "previous_images": 4,
    "status": "scored",
    "valid_card": true
   },
@@ -13418,11 +13392,11 @@
   }
  ],
  "rejected": {
-  "identity": 4141,
+  "identity": 4212,
   "low_res": 96,
-  "mislinked": 70,
+  "mislinked": 73,
   "other": 1,
-  "person": 717,
+  "person": 728,
   "rights": 75
  },
  "rejected_examples": {
@@ -14041,21 +14015,6 @@
     ]
    },
    {
-    "key": "Moonflower sculpture at the 2017 i Light Marina Bay festival.jpg",
-    "project": "REG-SG-0001",
-    "reasons": [
-     "interior_unrelated_to_work"
-    ]
-   },
-   {
-    "key": "img-fcfb07a050a6",
-    "project": "REG-SG-0001",
-    "reasons": [
-     "identity_unproven",
-     "interior_unrelated_to_work"
-    ]
-   },
-   {
     "key": "img-698124afea2d",
     "project": "REG-EC-0001",
     "reasons": [
@@ -14099,6 +14058,14 @@
     "reasons": [
      "identity_unproven",
      "subject:object_or_animal:poster"
+    ]
+   },
+   {
+    "key": "img-3717c354dd88",
+    "project": "Q100437097",
+    "reasons": [
+     "identity_unproven",
+     "subject:object_or_animal:statue"
     ]
    },
    {
@@ -14198,6 +14165,14 @@
     ]
    },
    {
+    "key": "img-3d92223da255",
+    "project": "Q140934443",
+    "reasons": [
+     "identity_unproven",
+     "subject:object_or_animal:dogs"
+    ]
+   },
+   {
     "key": "img-c7f1490c2948",
     "project": "Q142214264",
     "reasons": [
@@ -14211,6 +14186,14 @@
     "reasons": [
      "identity_unproven",
      "subject:object_or_animal:horse"
+    ]
+   },
+   {
+    "key": "img-a3c95e57032e",
+    "project": "Q23946926",
+    "reasons": [
+     "identity_unproven",
+     "subject:object_or_animal:food"
     ]
    },
    {
@@ -14235,6 +14218,14 @@
     "reasons": [
      "identity_unproven",
      "subject:object_or_animal:food"
+    ]
+   },
+   {
+    "key": "img-72c40ef2b434",
+    "project": "Q63862072",
+    "reasons": [
+     "identity_unproven",
+     "subject:object_or_animal:statues"
     ]
    },
    {
@@ -14288,22 +14279,6 @@
    {
     "key": "img-73d25c17c875",
     "project": "Q131338393",
-    "reasons": [
-     "identity_unproven",
-     "interior_unrelated_to_work"
-    ]
-   },
-   {
-    "key": "img-e60ea4108b95",
-    "project": "Q131338397",
-    "reasons": [
-     "identity_unproven",
-     "subject:object_or_animal:food"
-    ]
-   },
-   {
-    "key": "img-f0a231992015",
-    "project": "Q131338410",
     "reasons": [
      "identity_unproven",
      "interior_unrelated_to_work"
@@ -14963,15 +14938,15 @@
   "duplicates_this_run": 14,
   "images": 2860,
   "low_res_rejected": 96,
-  "mislinked_rejected": 70,
+  "mislinked_rejected": 73,
   "mislinked_removed": 0,
-  "newly_added_valid": 5,
-  "person_rejected": 717,
+  "newly_added_valid": 0,
+  "person_rejected": 728,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2855,
-  "rechecked_kept": 36,
-  "relevance_verified": 2824,
+  "previous_images": 2860,
+  "rechecked_kept": 0,
+  "relevance_verified": 2860,
   "removed_total": 0
  },
  "totals": {
@@ -14995,8 +14970,8 @@
    "hero": 10
   },
   "by_tier": {
-   "1": 64,
-   "2": 417,
+   "1": 61,
+   "2": 420,
    "3": 1878,
    "4": 47,
    "5": 454

@@ -577,8 +577,8 @@
    "url": "https://culture.seoul.go.kr/culture/culture/cultureEvent/view.do?cultcode=151088&menuNo=200008"
   },
   {
-   "checked_at": "2026-12-07T08:44:01.484Z",
-   "consecutive_failures": 24,
+   "checked_at": "2026-12-08T09:00:18.638Z",
+   "consecutive_failures": 25,
    "field": "source:curated:source",
    "http_status": null,
    "project": "REG-KR-0206",
@@ -820,7 +820,7 @@
    "url": "https://www.seoulwave.co.kr/"
   }
  ],
- "build_id": "20261208T081605Z-9937f269",
+ "build_id": "20261208T084915Z-f452d7f4",
  "coordinate_checks": [
   {
    "distance_m": 7576,
@@ -4242,6 +4242,18 @@
    "qid": "Q118609792",
    "reasons": [
     "class_requires_coordinates"
+   ]
+  },
+  {
+   "id": "Q118957161",
+   "name": "Please Empty Your Pockets",
+   "origins": [
+    "wikidata_class"
+   ],
+   "qid": "Q118957161",
+   "reasons": [
+    "no_country",
+    "no_coordinates_or_city"
    ]
   },
   {
@@ -8244,7 +8256,7 @@
    ]
   }
  ],
- "generated_at": "2026-12-08T08:16:05.840Z",
+ "generated_at": "2026-12-08T08:49:15.354Z",
  "image_rejections": {
   "extreme_aspect": 26,
   "interior_unrelated_to_work": 7,
@@ -8253,7 +8265,7 @@
   "rights:foreign_no_freedom_of_panorama": 4,
   "rights:license_not_allowed": 40,
   "subject:object_or_animal": 15,
-  "subject:people_or_event": 58,
+  "subject:people_or_event": 61,
   "subject:person": 8,
   "too_small": 76
  },
@@ -9279,8 +9291,12 @@
    "name": "TV In and TV Out",
    "project_type": "light_art",
    "refused": {},
-   "searched": [],
-   "searched_this_run": false
+   "searched": [
+    "commons_p18",
+    "commons_depicts",
+    "openverse"
+   ],
+   "searched_this_run": true
   },
   {
    "articles": 0,
@@ -10049,15 +10065,20 @@
   },
   {
    "articles": 0,
-   "candidates": 0,
+   "candidates": 3,
    "country_iso2": "US",
    "has_wikidata": true,
    "id": "Q119222001",
    "name": "Hive (Bleecker Street)",
    "project_type": "light_art",
-   "refused": {},
-   "searched": [],
-   "searched_this_run": false
+   "refused": {
+    "subject:people_or_event:president": 3
+   },
+   "searched": [
+    "commons_p18",
+    "commons_depicts"
+   ],
+   "searched_this_run": true
   },
   {
    "articles": 0,
@@ -13058,8 +13079,11 @@
    "name": "33 Questions Per Minute",
    "project_type": "interactive_installation",
    "refused": {},
-   "searched": [],
-   "searched_this_run": false
+   "searched": [
+    "commons_p18",
+    "commons_depicts"
+   ],
+   "searched_this_run": true
   },
   {
    "articles": 0,
@@ -13070,8 +13094,11 @@
    "name": "Field",
    "project_type": "light_art",
    "refused": {},
-   "searched": [],
-   "searched_this_run": false
+   "searched": [
+    "commons_p18",
+    "commons_depicts"
+   ],
+   "searched_this_run": true
   },
   {
    "articles": 0,
@@ -13223,8 +13250,12 @@
    "name": "Scramble",
    "project_type": "light_art",
    "refused": {},
-   "searched": [],
-   "searched_this_run": false
+   "searched": [
+    "commons_p18",
+    "commons_depicts",
+    "openverse"
+   ],
+   "searched_this_run": true
   },
   {
    "articles": 0,
@@ -13672,8 +13703,12 @@
    "name": "Anemometer",
    "project_type": "light_art",
    "refused": {},
-   "searched": [],
-   "searched_this_run": false
+   "searched": [
+    "commons_p18",
+    "commons_depicts",
+    "openverse"
+   ],
+   "searched_this_run": true
   },
   {
    "articles": 0,
@@ -13684,8 +13719,12 @@
    "name": "Golden Angel",
    "project_type": "light_art",
    "refused": {},
-   "searched": [],
-   "searched_this_run": false
+   "searched": [
+    "commons_p18",
+    "commons_depicts",
+    "openverse"
+   ],
+   "searched_this_run": true
   },
   {
    "articles": 1,
