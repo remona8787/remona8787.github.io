@@ -1,16 +1,10 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 1,
-  "examples": [
-   {
-    "id": "img-e32b79210a23",
-    "project": "SEOUL006",
-    "title": "Design Lab and Kia Soul exhibition in Dongdaemun Design Plaza & Park"
-   }
-  ]
+  "count": 0,
+  "examples": []
  },
- "at": "2026-12-08T18:34:30.526Z",
+ "at": "2026-12-09T00:44:47.830Z",
  "cards": {
   "all": {
    "projects": 1025,
@@ -13398,11 +13392,11 @@
   }
  ],
  "rejected": {
-  "identity": 4197,
+  "identity": 4194,
   "low_res": 96,
   "mislinked": 75,
   "other": 1,
-  "person": 725,
+  "person": 727,
   "rights": 76
  },
  "rejected_examples": {
@@ -14454,14 +14448,6 @@
     ]
    },
    {
-    "key": "img-e9b9acd2bcad",
-    "project": "SEOUL022",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:portrait"
-    ]
-   },
-   {
     "key": "KOCIS Korea President Park MMCA 01 (10862970136).jpg",
     "project": "SEOUL025",
     "reasons": [
@@ -14604,6 +14590,13 @@
    },
    {
     "key": "Culture Minister Meeting 07 (15369792747).jpg",
+    "project": "REG-KR-0019",
+    "reasons": [
+     "subject:people_or_event:minister"
+    ]
+   },
+   {
+    "key": "Culture Minister Meeting 08 (14935042194).jpg",
     "project": "REG-KR-0019",
     "reasons": [
      "subject:people_or_event:minister"
@@ -14919,18 +14912,8 @@
    }
   ]
  },
- "removed": {
-  "rights": 1
- },
- "removed_examples": {
-  "rights": [
-   {
-    "id": "img-bfcc09ee36c1",
-    "project": "SEOUL006",
-    "title": "Dongdaemun Design Plaza & Park - 13461828345"
-   }
-  ]
- },
+ "removed": {},
+ "removed_examples": {},
  "schema": 1,
  "summary": {
   "cards": {
@@ -14956,14 +14939,14 @@
   "low_res_rejected": 96,
   "mislinked_rejected": 75,
   "mislinked_removed": 0,
-  "newly_added_valid": 1,
-  "person_rejected": 725,
+  "newly_added_valid": 0,
+  "person_rejected": 727,
   "person_removed": 0,
   "portraits": 3,
   "previous_images": 2860,
   "rechecked_kept": 0,
   "relevance_verified": 2860,
-  "removed_total": 1
+  "removed_total": 0
  },
  "totals": {
   "by_kind": {
