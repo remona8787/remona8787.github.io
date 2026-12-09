@@ -4,7 +4,7 @@
   "count": 0,
   "examples": []
  },
- "at": "2026-12-09T11:30:54.658Z",
+ "at": "2026-12-09T17:41:13.756Z",
  "cards": {
   "all": {
    "projects": 1025,
@@ -3346,7 +3346,7 @@
    "card_tier": 3,
    "card_title": "Dongdaemun Design Plaza - DDP2376",
    "id": "SEOUL006",
-   "images": 12,
+   "images": 11,
    "kr": true,
    "kr_region": "seoul",
    "name": "동대문디자인플라자(DDP) / 서울라이트",
@@ -13392,12 +13392,12 @@
   }
  ],
  "rejected": {
-  "identity": 4195,
+  "identity": 4191,
   "low_res": 96,
   "mislinked": 75,
   "other": 1,
   "person": 728,
-  "rights": 77
+  "rights": 78
  },
  "rejected_examples": {
   "identity": [
@@ -14627,6 +14627,13 @@
     ]
    },
    {
+    "key": "Dongdaemun Design Plaza - DDP2369.jpg",
+    "project": "SEOUL006",
+    "reasons": [
+     "rights:commons_deletion_or_permission_issue"
+    ]
+   },
+   {
     "key": "롯대월드타워 - panoramio (3).jpg",
     "project": "SEOUL018",
     "reasons": [
@@ -14903,18 +14910,21 @@
     "reasons": [
      "rights:license_not_allowed"
     ]
-   },
-   {
-    "key": "Classical spectacular 2006 03.jpg",
-    "project": "CAT-05MF2O1",
-    "reasons": [
-     "rights:license_not_allowed"
-    ]
    }
   ]
  },
- "removed": {},
- "removed_examples": {},
+ "removed": {
+  "rights": 1
+ },
+ "removed_examples": {
+  "rights": [
+   {
+    "id": "img-1f8514569a77",
+    "project": "SEOUL006",
+    "title": "Dongdaemun Design Plaza - DDP2369"
+   }
+  ]
+ },
  "schema": 1,
  "summary": {
   "cards": {
@@ -14936,7 +14946,7 @@
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 14,
-  "images": 2860,
+  "images": 2859,
   "low_res_rejected": 96,
   "mislinked_rejected": 75,
   "mislinked_removed": 0,
@@ -14946,19 +14956,19 @@
   "portraits": 3,
   "previous_images": 2860,
   "rechecked_kept": 0,
-  "relevance_verified": 2860,
-  "removed_total": 0
+  "relevance_verified": 2859,
+  "removed_total": 1
  },
  "totals": {
   "by_kind": {
    "architecture_context": 452,
    "event_documentation": 14,
    "project_installation": 59,
-   "project_media": 2329,
+   "project_media": 2328,
    "technical_documentation": 6
   },
   "by_provider": {
-   "commons": 2846,
+   "commons": 2845,
    "editor": 4,
    "openverse": 10
   },
@@ -14966,17 +14976,17 @@
    "card": 201,
    "context": 415,
    "featured": 197,
-   "gallery": 2037,
+   "gallery": 2036,
    "hero": 10
   },
   "by_tier": {
    "1": 61,
    "2": 420,
-   "3": 1878,
+   "3": 1877,
    "4": 47,
    "5": 454
   },
-  "images": 2860,
+  "images": 2859,
   "portraits": 3
  }
 }
