@@ -1,36 +1,12 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2026-12-10T21:40:38.277Z",
+ "at": "2026-12-11T03:50:55.274Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
    "message": "HTTP 403",
    "provider": "openverse",
    "status": "error"
-  },
-  {
-   "key": "some sevit",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "pacemaker",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "cybersonica",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "breathe walk die",
-   "message": "HTTP 504",
-   "provider": "openverse",
-   "status": "stale"
   }
  ],
  "schema": 1,
@@ -39,24 +15,22 @@
    "openverse": 1
   },
   "new_requests": {
-   "openverse": 22
+   "openverse": 30
   },
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 99,
-   "x-ratelimit-available-anon_sustained": 979
+   "x-ratelimit-available-anon_burst": 87,
+   "x-ratelimit-available-anon_sustained": 971
   },
   "rejected": {
-   "openverse:identity_unproven": 4426,
+   "openverse:identity_unproven": 4305,
    "openverse:interior_unrelated_to_work": 34,
-   "openverse:name": 46,
-   "openverse:rights": 37,
-   "openverse:subject": 635
+   "openverse:name": 44,
+   "openverse:rights": 30,
+   "openverse:subject": 618
   },
   "requests": {
-   "openverse": 815
+   "openverse": 803
   },
-  "stale": {
-   "openverse": 4
-  }
+  "stale": {}
  }
 }
