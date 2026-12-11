@@ -1,8 +1,8 @@
 # 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋
 
-- 데이터셋 ID: `light-architecture-archive` · 버전: `20261210T153015Z-cd780d55-p2` (수집 빌드 ID `20261210T153015Z-cd780d55`와 패키지 형식 p2)
-- 생성: 2026-12-10T15:30:15.706Z · 데이터 기준일: 2026-12-10
-- 프로젝트 1025건 (좌표 있음 374건) · 출처 1776건 · 이미지 정보 2859건 · 관계 73건 · 행사 0건 · 작가·건축가·기관 264건
+- 데이터셋 ID: `light-architecture-archive` · 버전: `20261211T035055Z-92309229-p2` (수집 빌드 ID `20261211T035055Z-92309229`와 패키지 형식 p2)
+- 생성: 2026-12-11T03:50:55.274Z · 데이터 기준일: 2026-12-11
+- 프로젝트 1030건 (좌표 있음 374건) · 출처 1781건 · 이미지 정보 2859건 · 관계 73건 · 행사 0건 · 작가·건축가·기관 269건
 - 국가 52곳 · 국내 권역 seoul 75, busan_ulsan_gyeongnam 49, gyeonggi_incheon 42, gwangju_jeolla 37, daejeon_sejong_chungcheong 36, daegu_gyeongbuk 28, gangwon 16, jeju 13
 
 ## 파일
@@ -42,7 +42,7 @@ projects.csv · projects.json · projects.geojson · sources.csv · images.csv �
 
 ## 인용
 
-빛의 건축 (Architecture of Light). (2026). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20261210T153015Z-cd780d55-p2, 데이터 기준일 2026-12-10). https://remona8787.github.io/data/research/20261210T153015Z-cd780d55-p2/
+빛의 건축 (Architecture of Light). (2026). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20261211T035055Z-92309229-p2, 데이터 기준일 2026-12-11). https://remona8787.github.io/data/research/20261211T035055Z-92309229-p2/
 
 ## 필드 정의 (데이터 사전)
 
