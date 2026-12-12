@@ -1,16 +1,10 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 1,
-  "examples": [
-   {
-    "id": "img-f139a2a12494",
-    "project": "Q99213573",
-    "title": "Lichttunnel am Molo"
-   }
-  ]
+  "count": 0,
+  "examples": []
  },
- "at": "2026-12-12T03:33:26.978Z",
+ "at": "2026-12-12T09:39:21.459Z",
  "cards": {
   "all": {
    "projects": 1030,
@@ -5554,7 +5548,7 @@
    "kr_region": null,
    "name": "De stemmen van bloed in mijn zakdoek",
    "previous_images": 1,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -5619,7 +5613,7 @@
    "kr_region": null,
    "name": "Bakboord / Stuurboord",
    "previous_images": 1,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -5632,7 +5626,7 @@
    "kr_region": null,
    "name": "Nu alles is zoals het is…",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -5658,7 +5652,7 @@
    "kr_region": null,
    "name": "De verlichte brug",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -5697,7 +5691,7 @@
    "kr_region": null,
    "name": "Het muizengaatje",
    "previous_images": 2,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": true
   },
   {
@@ -6009,7 +6003,7 @@
    "kr_region": null,
    "name": "Zonder titel (Polhuis)",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -6061,7 +6055,7 @@
    "kr_region": null,
    "name": "Caelesti Lumine",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -6490,7 +6484,7 @@
    "kr_region": null,
    "name": "Blackout (siniristilippu)",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -9519,7 +9513,7 @@
    "kr_region": null,
    "name": "Seagrass",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -9532,7 +9526,7 @@
    "kr_region": null,
    "name": "Serendipity",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -9584,7 +9578,7 @@
    "kr_region": null,
    "name": "Memorie Palais Des Tuileries",
    "previous_images": 0,
-   "status": "scored",
+   "status": "carried_over",
    "valid_card": false
   },
   {
@@ -12430,7 +12424,7 @@
    "kr": false,
    "kr_region": null,
    "name": "Light Tunnel",
-   "previous_images": 8,
+   "previous_images": 9,
    "status": "scored",
    "valid_card": true
   },
@@ -13463,12 +13457,12 @@
   }
  ],
  "rejected": {
-  "identity": 4232,
+  "identity": 4163,
   "low_res": 96,
   "mislinked": 76,
   "other": 1,
-  "person": 694,
-  "rights": 77
+  "person": 683,
+  "rights": 66
  },
  "rejected_examples": {
   "identity": [
@@ -14732,30 +14726,6 @@
     ]
    },
    {
-    "key": "img-5768fc8916a9",
-    "project": "Q102080964",
-    "reasons": [
-     "rights:no_creator",
-     "identity_unproven"
-    ]
-   },
-   {
-    "key": "img-58dc5ef7fdfd",
-    "project": "Q102080964",
-    "reasons": [
-     "rights:no_creator",
-     "identity_unproven"
-    ]
-   },
-   {
-    "key": "img-e8a24f2bdbaf",
-    "project": "Q102080964",
-    "reasons": [
-     "rights:no_creator",
-     "identity_unproven"
-    ]
-   },
-   {
     "key": "img-3be14658ac34",
     "project": "Q110646144",
     "reasons": [
@@ -14980,6 +14950,27 @@
     "reasons": [
      "rights:license_not_allowed"
     ]
+   },
+   {
+    "key": "Classical spectacular 2006 04.jpg",
+    "project": "CAT-05MF2O1",
+    "reasons": [
+     "rights:license_not_allowed"
+    ]
+   },
+   {
+    "key": "Classical spectacular 2006 05.jpg",
+    "project": "CAT-05MF2O1",
+    "reasons": [
+     "rights:license_not_allowed"
+    ]
+   },
+   {
+    "key": "Classical spectacular 2006.jpg",
+    "project": "CAT-05MF2O1",
+    "reasons": [
+     "rights:license_not_allowed"
+    ]
    }
   ]
  },
@@ -15010,13 +15001,13 @@
   "low_res_rejected": 96,
   "mislinked_rejected": 76,
   "mislinked_removed": 0,
-  "newly_added_valid": 1,
-  "person_rejected": 694,
+  "newly_added_valid": 0,
+  "person_rejected": 683,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2859,
-  "rechecked_kept": 0,
-  "relevance_verified": 2860,
+  "previous_images": 2860,
+  "rechecked_kept": 4,
+  "relevance_verified": 2856,
   "removed_total": 0
  },
  "totals": {
