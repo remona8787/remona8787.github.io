@@ -1,20 +1,20 @@
 {
  "profile": "tabular-data-package",
- "id": "light-architecture-archive@20261211T151252Z-c35fd7a6-p2",
+ "id": "light-architecture-archive@20261212T033326Z-7273d1e4-p2",
  "name": "light-architecture-archive",
  "title": "빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋",
- "version": "20261211T151252Z-c35fd7a6-p2",
- "build_id": "20261211T151252Z-c35fd7a6",
+ "version": "20261212T033326Z-7273d1e4-p2",
+ "build_id": "20261212T033326Z-7273d1e4",
  "package_format": 2,
- "created": "2026-12-11T15:12:52.647Z",
- "data_as_of": "2026-12-11",
+ "created": "2026-12-12T03:33:26.978Z",
+ "data_as_of": "2026-12-12",
  "homepage": "https://remona8787.github.io/",
  "description": "미디어파사드·건축 미디어아트·빛 설치 작품의 사실 정보(이름, 유형, 위치, 연도, 운영 상태, 식별자, 출처, 필드별 신뢰도), 레코드 사이의 관계, 공공 행사 정보, 공개 이미지의 저작권 정보. 편집부 해설문과 이미지 파일은 포함하지 않습니다.",
  "counts": {
   "projects": 1030,
   "with_coordinates": 374,
   "sources": 1781,
-  "images": 2859,
+  "images": 2860,
   "relations": 73,
   "events": 0,
   "agents": 269,
@@ -141,12 +141,12 @@
    "path": "https://remona8787.github.io/"
   }
  ],
- "citation": "빛의 건축 (Architecture of Light). (2026). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20261211T151252Z-c35fd7a6-p2, 데이터 기준일 2026-12-11). https://remona8787.github.io/data/research/20261211T151252Z-c35fd7a6-p2/",
+ "citation": "빛의 건축 (Architecture of Light). (2026). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20261212T033326Z-7273d1e4-p2, 데이터 기준일 2026-12-12). https://remona8787.github.io/data/research/20261212T033326Z-7273d1e4-p2/",
  "changes": {
-  "from": "20261211T035055Z-92309229",
+  "from": "20261211T151252Z-c35fd7a6",
   "added": 0,
   "removed": 0,
-  "changed": 0
+  "changed": 1
  },
  "resources": [
   {
@@ -156,7 +156,7 @@
    "mediatype": "text/csv",
    "encoding": "utf-8",
    "bytes": 558917,
-   "hash": "sha256:aa871e370d28e0e7325b0108cf196f66c2ec75c4234e29a483ebb6217adf775a",
+   "hash": "sha256:5986d46c219546069c51277a3fbd254a78361ee2381894314c8c77c6809b13d8",
    "schema": {
     "fields": [
      {
@@ -446,7 +446,7 @@
    "mediatype": "application/json",
    "encoding": "utf-8",
    "bytes": 1685903,
-   "hash": "sha256:de99de1ad4f193b75dee1e0198731ff60130ca7ae1157acd80fd09a54348c4ba"
+   "hash": "sha256:9630e2dd909cda4a46de993ecdcdc4a113b39196de09af5b36c18c7b4ad75f29"
   },
   {
    "name": "projects-geojson",
@@ -507,8 +507,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 834095,
-   "hash": "sha256:7b3ba0f048c513e2756601bf9118862974a8fe85970231ab3e8ecc5c52ed469e",
+   "bytes": 834324,
+   "hash": "sha256:1a71beaf6bda50bdfa5262566a50e4dbf1b4868f472b2f0e45949849fe4f2d42",
    "schema": {
     "fields": [
      {
@@ -827,8 +827,8 @@
    "format": "xlsx",
    "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
    "encoding": "utf-8",
-   "bytes": 566207,
-   "hash": "sha256:03d245f729b21038b6e396d453a74b4044ebd221a6acee6c02568572c7387f4d"
+   "bytes": 566261,
+   "hash": "sha256:6165d02b1179a2d4f85198408e8e87a1327f0fe6f59a5203816276308a33ac5c"
   },
   {
    "name": "citation",
@@ -837,7 +837,7 @@
    "mediatype": "text/plain",
    "encoding": "utf-8",
    "bytes": 274,
-   "hash": "sha256:3d7a613bb5f89e628a65fc3f382526657716d078c0f715f16e94359bf3e0e20c"
+   "hash": "sha256:35354083d7d971e4092a3acbd47e7c43864e03fe67a376ea5e510e607bfb1c8f"
   },
   {
    "name": "changelog",
@@ -845,8 +845,8 @@
    "format": "md",
    "mediatype": "text/markdown",
    "encoding": "utf-8",
-   "bytes": 348,
-   "hash": "sha256:17a86d6a1aae6da5ec286ccc1e20c96b5781fbac8087da5b8b7645f6c4eed6ac"
+   "bytes": 359,
+   "hash": "sha256:440dc53d34914501015ead2843f8df67b0e55aad118d5b3bfab3b899d83349ee"
   }
  ]
 }
