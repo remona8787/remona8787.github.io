@@ -1,15 +1,46 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 0,
-  "examples": []
+  "count": 6,
+  "examples": [
+   {
+    "id": "img-6361db84d79b",
+    "project": "Q127586928",
+    "title": "Münster - Babak Saed - OBEYNOBODY"
+   },
+   {
+    "id": "img-ab5dfaea7960",
+    "project": "Q3267304",
+    "title": "Card Table Artifice 2014 photo by David Linsell"
+   },
+   {
+    "id": "img-077b19df864d",
+    "project": "Q6731738",
+    "title": "Magnificent Mile Lights Festival"
+   },
+   {
+    "id": "img-734f5a3920b2",
+    "project": "REG-JP-0006",
+    "title": "Sapporo White Illumination 2"
+   },
+   {
+    "id": "img-be2713339469",
+    "project": "REG-JP-0009",
+    "title": "Nagasaki Lantern Festival"
+   },
+   {
+    "id": "img-7f521f73d5fb",
+    "project": "REG-NZ-0002",
+    "title": "Auckland Lantern Festival"
+   }
+  ]
  },
- "at": "2026-12-17T18:17:41.802Z",
+ "at": "2026-12-17T22:08:26.785Z",
  "cards": {
   "all": {
    "projects": 1031,
-   "rate_pct": 37.3,
-   "with_valid_card": 385
+   "rate_pct": 37.8,
+   "with_valid_card": 390
   },
   "by_kr_region": {
    "busan_ulsan_gyeongnam": {
@@ -60,8 +91,8 @@
   },
   "world": {
    "projects": 735,
-   "rate_pct": 49.1,
-   "with_valid_card": 361
+   "rate_pct": 49.8,
+   "with_valid_card": 366
   }
  },
  "projects": [
@@ -7515,17 +7546,17 @@
    "valid_card": false
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "project_installation",
+   "card_tier": 3,
+   "card_title": "Münster - Babak Saed - OBEYNOBODY",
    "id": "Q127586928",
-   "images": 0,
+   "images": 1,
    "kr": false,
    "kr_region": null,
    "name": "OBEYNOBODY",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": null,
@@ -11844,17 +11875,17 @@
    "valid_card": true
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "project_media",
+   "card_tier": 3,
+   "card_title": "Magnificent Mile Lights Festival",
    "id": "Q6731738",
-   "images": 0,
+   "images": 1,
    "kr": false,
    "kr_region": null,
    "name": "Magnificent Mile Lights Festival",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": "project_media",
@@ -12988,17 +13019,17 @@
    "valid_card": false
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "project_media",
+   "card_tier": 3,
+   "card_title": "Sapporo White Illumination 2",
    "id": "REG-JP-0006",
-   "images": 0,
+   "images": 1,
    "kr": false,
    "kr_region": null,
    "name": "삿포로 화이트 일루미네이션",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": null,
@@ -13027,17 +13058,17 @@
    "valid_card": false
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "project_media",
+   "card_tier": 2,
+   "card_title": "Nagasaki Lantern Festival",
    "id": "REG-JP-0009",
-   "images": 0,
+   "images": 1,
    "kr": false,
    "kr_region": null,
    "name": "나가사키 랜턴 페스티벌",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": null,
@@ -13157,17 +13188,17 @@
    "valid_card": false
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "project_media",
+   "card_tier": 2,
+   "card_title": "Auckland Lantern Festival",
    "id": "REG-NZ-0002",
-   "images": 0,
+   "images": 1,
    "kr": false,
    "kr_region": null,
    "name": "오클랜드 랜턴 페스티벌",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": null,
@@ -13470,11 +13501,11 @@
   }
  ],
  "rejected": {
-  "identity": 3374,
+  "identity": 4227,
   "low_res": 96,
-  "mislinked": 61,
-  "person": 567,
-  "rights": 66
+  "mislinked": 76,
+  "person": 696,
+  "rights": 77
  },
  "rejected_examples": {
   "identity": [
@@ -14978,34 +15009,14 @@
   ]
  },
  "removed": {
-  "not_a_candidate_this_run": 5
+  "not_selected": 1
  },
  "removed_examples": {
-  "not_a_candidate_this_run": [
+  "not_selected": [
    {
-    "id": "img-6361db84d79b",
-    "project": "Q127586928",
-    "title": "Münster - Babak Saed - OBEYNOBODY"
-   },
-   {
-    "id": "img-be2713339469",
-    "project": "REG-JP-0009",
-    "title": "Nagasaki Lantern Festival"
-   },
-   {
-    "id": "img-734f5a3920b2",
-    "project": "REG-JP-0006",
-    "title": "Sapporo White Illumination 2"
-   },
-   {
-    "id": "img-7f521f73d5fb",
-    "project": "REG-NZ-0002",
-    "title": "Auckland Lantern Festival"
-   },
-   {
-    "id": "img-077b19df864d",
-    "project": "Q6731738",
-    "title": "Magnificent Mile Lights Festival"
+    "id": "img-9e6c66a5a62e",
+    "project": "Q3267304",
+    "title": "Luminato 2016 (27656594262)"
    }
   ]
  },
@@ -15014,8 +15025,8 @@
   "cards": {
    "all": {
     "projects": 1031,
-    "rate_pct": 37.3,
-    "with_valid_card": 385
+    "rate_pct": 37.8,
+    "with_valid_card": 390
    },
    "korea": {
     "projects": 296,
@@ -15024,40 +15035,40 @@
    },
    "world": {
     "projects": 735,
-    "rate_pct": 49.1,
-    "with_valid_card": 361
+    "rate_pct": 49.8,
+    "with_valid_card": 366
    }
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 14,
-  "images": 2857,
+  "images": 2862,
   "low_res_rejected": 96,
-  "mislinked_rejected": 61,
+  "mislinked_rejected": 76,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
-  "person_rejected": 567,
+  "newly_added_valid": 6,
+  "person_rejected": 696,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2862,
+  "previous_images": 2857,
   "rechecked_kept": 0,
-  "relevance_verified": 2857,
-  "removed_total": 5
+  "relevance_verified": 2862,
+  "removed_total": 1
  },
  "totals": {
   "by_kind": {
    "architecture_context": 453,
    "event_documentation": 14,
-   "project_installation": 58,
-   "project_media": 2326,
+   "project_installation": 59,
+   "project_media": 2330,
    "technical_documentation": 6
   },
   "by_provider": {
    "commons": 2848,
    "editor": 4,
-   "openverse": 5
+   "openverse": 10
   },
   "by_role": {
-   "card": 197,
+   "card": 202,
    "context": 415,
    "featured": 197,
    "gallery": 2038,
@@ -15065,12 +15076,12 @@
   },
   "by_tier": {
    "1": 61,
-   "2": 418,
-   "3": 1876,
+   "2": 420,
+   "3": 1879,
    "4": 47,
    "5": 455
   },
-  "images": 2857,
+  "images": 2862,
   "portraits": 3
  }
 }
