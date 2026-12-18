@@ -1,6 +1,6 @@
 {
  "about": "Seoul cultural events (OA-15486 culturalEventInfo): without SEOUL_OPEN_DATA_KEY one probe with the sample key (reachability and the live field names; never published). Every event with its relevance decision; the relevant ones linked to a project (name within 300 m) or listed as place candidates. Keys never appear.",
- "at": "2026-12-18T10:23:22.172Z",
+ "at": "2026-12-18T16:33:59.765Z",
  "counts": {
   "merged": 0,
   "new_candidates": 0,
@@ -23,6 +23,38 @@
  },
  "errors": [],
  "events": [
+  {
+   "category": "클래식",
+   "coords_swapped": false,
+   "date_text": "2027-02-14~2027-02-14",
+   "decision": {
+    "reasons": [
+     "no_media_term"
+    ],
+    "relevant": false,
+    "terms": []
+   },
+   "district": "영등포구",
+   "end": "2027-02-14",
+   "fee": "전석 35,000원",
+   "id": "SEV-1SVT49G",
+   "is_free": false,
+   "kind": "event",
+   "lat": 37.54987259578174,
+   "lng": 126.9455874749264,
+   "org": "영등포문화재단",
+   "place": "영등포아트홀",
+   "player": null,
+   "probe": true,
+   "program": null,
+   "start": "2027-02-14",
+   "status": "upcoming",
+   "target": "초등학생(2020년생) 이상",
+   "theme": "기타",
+   "time_text": "16:00",
+   "title": "[영등포문화재단] 2027 영등포아트홀 신년음악회",
+   "url": "https://www.ydpcf.or.kr/artexhibit/view.do?id=592"
+  },
   {
    "category": "뮤지컬/오페라",
    "coords_swapped": false,
@@ -150,38 +182,6 @@
    "time_text": "(목) 19:30",
    "title": "[마포문화재단] 2027 마포문화재단 신년음악회",
    "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2736&page=1"
-  },
-  {
-   "category": "클래식",
-   "coords_swapped": false,
-   "date_text": "2027-01-20~2027-01-20",
-   "decision": {
-    "reasons": [
-     "no_media_term"
-    ],
-    "relevant": false,
-    "terms": []
-   },
-   "district": "송파구",
-   "end": "2027-01-20",
-   "fee": "R석 50,000원, S석 30,000원, A석 20,000원",
-   "id": "SEV-0HAR3HA",
-   "is_free": false,
-   "kind": "event",
-   "lat": 37.5137519612953,
-   "lng": 127.104446890835,
-   "org": "강남문화재단",
-   "place": "롯데콘서트홀",
-   "player": null,
-   "probe": true,
-   "program": null,
-   "start": "2027-01-20",
-   "status": "upcoming",
-   "target": "만7세 이상 관람가",
-   "theme": "기타",
-   "time_text": "19:30",
-   "title": "[강남문화재단] 강남심포니오케스트라 제121회 정기연주회 [2027 신년음악회]",
-   "url": "https://www.gangnam.go.kr/office/gfac/board/gfac_perform05/94/view.do?mid=gfac_perform0101"
   }
  ],
  "fields": [
@@ -216,11 +216,11 @@
   "code": "INFO-000",
   "message": "정상 처리되었습니다",
   "rows": 5,
-  "total": 19887
+  "total": 19896
  },
  "schema": 1,
  "status": {
-  "duration_ms": 1288,
+  "duration_ms": 571,
   "errors": [],
   "items": 0,
   "last_success": null,

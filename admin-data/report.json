@@ -1,16 +1,16 @@
 {
  "cache": {
-  "hits": 19413,
-  "misses": 6,
+  "hits": 20228,
+  "misses": 2,
   "sizes": {
    "commons-category": 311,
    "commons-category-item": 1331,
    "commons-depicts": 596,
    "commons-file-cats": 15,
    "commons-file-depicts": 4337,
-   "commons-files": 4178,
+   "commons-files": 4175,
    "commons-geotags": 420,
-   "commons-members": 809,
+   "commons-members": 806,
    "commons-parents": 423,
    "commons-search": 72,
    "entities": 1121,
@@ -20,7 +20,7 @@
    "openverse": 851,
    "overpass": 389,
    "quality": 1432,
-   "sparql": 379,
+   "sparql": 370,
    "visual": 2363,
    "wiki-pageimages": 42,
    "wiki-pages": 287,
@@ -28,8 +28,8 @@
    "wikidata-articles": 1,
    "wikidata-search": 20
   },
-  "stale": 299,
-  "writes": 377
+  "stale": 477,
+  "writes": 441
  },
  "changes": {
   "carried_over": [],
@@ -73,7 +73,7 @@
   "removed": 0,
   "stale": 0,
   "with_hero": 10,
-  "with_images": 384
+  "with_images": 391
  },
  "decisions": [
   {
@@ -6110,64 +6110,62 @@
  ],
  "http": {
   "api.openverse.org": {
-   "bytes": 6806,
-   "cached": 317,
-   "errors": 1,
-   "last_error": "HTTP 403",
-   "ms": 40110,
+   "bytes": 6273,
+   "cached": 785,
+   "errors": 2,
+   "last_error": "HTTP 429",
+   "ms": 4439,
    "not_modified": 0,
-   "ok": 10,
-   "requests": 11,
+   "ok": 0,
+   "requests": 2,
    "statuses": {
-    "200": 10,
-    "403": 1
+    "403": 1,
+    "429": 1
    }
   },
   "ar.wikipedia.org": {
-   "bytes": 1793,
-   "cached": 1,
-   "errors": 0,
-   "last_error": null,
-   "ms": 1081,
-   "not_modified": 0,
-   "ok": 2,
-   "requests": 2,
-   "statuses": {
-    "200": 2
-   }
-  },
-  "commons.wikimedia.org": {
-   "bytes": 344403,
-   "cached": 831,
-   "errors": 0,
-   "last_error": null,
-   "ms": 98587,
-   "not_modified": 0,
-   "ok": 103,
-   "requests": 103,
-   "statuses": {
-    "200": 103
-   }
-  },
-  "de.wikipedia.org": {
-   "bytes": 1615,
+   "bytes": 0,
    "cached": 2,
    "errors": 0,
    "last_error": null,
-   "ms": 540,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
+  },
+  "commons.wikimedia.org": {
+   "bytes": 674371,
+   "cached": 832,
+   "errors": 0,
+   "last_error": null,
+   "ms": 105715,
+   "not_modified": 0,
+   "ok": 111,
+   "requests": 111,
    "statuses": {
-    "200": 1
+    "200": 111
+   }
+  },
+  "de.wikipedia.org": {
+   "bytes": 12202,
+   "cached": 1,
+   "errors": 0,
+   "last_error": null,
+   "ms": 4075,
+   "not_modified": 0,
+   "ok": 3,
+   "requests": 3,
+   "statuses": {
+    "200": 3
    }
   },
   "en.wikipedia.org": {
-   "bytes": 2349,
+   "bytes": 91,
    "cached": 4,
    "errors": 0,
    "last_error": null,
-   "ms": 489,
+   "ms": 157,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6176,17 +6174,15 @@
    }
   },
   "es.wikipedia.org": {
-   "bytes": 893,
-   "cached": 2,
+   "bytes": 0,
+   "cached": 3,
    "errors": 0,
    "last_error": null,
-   "ms": 1077,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 2,
-   "requests": 2,
-   "statuses": {
-    "200": 2
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   },
   "fr.wikipedia.org": {
    "bytes": 0,
@@ -6222,16 +6218,29 @@
    "statuses": {}
   },
   "ko.wikipedia.org": {
-   "bytes": 15669,
-   "cached": 21,
+   "bytes": 4093,
+   "cached": 23,
    "errors": 0,
    "last_error": null,
-   "ms": 5054,
+   "ms": 5577,
    "not_modified": 0,
    "ok": 6,
    "requests": 6,
    "statuses": {
     "200": 6
+   }
+  },
+  "live.staticflickr.com": {
+   "bytes": 21378942,
+   "cached": 0,
+   "errors": 0,
+   "last_error": null,
+   "ms": 6834,
+   "not_modified": 0,
+   "ok": 122,
+   "requests": 122,
+   "statuses": {
+    "200": 122
    }
   },
   "nl.wikipedia.org": {
@@ -6246,11 +6255,11 @@
    "statuses": {}
   },
   "openapi.seoul.go.kr:8088": {
-   "bytes": 5237,
+   "bytes": 5146,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 1286,
+   "ms": 569,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6259,11 +6268,11 @@
    }
   },
   "overpass-api.de": {
-   "bytes": 2963,
+   "bytes": 287,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 58168,
+   "ms": 38465,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6294,24 +6303,24 @@
    "statuses": {}
   },
   "query.wikidata.org": {
-   "bytes": 44792,
-   "cached": 98,
+   "bytes": 40340,
+   "cached": 108,
    "errors": 0,
    "last_error": null,
-   "ms": 70494,
+   "ms": 107007,
    "not_modified": 0,
-   "ok": 33,
-   "requests": 33,
+   "ok": 27,
+   "requests": 27,
    "statuses": {
-    "200": 33
+    "200": 27
    }
   },
   "ru.wikipedia.org": {
-   "bytes": 3629,
+   "bytes": 1443,
    "cached": 1,
    "errors": 0,
    "last_error": null,
-   "ms": 1868,
+   "ms": 230,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6320,37 +6329,35 @@
    }
   },
   "thumb.wikimedia.org": {
-   "bytes": 12877085,
+   "bytes": 12812326,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 17562,
+   "ms": 44408,
    "not_modified": 0,
-   "ok": 419,
-   "requests": 419,
+   "ok": 417,
+   "requests": 417,
    "statuses": {
-    "200": 419
+    "200": 417
    }
   },
   "tr.wikipedia.org": {
-   "bytes": 14673,
-   "cached": 2,
+   "bytes": 0,
+   "cached": 3,
    "errors": 0,
    "last_error": null,
-   "ms": 1978,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 2,
-   "requests": 2,
-   "statuses": {
-    "200": 2
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   },
   "upload.wikimedia.org": {
    "bytes": 4385656,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 296,
+   "ms": 373,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6359,117 +6366,122 @@
    }
   },
   "www.wikidata.org": {
-   "bytes": 582665,
-   "cached": 18,
-   "errors": 0,
-   "last_error": null,
-   "ms": 8113,
+   "bytes": 1430320,
+   "cached": 19,
+   "errors": 1,
+   "last_error": "api error maxlag",
+   "ms": 10840,
    "not_modified": 0,
-   "ok": 7,
-   "requests": 7,
+   "ok": 8,
+   "requests": 14,
    "statuses": {
-    "200": 7
+    "200": 14
    }
   },
   "zh.wikipedia.org": {
-   "bytes": 1760,
+   "bytes": 0,
    "cached": 3,
    "errors": 0,
    "last_error": null,
-   "ms": 632,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
-   "statuses": {
-    "200": 1
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   }
  },
  "image_audit": {
   "cards": {
    "all": {
     "projects": 1031,
-    "rate_pct": 37.1,
-    "with_valid_card": 383
+    "rate_pct": 37.8,
+    "with_valid_card": 390
    },
    "korea": {
     "projects": 296,
-    "rate_pct": 7.4,
-    "with_valid_card": 22
+    "rate_pct": 8.1,
+    "with_valid_card": 24
    },
    "world": {
     "projects": 735,
-    "rate_pct": 49.1,
-    "with_valid_card": 361
+    "rate_pct": 49.8,
+    "with_valid_card": 366
    }
   },
   "duplicates_removed": 0,
-  "duplicates_this_run": 13,
-  "images": 2852,
+  "duplicates_this_run": 14,
+  "images": 2862,
   "low_res_rejected": 96,
-  "mislinked_rejected": 23,
+  "mislinked_rejected": 76,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
-  "person_rejected": 85,
+  "newly_added_valid": 10,
+  "person_rejected": 696,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2862,
+  "previous_images": 2852,
   "rechecked_kept": 0,
-  "relevance_verified": 2852,
-  "removed_total": 10
+  "relevance_verified": 2862,
+  "removed_total": 0
  },
  "image_inventory": {
   "all": {
    "by_category": {
-    "1_no_candidate": 315,
+    "1_no_candidate": 311,
     "2_identity_unverified": 6,
-    "3_rights_review": 5,
+    "3_rights_review": 4,
     "4_quality_below": 8,
-    "5_b_usable": 27,
-    "6_context_only": 29,
-    "7_permission_needed": 52,
-    "8_access_needed": 272,
+    "5_b_usable": 33,
+    "6_context_only": 31,
+    "7_permission_needed": 51,
+    "8_access_needed": 270,
     "rep_a": 317
    },
    "by_next_action": {
-    "add_tourapi_key": 272,
+    "add_tourapi_key": 270,
     "approve_review": 2,
-    "request_permission": 63,
-    "search_commons": 350
+    "request_permission": 62,
+    "search_commons": 347
    },
    "by_reason": {
-    "api_key_missing": 272,
-    "context_only": 29,
+    "api_key_missing": 270,
+    "context_only": 31,
     "identity_unclear": 4,
-    "no_candidate": 298,
-    "no_source_link": 69,
+    "no_candidate": 296,
+    "no_source_link": 66,
     "pending_review": 2,
     "resolution_low": 8,
-    "rights_unclear": 5
+    "rights_unclear": 4
    },
    "by_status": {
-    "context_only": 37,
-    "none": 647,
+    "context_only": 38,
+    "none": 640,
     "other_only": 3,
-    "representative": 344
+    "representative": 350
    },
    "identity_review": 2,
    "images": {
     "A": 2032,
-    "B": 286,
-    "C": 534
+    "B": 293,
+    "C": 537
    },
-   "permission_targets": 63,
+   "permission_targets": 62,
    "projects": 1031,
-   "rate_pct": 33.4,
+   "rate_pct": 33.9,
    "rep_grade_a": 317,
-   "rep_grade_b": 27,
-   "representative": 344,
-   "rights_review": 16,
-   "without_images": 647
+   "rep_grade_b": 33,
+   "representative": 350,
+   "rights_review": 15,
+   "without_images": 640
   },
   "changes": {
-   "gained": [],
+   "gained": [
+    "Q127586928",
+    "Q6731738",
+    "REG-JP-0006",
+    "REG-JP-0009",
+    "REG-NZ-0002",
+    "SEOUL043"
+   ],
    "image_decision_files": [
     "2026-10-25T14-30-000-block_image.json",
     "2026-10-25T14-30-001-block_image.json",
@@ -6912,119 +6924,111 @@
     "2026-11-25T15-30-001-block_image.json"
    ],
    "image_decisions_applied": 439,
-   "lost": [
-    "Q127586928",
-    "Q6731738",
-    "REG-JP-0006",
-    "REG-JP-0009",
-    "REG-NZ-0002",
-    "SEOUL043"
-   ],
-   "net": -6,
+   "lost": [],
+   "net": 6,
    "new_image_approvals": 0,
    "new_image_decisions": 0,
-   "previous_at": "2026-12-18T04:18:53.409Z",
-   "previous_representative": 350
+   "previous_at": "2026-12-18T10:23:22.172Z",
+   "previous_representative": 344
   },
   "definition": "representative = a project with at least one photo of grade A or B (rights, identity and quality per art-photo-policy.js); rate = representative / published projects; grade C context photos never count",
   "korea": {
    "by_category": {
     "2_identity_unverified": 1,
-    "3_rights_review": 1,
     "4_quality_below": 2,
-    "5_b_usable": 1,
-    "6_context_only": 3,
-    "8_access_needed": 272,
+    "5_b_usable": 2,
+    "6_context_only": 5,
+    "8_access_needed": 270,
     "rep_a": 16
    },
    "by_next_action": {
-    "add_tourapi_key": 272,
+    "add_tourapi_key": 270,
     "approve_review": 1,
     "request_permission": 4,
-    "search_commons": 2
+    "search_commons": 3
    },
    "by_reason": {
-    "api_key_missing": 272,
-    "context_only": 3,
+    "api_key_missing": 270,
+    "context_only": 5,
     "pending_review": 1,
-    "resolution_low": 2,
-    "rights_unclear": 1
+    "resolution_low": 2
    },
    "by_status": {
-    "context_only": 5,
-    "none": 273,
+    "context_only": 6,
+    "none": 271,
     "other_only": 1,
-    "representative": 17
+    "representative": 18
    },
    "identity_review": 1,
    "images": {
     "A": 62,
-    "B": 3,
-    "C": 115
+    "B": 5,
+    "C": 118
    },
    "permission_targets": 4,
    "projects": 296,
-   "rate_pct": 5.7,
+   "rate_pct": 6.1,
    "rep_grade_a": 16,
-   "rep_grade_b": 1,
-   "representative": 17,
-   "rights_review": 3,
-   "without_images": 273
+   "rep_grade_b": 2,
+   "representative": 18,
+   "rights_review": 2,
+   "without_images": 271
   },
   "tourapi_key": false,
   "world": {
    "by_category": {
-    "1_no_candidate": 315,
+    "1_no_candidate": 311,
     "2_identity_unverified": 5,
     "3_rights_review": 4,
     "4_quality_below": 6,
-    "5_b_usable": 26,
+    "5_b_usable": 31,
     "6_context_only": 26,
-    "7_permission_needed": 52,
+    "7_permission_needed": 51,
     "rep_a": 301
    },
    "by_next_action": {
     "approve_review": 1,
-    "request_permission": 59,
-    "search_commons": 348
+    "request_permission": 58,
+    "search_commons": 344
    },
    "by_reason": {
     "context_only": 26,
     "identity_unclear": 4,
-    "no_candidate": 298,
-    "no_source_link": 69,
+    "no_candidate": 296,
+    "no_source_link": 66,
     "pending_review": 1,
     "resolution_low": 6,
     "rights_unclear": 4
    },
    "by_status": {
     "context_only": 32,
-    "none": 374,
+    "none": 369,
     "other_only": 2,
-    "representative": 327
+    "representative": 332
    },
    "identity_review": 1,
    "images": {
     "A": 1970,
-    "B": 283,
+    "B": 288,
     "C": 419
    },
-   "permission_targets": 59,
+   "permission_targets": 58,
    "projects": 735,
-   "rate_pct": 44.5,
+   "rate_pct": 45.2,
    "rep_grade_a": 301,
-   "rep_grade_b": 26,
-   "representative": 327,
+   "rep_grade_b": 31,
+   "representative": 332,
    "rights_review": 13,
-   "without_images": 374
+   "without_images": 369
   }
  },
  "images": {
   "awaiting_review": 0,
-  "below_threshold": 12,
+  "below_threshold": 19,
   "by_provider": {
    "commons": 2848,
-   "editor": 4
+   "editor": 4,
+   "openverse": 10
   },
   "candidates": 7513,
   "contact_sheets": [
@@ -7035,6 +7039,7 @@
    "hero-commons-05.jpg",
    "hero-commons-06.jpg",
    "hero-editor-01.jpg",
+   "hero-openverse-01.jpg",
    "featured-commons-01.jpg",
    "featured-commons-02.jpg",
    "featured-commons-03.jpg",
@@ -7055,13 +7060,16 @@
    "cards-06.jpg",
    "cards-07.jpg",
    "cards-08.jpg",
-   "cards-09.jpg"
+   "cards-09.jpg",
+   "review-openverse-01.jpg",
+   "review-openverse-02.jpg",
+   "review-openverse-03.jpg"
   ],
   "depicts_errors": 0,
-  "depicts_searches": 5,
-  "duplicates": 13,
+  "depicts_searches": 6,
+  "duplicates": 14,
   "hero": 4,
-  "identity_rejected": 178,
+  "identity_rejected": 4442,
   "institution_context": 104,
   "kept_demoted_context": 0,
   "kept_dropped_irrelevant": 0,
@@ -7070,13 +7078,9 @@
   "kept_previous": 0,
   "measure_errors": 0,
   "measured": 0,
-  "none": 647,
-  "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 90,
-   "x-ratelimit-available-anon_search": 0,
-   "x-ratelimit-available-anon_sustained": 990
-  },
-  "pageimage_projects": 6,
+  "none": 640,
+  "openverse_rate_limit": {},
+  "pageimage_projects": 7,
   "pageimage_requests": 6,
   "portraits": 3,
   "processed": 1031,
@@ -7084,25 +7088,29 @@
    "openverse": 1
   },
   "provider_new_requests": {
-   "openverse": 11
+   "openverse": 36
   },
   "provider_rejected": {
-   "openverse:identity_unproven": 178,
-   "openverse:name": 1,
-   "openverse:rights": 1,
-   "openverse:subject": 16
+   "openverse:identity_unproven": 4442,
+   "openverse:interior_unrelated_to_work": 34,
+   "openverse:name": 48,
+   "openverse:rights": 38,
+   "openverse:subject": 640
   },
   "provider_requests": {
-   "openverse": 328
+   "openverse": 821
   },
-  "provider_stale": {},
-  "provider_unverified": 7,
+  "provider_stale": {
+   "openverse": 35
+  },
+  "provider_unverified": 488,
   "quality_fetched": 0,
   "quality_measured": 0,
   "rejected": {
    "extreme_aspect": 26,
    "interior_unrelated_to_work": 7,
-   "rights:commons_deletion_or_permission_issue": 4,
+   "missing_file": 1,
+   "rights:commons_deletion_or_permission_issue": 3,
    "rights:foreign_no_freedom_of_panorama": 4,
    "rights:license_not_allowed": 40,
    "subject:object_or_animal": 16,
@@ -7110,8 +7118,8 @@
    "subject:person": 8,
    "too_small": 76
   },
-  "review_tiles": 0,
-  "review_waiting": 0,
+  "review_tiles": 120,
+  "review_waiting": 150,
   "thumbnails_fetched": 0
  },
  "invalid_records": [],
@@ -7126,7 +7134,7 @@
   "capped": 0,
   "conflict": 16,
   "duplicate_of_project": 2,
-  "geotag_requests": 2,
+  "geotag_requests": 1,
   "no_evidence": 95,
   "part_of_project": 29,
   "recovered": 132,
@@ -7163,6 +7171,7 @@
   "it.wikipedia.org": "reachable",
   "ja.wikipedia.org": "reachable",
   "ko.wikipedia.org": "reachable",
+  "live.staticflickr.com": "reachable",
   "nl.wikipedia.org": "reachable",
   "openapi.seoul.go.kr:8088": "reachable",
   "overpass-api.de": "reachable",
@@ -7220,14 +7229,14 @@
  },
  "run": {
   "budget_minutes": 35,
-  "build_id": "20261218T102322Z-1560e175",
+  "build_id": "20261218T163359Z-5adc50cb",
   "drop_guard": null,
-  "duration_ms": 558485,
-  "finished_at": "2026-12-18T10:32:40.657Z",
-  "number": 285,
+  "duration_ms": 739617,
+  "finished_at": "2026-12-18T16:46:19.382Z",
+  "number": 286,
   "publish": "published",
-  "started_at": "2026-12-18T10:23:22.172Z",
-  "status": "ok",
+  "started_at": "2026-12-18T16:33:59.765Z",
+  "status": "partial",
   "user_agent": "LightArchitectureArchive/0.18 (+https://remona8787.github.io/; remona56@hanmail.net)",
   "validation_errors": []
  },
@@ -7235,11 +7244,11 @@
  "sources": {
   "commons": {
    "consecutive_failures": 0,
-   "duration_ms": 20376,
+   "duration_ms": 7998,
    "errors": [],
    "items": 390,
    "korea_items": 4,
-   "last_success": "2026-12-18T10:23:22.172Z",
+   "last_success": "2026-12-18T16:33:59.765Z",
    "status": "ok",
    "warnings": []
   },
@@ -7247,36 +7256,36 @@
    "consecutive_failures": 0,
    "errors": [],
    "items": 370,
-   "last_success": "2026-12-18T10:23:22.172Z",
+   "last_success": "2026-12-18T16:33:59.765Z",
    "status": "ok"
   },
   "enrich": {
    "consecutive_failures": 0,
-   "duration_ms": 8618,
+   "duration_ms": 38643,
    "errors": [],
    "items": 1117,
-   "last_success": "2026-12-18T10:23:22.172Z",
+   "last_success": "2026-12-18T16:33:59.765Z",
    "status": "ok"
   },
   "links": {
    "consecutive_failures": 0,
    "errors": [],
-   "from_cache": 611,
-   "items": 41,
-   "last_success": "2026-12-18T10:23:22.172Z",
+   "from_cache": 622,
+   "items": 30,
+   "last_success": "2026-12-18T16:33:59.765Z",
    "status": "ok",
    "unchecked": 0
   },
   "overpass": {
    "consecutive_failures": 0,
    "errors": [],
-   "items": 5,
-   "last_success": "2026-12-18T10:23:22.172Z",
+   "items": 3,
+   "last_success": "2026-12-18T16:33:59.765Z",
    "status": "ok"
   },
   "seoul_events": {
    "consecutive_failures": 0,
-   "duration_ms": 1288,
+   "duration_ms": 571,
    "errors": [],
    "items": 0,
    "last_success": null,
@@ -7295,8 +7304,23 @@
   },
   "web": {
    "consecutive_failures": 0,
-   "duration_ms": 52103,
-   "errors": [],
+   "duration_ms": 80984,
+   "errors": [
+    {
+     "http_status": 429,
+     "message": "HTTP 429",
+     "rule": "gdelt:GDELT zh · media facade",
+     "stage": "web_fetch",
+     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Achinese&mode=ArtList&format=json&maxrecords=250&timespan=40h&sort=DateDesc"
+    },
+    {
+     "http_status": null,
+     "message": "network error: fetch failed (Connect Timeout Error (attempted address: api.gdeltproject.org:443, timeout: 10000ms))",
+     "rule": "gdelt:GDELT tr · media facade",
+     "stage": "web_fetch",
+     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Aturkish&mode=ArtList&format=json&maxrecords=250&timespan=40h&sort=DateDesc"
+    }
+   ],
    "items": 7,
    "last_success": "2026-12-18T10:23:22.172Z",
    "rules": [
@@ -7306,14 +7330,14 @@
       "invalid": 0,
       "prefilter": 0
      },
-     "errors": 0,
+     "errors": 1,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT pt · media facade",
+     "key": "gdelt:GDELT zh · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
-     "status": "success"
+     "status": "error"
     },
     {
      "dropped": {
@@ -7321,14 +7345,14 @@
       "invalid": 0,
       "prefilter": 0
      },
-     "errors": 0,
+     "errors": 1,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT ru · media facade",
+     "key": "gdelt:GDELT tr · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
-     "status": "success"
+     "status": "error"
     },
     {
      "dropped": {
@@ -7477,70 +7501,75 @@
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT tr · media facade",
+     "key": "gdelt:GDELT pt · media facade",
      "reason": "rotation",
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT zh · media facade",
+     "key": "gdelt:GDELT ru · media facade",
      "reason": "rotation",
      "status": "skipped"
     }
    ],
-   "status": "ok"
+   "status": "partial"
   },
   "wikidata": {
    "consecutive_failures": 0,
-   "duration_ms": 70082,
-   "errors": [],
+   "duration_ms": 228257,
+   "errors": [
+    {
+     "message": "maxlag: Waiting for wdqs1021: 70.266666666667 seconds lagged.",
+     "stage": "discovery"
+    }
+   ],
    "items": 947,
    "korea_items": 0,
    "korea_search_items": 12,
    "last_success": "2026-12-18T10:23:22.172Z",
    "stale_classes": [],
-   "status": "ok"
+   "status": "partial"
   },
   "wikipedia": {
    "consecutive_failures": 0,
-   "duration_ms": 8292,
+   "duration_ms": 8442,
    "errors": [],
    "items": 286,
    "korea_items": 90,
-   "last_success": "2026-12-18T10:23:22.172Z",
+   "last_success": "2026-12-18T16:33:59.765Z",
    "status": "ok"
   }
  },
  "stages": {
   "contact_sheets": {
-   "duration_ms": 110761,
+   "duration_ms": 152363,
    "status": "ok"
   },
   "enrich": {
-   "duration_ms": 8619,
+   "duration_ms": 38644,
    "status": "ok"
   },
   "images": {
-   "duration_ms": 120545,
+   "duration_ms": 106184,
    "status": "ok"
   },
   "links": {
-   "duration_ms": 185523,
+   "duration_ms": 170551,
    "status": "ok"
   },
   "overpass": {
-   "duration_ms": 58170,
+   "duration_ms": 38468,
    "status": "ok"
   },
   "places": {
-   "duration_ms": 3346,
+   "duration_ms": 3183,
    "status": "ok"
   },
   "resolve": {
-   "duration_ms": 161,
+   "duration_ms": 139,
    "status": "ok"
   },
   "sources": {
-   "duration_ms": 70083,
+   "duration_ms": 228258,
    "status": "ok"
   }
  },
