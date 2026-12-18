@@ -1,156 +1,12 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2026-12-18T04:18:53.409Z",
+ "at": "2026-12-18T10:23:22.172Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
    "message": "HTTP 403",
    "provider": "openverse",
    "status": "error"
-  },
-  {
-   "key": "sokcho sea of light",
-   "message": "HTTP 429",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "더현대 서울 alt 1",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "디뮤지엄",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "서울시립 북서울미술관",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "oil tank culture park t4",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "festa delle luci a2a",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "the diagonal of may 25 1963",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "ich kann weil ich will was ich muss",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "grun blauer maander",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "ohne titel",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "ohne titel",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "plus ou moins",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "possibility plant",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "light kinetic relief",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "valokaivo",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "the diagonal of may 25 1963",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "scramble",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "instal",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "reichweite griffhohe",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "brainwaves",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "interactive neon mural 17",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "space that sees",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "three gems",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "lichtjesroute",
-   "message": "api.openverse.org asked to wait until 2026-12-18T17:18:07.831Z",
-   "provider": "openverse",
-   "status": "stale"
   }
  ],
  "schema": 1,
@@ -159,21 +15,22 @@
    "openverse": 1
   },
   "new_requests": {
-   "openverse": 25
+   "openverse": 11
   },
-  "openverse_rate_limit": {},
+  "openverse_rate_limit": {
+   "x-ratelimit-available-anon_burst": 90,
+   "x-ratelimit-available-anon_search": 0,
+   "x-ratelimit-available-anon_sustained": 990
+  },
   "rejected": {
-   "openverse:identity_unproven": 4442,
-   "openverse:interior_unrelated_to_work": 34,
-   "openverse:name": 48,
-   "openverse:rights": 38,
-   "openverse:subject": 640
+   "openverse:identity_unproven": 178,
+   "openverse:name": 1,
+   "openverse:rights": 1,
+   "openverse:subject": 16
   },
   "requests": {
-   "openverse": 821
+   "openverse": 328
   },
-  "stale": {
-   "openverse": 24
-  }
+  "stale": {}
  }
 }
