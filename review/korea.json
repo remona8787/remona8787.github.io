@@ -1,6 +1,6 @@
 {
  "about": "Korea first: the live first-level divisions of South Korea (wd:Q884 p:P150 with ISO 3166-2 codes) and the region each maps to, the configured expectations compared with them, the Korean class instances per class, and the kr_region decision of every Korean project with the rule that made it.",
- "at": "2026-12-18T16:33:59.765Z",
+ "at": "2026-12-18T22:02:40.684Z",
  "class_instances": {
   "Q110409771": 0,
   "Q1136999": 0,
@@ -29,15 +29,15 @@
   "Q38867:material": 0,
   "Q4287692": 0,
   "Q47616:material": 0,
-  "Q504395:creator": 0,
+  "Q504395:creator": null,
   "Q550484": 0,
-  "Q6006:material": 0,
+  "Q6006:material": null,
   "Q63442021": 0,
   "Q6524309:creator": 0,
-  "Q740966:creator": 0,
+  "Q740966:creator": null,
   "Q776483": 0,
-  "Q9128:material": 0,
-  "Q916421:creator": 0,
+  "Q9128:material": null,
+  "Q916421:creator": null,
   "Q926949": 0
  },
  "class_query_example": "#aol:kr-class-instances Q17158007\nSELECT DISTINCT ?item WHERE {\n  ?item wdt:P31/wdt:P279* wd:Q17158007 .\n  { ?item wdt:P17 wd:Q884 . } UNION { ?item wdt:P131/wdt:P17 wd:Q884 . } UNION { ?item wdt:P131/wdt:P131/wdt:P17 wd:Q884 . } UNION { ?item wdt:P276/wdt:P17 wd:Q884 . } UNION { ?item wdt:P195/wdt:P17 wd:Q884 . }\n} LIMIT 2000",
