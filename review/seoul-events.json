@@ -1,12 +1,12 @@
 {
  "about": "Seoul cultural events (OA-15486 culturalEventInfo): without SEOUL_OPEN_DATA_KEY one probe with the sample key (reachability and the live field names; never published). Every event with its relevance decision; the relevant ones linked to a project (name within 300 m) or listed as place candidates. Keys never appear.",
- "at": "2026-12-19T04:13:29.869Z",
+ "at": "2026-12-19T10:24:17.159Z",
  "counts": {
   "merged": 0,
   "new_candidates": 0,
   "probe": true,
   "published": 0,
-  "received": 0,
+  "received": 5,
   "relevant": 0,
   "requested": 1
  },
@@ -18,29 +18,214 @@
   "publisher": "서울특별시 (서울 열린데이터광장)",
   "service": "culturalEventInfo"
  },
- "decisions": {},
- "errors": [
+ "decisions": {
+  "no_media_term": 5
+ },
+ "errors": [],
+ "events": [
   {
-   "message": "network error: fetch failed (Connect Timeout Error (attempted address: openapi.seoul.go.kr:8088, timeout: 10000ms))"
+   "category": "클래식",
+   "coords_swapped": false,
+   "date_text": "2027-02-14~2027-02-14",
+   "decision": {
+    "reasons": [
+     "no_media_term"
+    ],
+    "relevant": false,
+    "terms": []
+   },
+   "district": "영등포구",
+   "end": "2027-02-14",
+   "fee": "전석 35,000원",
+   "id": "SEV-1SVT49G",
+   "is_free": false,
+   "kind": "event",
+   "lat": 37.54987259578174,
+   "lng": 126.9455874749264,
+   "org": "영등포문화재단",
+   "place": "영등포아트홀",
+   "player": null,
+   "probe": true,
+   "program": null,
+   "start": "2027-02-14",
+   "status": "upcoming",
+   "target": "초등학생(2020년생) 이상",
+   "theme": "기타",
+   "time_text": "16:00",
+   "title": "[영등포문화재단] 2027 영등포아트홀 신년음악회",
+   "url": "https://www.ydpcf.or.kr/artexhibit/view.do?id=592"
+  },
+  {
+   "category": "뮤지컬/오페라",
+   "coords_swapped": false,
+   "date_text": "2027-02-13~2027-02-28",
+   "decision": {
+    "reasons": [
+     "no_media_term"
+    ],
+    "relevant": false,
+    "terms": []
+   },
+   "district": "마포구",
+   "end": "2027-02-28",
+   "fee": "정상가 70,000원, 할인가 39,800원",
+   "id": "SEV-0MDHWT9",
+   "is_free": false,
+   "kind": "event",
+   "lat": 37.54987259578174,
+   "lng": 126.9455874749264,
+   "org": "마포문화재단",
+   "place": "마포아트센터 아트홀맥",
+   "player": null,
+   "probe": true,
+   "program": null,
+   "start": "2027-02-13",
+   "status": "upcoming",
+   "target": "24개월이상 관람가능(1인 1티켓 소지 필수)",
+   "theme": "어린이/청소년 문화행사",
+   "time_text": "평일 14:00 / 토요일 11:00,14:00,16:30 / 일요일 11:00, 14:00",
+   "title": "[마포문화재단] 뮤지컬 꽥〈꽥꽥탐험대 ; One Shot, One Team〉- 서울",
+   "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2735&page=1"
+  },
+  {
+   "category": "무용",
+   "coords_swapped": false,
+   "date_text": "2027-02-12~2027-02-28",
+   "decision": {
+    "reasons": [
+     "no_media_term"
+    ],
+    "relevant": false,
+    "terms": []
+   },
+   "district": "서초구",
+   "end": "2027-02-28",
+   "fee": "R 90,000원 / S 70,000원 / A 50,000원",
+   "id": "SEV-0ZT13XH",
+   "is_free": false,
+   "kind": "event",
+   "lat": 37.4856046634033,
+   "lng": 127.028078834421,
+   "org": "기타",
+   "place": "한전아트센터",
+   "player": "앰비규어스댄스컴퍼니",
+   "probe": true,
+   "program": "바디콘서트 2027. 02. 12 금 ~ 02. 14 일 피버 2027. 02. 19 금 ~ 02. 21 일 더 벨트 2027. 02. 26 금 ~ 02. 28 일",
+   "start": "2027-02-12",
+   "status": "upcoming",
+   "target": "초등학생 이상 관람가",
+   "theme": "기타",
+   "time_text": "금요일 19:30, 토·일요일 15:00",
+   "title": "앰비규어스댄스컴퍼니 [세 개의 심장]",
+   "url": "https://www.instagram.com/amdaco/"
+  },
+  {
+   "category": "클래식",
+   "coords_swapped": false,
+   "date_text": "2027-02-02~2027-02-02",
+   "decision": {
+    "reasons": [
+     "no_media_term"
+    ],
+    "relevant": false,
+    "terms": []
+   },
+   "district": "마포구",
+   "end": "2027-02-02",
+   "fee": "R석(1층) 50,000원, S석(2층) 40,000원",
+   "id": "SEV-0TA0YC7",
+   "is_free": false,
+   "kind": "event",
+   "lat": 37.54987259578174,
+   "lng": 126.9455874749264,
+   "org": "마포문화재단",
+   "place": "마포아트센터 아트홀맥",
+   "player": null,
+   "probe": true,
+   "program": null,
+   "start": "2027-02-02",
+   "status": "upcoming",
+   "target": "8세 이상",
+   "theme": "기타",
+   "time_text": "19:30",
+   "title": "[마포문화재단] 금난새의 올댓 클래식",
+   "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2744&page=1"
+  },
+  {
+   "category": "콘서트",
+   "coords_swapped": false,
+   "date_text": "2027-01-21~2027-01-21",
+   "decision": {
+    "reasons": [
+     "no_media_term"
+    ],
+    "relevant": false,
+    "terms": []
+   },
+   "district": "마포구",
+   "end": "2027-01-21",
+   "fee": "R석 35,000원, S석 25,000원",
+   "id": "SEV-136MYSK",
+   "is_free": false,
+   "kind": "event",
+   "lat": 37.54987259578174,
+   "lng": 126.9455874749264,
+   "org": "마포문화재단",
+   "place": "마포아트센터 아트홀맥",
+   "player": null,
+   "probe": true,
+   "program": null,
+   "start": "2027-01-21",
+   "status": "upcoming",
+   "target": "8세이상 관람가능(미취학아동입장불가)",
+   "theme": "기타",
+   "time_text": "(목) 19:30",
+   "title": "[마포문화재단] 2027 마포문화재단 신년음악회",
+   "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2736&page=1"
   }
  ],
- "events": [],
- "fields": [],
+ "fields": [
+  "CODENAME",
+  "DATE",
+  "END_DATE",
+  "ETC_DESC",
+  "GUNAME",
+  "HMPG_ADDR",
+  "INQUIRY",
+  "IS_FREE",
+  "LAT",
+  "LOT",
+  "MAIN_IMG",
+  "ORG_LINK",
+  "ORG_NAME",
+  "PLACE",
+  "PLAYER",
+  "PROGRAM",
+  "PRO_TIME",
+  "RGSTDATE",
+  "STRTDATE",
+  "THEMECODE",
+  "TICKET",
+  "TITLE",
+  "USE_FEE",
+  "USE_TRGT"
+ ],
  "linked": [],
  "probe": true,
- "probe_result": null,
+ "probe_result": {
+  "code": "INFO-000",
+  "message": "정상 처리되었습니다",
+  "rows": 5,
+  "total": 19896
+ },
  "schema": 1,
  "status": {
-  "duration_ms": 21676,
-  "errors": [
-   {
-    "message": "network error: fetch failed (Connect Timeout Error (attempted address: openapi.seoul.go.kr:8088, timeout: 10000ms))"
-   }
-  ],
+  "duration_ms": 666,
+  "errors": [],
   "items": 0,
   "last_success": null,
-  "reason": "SEOUL_OPEN_DATA_KEY not set; sample probe failed",
-  "received": 0,
+  "reason": "SEOUL_OPEN_DATA_KEY not set; sample probe INFO-000",
+  "received": 5,
   "requested": 1,
   "status": "skipped"
  },

@@ -1,6 +1,6 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2026-12-19T04:13:29.869Z",
+ "at": "2026-12-19T10:24:17.159Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
@@ -15,18 +15,21 @@
    "openverse": 1
   },
   "new_requests": {
-   "openverse": 2
+   "openverse": 11
   },
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 99,
+   "x-ratelimit-available-anon_burst": 90,
    "x-ratelimit-available-anon_search": 0,
-   "x-ratelimit-available-anon_sustained": 984
+   "x-ratelimit-available-anon_sustained": 988
   },
   "rejected": {
-   "openverse:identity_unproven": 37
+   "openverse:identity_unproven": 225,
+   "openverse:name": 1,
+   "openverse:rights": 1,
+   "openverse:subject": 17
   },
   "requests": {
-   "openverse": 101
+   "openverse": 341
   },
   "stale": {}
  }

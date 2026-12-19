@@ -1,26 +1,31 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 2,
+  "count": 3,
   "examples": [
    {
-    "id": "img-63e25c18f8b6",
-    "project": "REG-KR-0066",
-    "title": "瞻星台, 瞻星臺, 慶州, 徐羅伐, 韓國, 南韓, 大韓民國, Chomsongdae, Gyeongju, South Korea, Republic of Korea, ROK, Daehan Minguk, 첨성대, 경주시, 대한민국"
+    "id": "img-48ad237c5b62",
+    "project": "SEOUL031",
+    "title": "Old Seoul Station"
    },
    {
-    "id": "img-ab8dcedd297b",
-    "project": "REG-KR-0066",
-    "title": "Cheomsongdae (첨성대): Gyeongju (경주), Korea"
+    "id": "img-a5127861dc65",
+    "project": "SEOUL043",
+    "title": "N Seoul Tower"
+   },
+   {
+    "id": "img-c4e1b178c6d3",
+    "project": "SEOUL043",
+    "title": "N Seoul Tower on Mt. Namsan"
    }
   ]
  },
- "at": "2026-12-19T04:13:29.869Z",
+ "at": "2026-12-19T10:24:17.159Z",
  "cards": {
   "all": {
    "projects": 1031,
-   "rate_pct": 37.2,
-   "with_valid_card": 384
+   "rate_pct": 37.3,
+   "with_valid_card": 385
   },
   "by_kr_region": {
    "busan_ulsan_gyeongnam": {
@@ -60,14 +65,14 @@
    },
    "seoul": {
     "projects": 75,
-    "rate_pct": 17.3,
-    "with_valid_card": 13
+    "rate_pct": 18.7,
+    "with_valid_card": 14
    }
   },
   "korea": {
    "projects": 296,
-   "rate_pct": 7.8,
-   "with_valid_card": 23
+   "rate_pct": 8.1,
+   "with_valid_card": 24
   },
   "world": {
    "projects": 735,
@@ -969,7 +974,7 @@
    "kr": true,
    "kr_region": "daegu_gyeongbuk",
    "name": "첨성대 미디어파사드",
-   "previous_images": 0,
+   "previous_images": 2,
    "status": "scored",
    "valid_card": true
   },
@@ -3678,17 +3683,17 @@
    "valid_card": false
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "architecture_context",
+   "card_tier": 5,
+   "card_title": "Old Seoul Station",
    "id": "SEOUL031",
-   "images": 0,
+   "images": 1,
    "kr": true,
    "kr_region": "seoul",
    "name": "문화역서울284",
    "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": null,
@@ -3825,7 +3830,7 @@
    "card_tier": 5,
    "card_title": "Panoramic view of Seoul, South Korea",
    "id": "SEOUL043",
-   "images": 8,
+   "images": 10,
    "kr": true,
    "kr_region": "seoul",
    "name": "N서울타워",
@@ -13481,12 +13486,12 @@
   }
  ],
  "rejected": {
-  "identity": 49,
+  "identity": 285,
   "low_res": 96,
   "mislinked": 23,
   "other": 1,
-  "person": 68,
-  "rights": 40
+  "person": 86,
+  "rights": 41
  },
  "rejected_examples": {
   "identity": [
@@ -14232,6 +14237,150 @@
   ],
   "person": [
    {
+    "key": "img-1c5033f2f525",
+    "project": "REG-KR-0213",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:family"
+    ]
+   },
+   {
+    "key": "img-f6d1dcc69336",
+    "project": "REG-KR-0213",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:portrait"
+    ]
+   },
+   {
+    "key": "img-2b8cc6c90652",
+    "project": "REG-KR-0217",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:women"
+    ]
+   },
+   {
+    "key": "img-a9a022927d8c",
+    "project": "REG-KR-0217",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:women"
+    ]
+   },
+   {
+    "key": "img-8f942eed6c74",
+    "project": "REG-KR-0217",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:women"
+    ]
+   },
+   {
+    "key": "img-84c90d399585",
+    "project": "REG-KR-0086",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:guest"
+    ]
+   },
+   {
+    "key": "img-db6f5a0db155",
+    "project": "REG-KR-0086",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:boy"
+    ]
+   },
+   {
+    "key": "img-1c05e040058e",
+    "project": "REG-KR-0086",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:boy"
+    ]
+   },
+   {
+    "key": "img-0793c9901a2e",
+    "project": "REG-KR-0086",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:boy"
+    ]
+   },
+   {
+    "key": "img-bad85033ccb0",
+    "project": "REG-KR-0086",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:boy"
+    ]
+   },
+   {
+    "key": "img-bb43d14f8ea5",
+    "project": "REG-KR-0102",
+    "reasons": [
+     "identity_unproven",
+     "subject:people_or_event:summit"
+    ]
+   },
+   {
+    "key": "img-55c55b2258be",
+    "project": "REG-KR-0102",
+    "reasons": [
+     "identity_unproven",
+     "subject:people_or_event:summit"
+    ]
+   },
+   {
+    "key": "img-90131301940a",
+    "project": "REG-KR-0102",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:family"
+    ]
+   },
+   {
+    "key": "img-a8e18e3e8377",
+    "project": "SEOUL028",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:man"
+    ]
+   },
+   {
+    "key": "img-5a97803a7867",
+    "project": "SEOUL028",
+    "reasons": [
+     "identity_unproven",
+     "name:map_plan_logo_diagram_portrait_signature"
+    ]
+   },
+   {
+    "key": "img-0ee3071a36f1",
+    "project": "SEOUL032",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:people"
+    ]
+   },
+   {
+    "key": "img-e5539994bbff",
+    "project": "SEOUL034",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:people"
+    ]
+   },
+   {
+    "key": "img-4be3ab513443",
+    "project": "SEOUL039",
+    "reasons": [
+     "identity_unproven",
+     "subject:person:children"
+    ]
+   },
+   {
     "key": "KOCIS Korea President Park MMCA 01 (10862970136).jpg",
     "project": "SEOUL025",
     "reasons": [
@@ -14388,135 +14537,17 @@
     "reasons": [
      "subject:people_or_event:ceremonies"
     ]
-   },
-   {
-    "key": "Bleecker St. transfer opening 2012-09-26 14.jpg",
-    "project": "Q119222001",
-    "reasons": [
-     "subject:people_or_event:president"
-    ]
-   },
-   {
-    "key": "Bleecker St. transfer opening 2012-09-26 12.jpg",
-    "project": "Q119222001",
-    "reasons": [
-     "subject:people_or_event:president"
-    ]
-   },
-   {
-    "key": "Bleecker St. transfer opening 2012-09-26 15.jpg",
-    "project": "Q119222001",
-    "reasons": [
-     "subject:people_or_event:president"
-    ]
-   },
-   {
-    "key": "At teamLab Planets (48277793276).jpg",
-    "project": "REG-JP-0001",
-    "reasons": [
-     "subject:people_or_event:selfies"
-    ]
-   },
-   {
-    "key": "At teamLab Planets (48277798316).jpg",
-    "project": "REG-JP-0001",
-    "reasons": [
-     "subject:person:category:Women of Japan"
-    ]
-   },
-   {
-    "key": "Overhead and underfoot (48297984357).jpg",
-    "project": "REG-JP-0001",
-    "reasons": [
-     "subject:people_or_event:selfies"
-    ]
-   },
-   {
-    "key": "Lumiere London. projection on the German Gymnasium by King's Cross station-24187981164.jpg",
-    "project": "REG-GB-0002",
-    "reasons": [
-     "subject:people_or_event:king"
-    ]
-   },
-   {
-    "key": "FIFA World Cup 2018 - Kazan Arena - soccer player with a ball.jpg",
-    "project": "Q33993",
-    "reasons": [
-     "subject:people_or_event:footballer"
-    ]
-   },
-   {
-    "key": "Bundesarchiv Bild 183-86737-0002, Chemnitz, Nacht.jpg",
-    "project": "CAT-15VOYUE",
-    "reasons": [
-     "subject:person:category:People of Chemnitz"
-    ]
-   },
-   {
-    "key": "Woman sitting at the table and looking at the mirror.jpg",
-    "project": "Q101623614",
-    "reasons": [
-     "subject:person:woman"
-    ]
-   },
-   {
-    "key": "Arashiyama Kimono Forest 2023-01-03 1.jpg",
-    "project": "Q140069746",
-    "reasons": [
-     "subject:people_or_event:selfies"
-    ]
-   },
-   {
-    "key": "190910-H-XD768-0044 (1) (48723677758).jpg",
-    "project": "Q2001578",
-    "reasons": [
-     "subject:people_or_event:ceremony"
-    ]
-   },
-   {
-    "key": "Team Misawa Participates in Aomori Nebuta Festival (9866276).jpg",
-    "project": "Q862407",
-    "reasons": [
-     "subject:people_or_event:mayor"
-    ]
-   },
-   {
-    "key": "Team Misawa Participates in Aomori Nebuta Festival (9866278).jpg",
-    "project": "Q862407",
-    "reasons": [
-     "subject:person:pose for"
-    ]
-   },
-   {
-    "key": "Man lying on the bench observing rounded inverted sky forming planet-like feeling in Hemels Gewelf, Den Haag.jpg",
-    "project": "Q87658285",
-    "reasons": [
-     "subject:person:man"
-    ]
-   },
-   {
-    "key": "Bleecker St. transfer opening 2012-09-26 10.jpg",
-    "project": "CAT-0PSGJ9K",
-    "reasons": [
-     "subject:people_or_event:president"
-    ]
-   },
-   {
-    "key": "Bleecker St. transfer opening 2012-09-26 11.jpg",
-    "project": "CAT-0PSGJ9K",
-    "reasons": [
-     "subject:people_or_event:president"
-    ]
-   },
-   {
-    "key": "Bleecker St. transfer opening 2012-09-26 12.jpg",
-    "project": "CAT-0PSGJ9K",
-    "reasons": [
-     "subject:people_or_event:president"
-    ]
    }
   ],
   "rights": [
+   {
+    "key": "img-f8a71eaa5471",
+    "project": "SEOUL028",
+    "reasons": [
+     "rights:no_creator",
+     "identity_unproven"
+    ]
+   },
    {
     "key": "계동에서 남산을 향해 바라본 도심.jpg",
     "project": "SEOUL043",
@@ -14789,13 +14820,6 @@
     "reasons": [
      "rights:license_not_allowed"
     ]
-   },
-   {
-    "key": "Dotorgboom vienna.jpg",
-    "project": "Q18694056",
-    "reasons": [
-     "rights:license_not_allowed"
-    ]
    }
   ]
  },
@@ -14806,13 +14830,13 @@
   "cards": {
    "all": {
     "projects": 1031,
-    "rate_pct": 37.2,
-    "with_valid_card": 384
+    "rate_pct": 37.3,
+    "with_valid_card": 385
    },
    "korea": {
     "projects": 296,
-    "rate_pct": 7.8,
-    "with_valid_card": 23
+    "rate_pct": 8.1,
+    "with_valid_card": 24
    },
    "world": {
     "projects": 735,
@@ -14821,48 +14845,48 @@
    }
   },
   "duplicates_removed": 0,
-  "duplicates_this_run": 13,
-  "images": 2854,
+  "duplicates_this_run": 14,
+  "images": 2857,
   "low_res_rejected": 96,
   "mislinked_rejected": 23,
   "mislinked_removed": 0,
-  "newly_added_valid": 2,
-  "person_rejected": 68,
+  "newly_added_valid": 3,
+  "person_rejected": 86,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2852,
+  "previous_images": 2854,
   "rechecked_kept": 0,
-  "relevance_verified": 2854,
+  "relevance_verified": 2857,
   "removed_total": 0
  },
  "totals": {
   "by_kind": {
-   "architecture_context": 452,
+   "architecture_context": 453,
    "event_documentation": 14,
    "project_installation": 58,
-   "project_media": 2324,
+   "project_media": 2326,
    "technical_documentation": 6
   },
   "by_provider": {
    "commons": 2848,
    "editor": 4,
-   "openverse": 2
+   "openverse": 5
   },
   "by_role": {
-   "card": 196,
+   "card": 197,
    "context": 415,
    "featured": 197,
-   "gallery": 2036,
+   "gallery": 2038,
    "hero": 10
   },
   "by_tier": {
    "1": 61,
    "2": 418,
-   "3": 1874,
+   "3": 1876,
    "4": 47,
-   "5": 454
+   "5": 455
   },
-  "images": 2854,
+  "images": 2857,
   "portraits": 3
  }
 }
