@@ -1,15 +1,26 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 0,
-  "examples": []
+  "count": 2,
+  "examples": [
+   {
+    "id": "img-63e25c18f8b6",
+    "project": "REG-KR-0066",
+    "title": "瞻星台, 瞻星臺, 慶州, 徐羅伐, 韓國, 南韓, 大韓民國, Chomsongdae, Gyeongju, South Korea, Republic of Korea, ROK, Daehan Minguk, 첨성대, 경주시, 대한민국"
+   },
+   {
+    "id": "img-ab8dcedd297b",
+    "project": "REG-KR-0066",
+    "title": "Cheomsongdae (첨성대): Gyeongju (경주), Korea"
+   }
+  ]
  },
- "at": "2026-12-18T22:02:40.684Z",
+ "at": "2026-12-19T04:13:29.869Z",
  "cards": {
   "all": {
    "projects": 1031,
-   "rate_pct": 37.1,
-   "with_valid_card": 383
+   "rate_pct": 37.2,
+   "with_valid_card": 384
   },
   "by_kr_region": {
    "busan_ulsan_gyeongnam": {
@@ -19,8 +30,8 @@
    },
    "daegu_gyeongbuk": {
     "projects": 28,
-    "rate_pct": 7.1,
-    "with_valid_card": 2
+    "rate_pct": 10.7,
+    "with_valid_card": 3
    },
    "daejeon_sejong_chungcheong": {
     "projects": 36,
@@ -55,8 +66,8 @@
   },
   "korea": {
    "projects": 296,
-   "rate_pct": 7.4,
-   "with_valid_card": 22
+   "rate_pct": 7.8,
+   "with_valid_card": 23
   },
   "world": {
    "projects": 735,
@@ -950,17 +961,17 @@
    "valid_card": false
   },
   {
-   "card_kind": null,
-   "card_tier": null,
-   "card_title": null,
+   "card_kind": "architecture_context",
+   "card_tier": 5,
+   "card_title": "瞻星台, 瞻星臺, 慶州, 徐羅伐, 韓國, 南韓, 大韓民國, Chomsongdae, Gyeongju, South Korea, Republic of Korea, ROK, Daehan Minguk, 첨성대, 경주시, 대한민국",
    "id": "REG-KR-0066",
-   "images": 0,
+   "images": 2,
    "kr": true,
    "kr_region": "daegu_gyeongbuk",
    "name": "첨성대 미디어파사드",
-   "previous_images": 2,
+   "previous_images": 0,
    "status": "scored",
-   "valid_card": false
+   "valid_card": true
   },
   {
    "card_kind": null,
@@ -3675,7 +3686,7 @@
    "kr": true,
    "kr_region": "seoul",
    "name": "문화역서울284",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
    "valid_card": false
   },
@@ -3818,7 +3829,7 @@
    "kr": true,
    "kr_region": "seoul",
    "name": "N서울타워",
-   "previous_images": 10,
+   "previous_images": 8,
    "status": "scored",
    "valid_card": true
   },
@@ -5990,7 +6001,7 @@
    "kr_region": null,
    "name": "Klokwijzers",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -6029,7 +6040,7 @@
    "kr_region": null,
    "name": "Axioms from Spinoza's Ethics",
    "previous_images": 1,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -6445,7 +6456,7 @@
    "kr_region": null,
    "name": "Untitled (To Bob and Pat Rohm)",
    "previous_images": 1,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -6458,7 +6469,7 @@
    "kr_region": null,
    "name": "the diagonal of May 25, 1963",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -6471,7 +6482,7 @@
    "kr_region": null,
    "name": "untitled (in honor of Leo at the 30th anniversary of his gallery)",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -6497,7 +6508,7 @@
    "kr_region": null,
    "name": "Zonder titel",
    "previous_images": 1,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -7147,7 +7158,7 @@
    "kr_region": null,
    "name": "Nous allons Observer une Minute de Silence",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -7523,7 +7534,7 @@
    "kr": false,
    "kr_region": null,
    "name": "OBEYNOBODY",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
    "valid_card": false
   },
@@ -9097,7 +9108,7 @@
    "kr_region": null,
    "name": "Notebooks 14/16 #3 [Warm White]",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -9344,7 +9355,7 @@
    "kr_region": null,
    "name": "Cost of Living",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -9591,7 +9602,7 @@
    "kr_region": null,
    "name": "De Vlam van Tivoli",
    "previous_images": 1,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -9604,7 +9615,7 @@
    "kr_region": null,
    "name": "Objet Mathématique",
    "previous_images": 1,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -9630,7 +9641,7 @@
    "kr_region": null,
    "name": "Wereldkaart",
    "previous_images": 2,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -10059,7 +10070,7 @@
    "kr_region": null,
    "name": "Wifithor",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -10072,7 +10083,7 @@
    "kr_region": null,
    "name": "Reliëf",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -10085,7 +10096,7 @@
    "kr_region": null,
    "name": "Klimmende mannetjes",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -10098,7 +10109,7 @@
    "kr_region": null,
    "name": "Natura Naturans",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -10397,7 +10408,7 @@
    "kr_region": null,
    "name": "Pixelache Helsinki",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -10579,7 +10590,7 @@
    "kr_region": null,
    "name": "the diagonal of May 25, 1963",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11008,7 +11019,7 @@
    "kr_region": null,
    "name": "Untitled",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11580,7 +11591,7 @@
    "kr_region": null,
    "name": "Monument for V. Tatlin",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11684,7 +11695,7 @@
    "kr_region": null,
    "name": "\"monument\" for V. Tatlin",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11697,7 +11708,7 @@
    "kr_region": null,
    "name": "\"monument\" for V. Tatlin",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11723,7 +11734,7 @@
    "kr_region": null,
    "name": "untitled (to Barnett Newman to commemorate his simple problem, red, yellow and blue)",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -11827,7 +11838,7 @@
    "kr_region": null,
    "name": "Solidarity Grid",
    "previous_images": 12,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -11852,7 +11863,7 @@
    "kr": false,
    "kr_region": null,
    "name": "Magnificent Mile Lights Festival",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
    "valid_card": false
   },
@@ -12165,7 +12176,7 @@
    "kr_region": null,
    "name": "Dag- en nachtbeeld",
    "previous_images": 1,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": true
   },
   {
@@ -12425,7 +12436,7 @@
    "kr_region": null,
    "name": "(quietly, to the memory of Mia Visser)",
    "previous_images": 0,
-   "status": "carried_over",
+   "status": "scored",
    "valid_card": false
   },
   {
@@ -12996,7 +13007,7 @@
    "kr": false,
    "kr_region": null,
    "name": "삿포로 화이트 일루미네이션",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
    "valid_card": false
   },
@@ -13035,7 +13046,7 @@
    "kr": false,
    "kr_region": null,
    "name": "나가사키 랜턴 페스티벌",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
    "valid_card": false
   },
@@ -13165,7 +13176,7 @@
    "kr": false,
    "kr_region": null,
    "name": "오클랜드 랜턴 페스티벌",
-   "previous_images": 1,
+   "previous_images": 0,
    "status": "scored",
    "valid_card": false
   },
@@ -13470,12 +13481,12 @@
   }
  ],
  "rejected": {
-  "identity": 123,
-  "low_res": 95,
+  "identity": 49,
+  "low_res": 96,
   "mislinked": 23,
   "other": 1,
-  "person": 81,
-  "rights": 39
+  "person": 68,
+  "rights": 40
  },
  "rejected_examples": {
   "identity": [
@@ -13769,6 +13780,20 @@
     ]
    },
    {
+    "key": "N Seoul Tower Panorama Night (cropped).jpg",
+    "project": "SEOUL043",
+    "reasons": [
+     "extreme_aspect"
+    ]
+   },
+   {
+    "key": "N Seoul Tower Panorama Night.jpg",
+    "project": "SEOUL043",
+    "reasons": [
+     "extreme_aspect"
+    ]
+   },
+   {
     "key": "Height comparison tower infinity.jpg",
     "project": "Q15076316",
     "reasons": [
@@ -13800,20 +13825,6 @@
    {
     "key": "Korea Sevit Island 06 (15540748615).jpg",
     "project": "SEOUL044",
-    "reasons": [
-     "extreme_aspect"
-    ]
-   },
-   {
-    "key": "N Seoul Tower Panorama Night (cropped).jpg",
-    "project": "SEOUL043",
-    "reasons": [
-     "extreme_aspect"
-    ]
-   },
-   {
-    "key": "N Seoul Tower Panorama Night.jpg",
-    "project": "SEOUL043",
     "reasons": [
      "extreme_aspect"
     ]
@@ -14046,21 +14057,6 @@
   ],
   "mislinked": [
    {
-    "key": "DDP - Garden of withe roses.jpg",
-    "project": "SEOUL006",
-    "reasons": [
-     "interior_unrelated_to_work"
-    ]
-   },
-   {
-    "key": "Lady bird transformation.jpg",
-    "project": "REG-KR-0049",
-    "reasons": [
-     "subject:object_or_animal:bird",
-     "too_small"
-    ]
-   },
-   {
     "key": "Seoul Tower @ Night (376985872).jpg",
     "project": "SEOUL043",
     "reasons": [
@@ -14073,6 +14069,21 @@
     "project": "SEOUL043",
     "reasons": [
      "subject:object_or_animal:teddy bears"
+    ]
+   },
+   {
+    "key": "DDP - Garden of withe roses.jpg",
+    "project": "SEOUL006",
+    "reasons": [
+     "interior_unrelated_to_work"
+    ]
+   },
+   {
+    "key": "Lady bird transformation.jpg",
+    "project": "REG-KR-0049",
+    "reasons": [
+     "subject:object_or_animal:bird",
+     "too_small"
     ]
    },
    {
@@ -14220,110 +14231,6 @@
    }
   ],
   "person": [
-   {
-    "key": "img-1c5033f2f525",
-    "project": "REG-KR-0213",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:family"
-    ]
-   },
-   {
-    "key": "img-f6d1dcc69336",
-    "project": "REG-KR-0213",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:portrait"
-    ]
-   },
-   {
-    "key": "img-2b8cc6c90652",
-    "project": "REG-KR-0217",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:women"
-    ]
-   },
-   {
-    "key": "img-a9a022927d8c",
-    "project": "REG-KR-0217",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:women"
-    ]
-   },
-   {
-    "key": "img-8f942eed6c74",
-    "project": "REG-KR-0217",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:women"
-    ]
-   },
-   {
-    "key": "img-84c90d399585",
-    "project": "REG-KR-0086",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:guest"
-    ]
-   },
-   {
-    "key": "img-db6f5a0db155",
-    "project": "REG-KR-0086",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:boy"
-    ]
-   },
-   {
-    "key": "img-1c05e040058e",
-    "project": "REG-KR-0086",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:boy"
-    ]
-   },
-   {
-    "key": "img-0793c9901a2e",
-    "project": "REG-KR-0086",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:boy"
-    ]
-   },
-   {
-    "key": "img-bad85033ccb0",
-    "project": "REG-KR-0086",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:boy"
-    ]
-   },
-   {
-    "key": "img-bb43d14f8ea5",
-    "project": "REG-KR-0102",
-    "reasons": [
-     "identity_unproven",
-     "subject:people_or_event:summit"
-    ]
-   },
-   {
-    "key": "img-55c55b2258be",
-    "project": "REG-KR-0102",
-    "reasons": [
-     "identity_unproven",
-     "subject:people_or_event:summit"
-    ]
-   },
-   {
-    "key": "img-90131301940a",
-    "project": "REG-KR-0102",
-    "reasons": [
-     "identity_unproven",
-     "subject:person:family"
-    ]
-   },
    {
     "key": "KOCIS Korea President Park MMCA 01 (10862970136).jpg",
     "project": "SEOUL025",
@@ -14516,9 +14423,114 @@
     "reasons": [
      "subject:person:category:Women of Japan"
     ]
+   },
+   {
+    "key": "Overhead and underfoot (48297984357).jpg",
+    "project": "REG-JP-0001",
+    "reasons": [
+     "subject:people_or_event:selfies"
+    ]
+   },
+   {
+    "key": "Lumiere London. projection on the German Gymnasium by King's Cross station-24187981164.jpg",
+    "project": "REG-GB-0002",
+    "reasons": [
+     "subject:people_or_event:king"
+    ]
+   },
+   {
+    "key": "FIFA World Cup 2018 - Kazan Arena - soccer player with a ball.jpg",
+    "project": "Q33993",
+    "reasons": [
+     "subject:people_or_event:footballer"
+    ]
+   },
+   {
+    "key": "Bundesarchiv Bild 183-86737-0002, Chemnitz, Nacht.jpg",
+    "project": "CAT-15VOYUE",
+    "reasons": [
+     "subject:person:category:People of Chemnitz"
+    ]
+   },
+   {
+    "key": "Woman sitting at the table and looking at the mirror.jpg",
+    "project": "Q101623614",
+    "reasons": [
+     "subject:person:woman"
+    ]
+   },
+   {
+    "key": "Arashiyama Kimono Forest 2023-01-03 1.jpg",
+    "project": "Q140069746",
+    "reasons": [
+     "subject:people_or_event:selfies"
+    ]
+   },
+   {
+    "key": "190910-H-XD768-0044 (1) (48723677758).jpg",
+    "project": "Q2001578",
+    "reasons": [
+     "subject:people_or_event:ceremony"
+    ]
+   },
+   {
+    "key": "Team Misawa Participates in Aomori Nebuta Festival (9866276).jpg",
+    "project": "Q862407",
+    "reasons": [
+     "subject:people_or_event:mayor"
+    ]
+   },
+   {
+    "key": "Team Misawa Participates in Aomori Nebuta Festival (9866278).jpg",
+    "project": "Q862407",
+    "reasons": [
+     "subject:person:pose for"
+    ]
+   },
+   {
+    "key": "Man lying on the bench observing rounded inverted sky forming planet-like feeling in Hemels Gewelf, Den Haag.jpg",
+    "project": "Q87658285",
+    "reasons": [
+     "subject:person:man"
+    ]
+   },
+   {
+    "key": "Bleecker St. transfer opening 2012-09-26 10.jpg",
+    "project": "CAT-0PSGJ9K",
+    "reasons": [
+     "subject:people_or_event:president"
+    ]
+   },
+   {
+    "key": "Bleecker St. transfer opening 2012-09-26 11.jpg",
+    "project": "CAT-0PSGJ9K",
+    "reasons": [
+     "subject:people_or_event:president"
+    ]
+   },
+   {
+    "key": "Bleecker St. transfer opening 2012-09-26 12.jpg",
+    "project": "CAT-0PSGJ9K",
+    "reasons": [
+     "subject:people_or_event:president"
+    ]
    }
   ],
   "rights": [
+   {
+    "key": "계동에서 남산을 향해 바라본 도심.jpg",
+    "project": "SEOUL043",
+    "reasons": [
+     "rights:license_not_allowed"
+    ]
+   },
+   {
+    "key": "정동에서 남산을 바라본 도심 전경.jpg",
+    "project": "SEOUL043",
+    "reasons": [
+     "rights:license_not_allowed"
+    ]
+   },
    {
     "key": "Dongdaemun Design Plaza & Park - 13461828345.jpg",
     "project": "SEOUL006",
@@ -14538,20 +14550,6 @@
     "project": "SEOUL018",
     "reasons": [
      "rights:foreign_no_freedom_of_panorama"
-    ]
-   },
-   {
-    "key": "계동에서 남산을 향해 바라본 도심.jpg",
-    "project": "SEOUL043",
-    "reasons": [
-     "rights:license_not_allowed"
-    ]
-   },
-   {
-    "key": "정동에서 남산을 바라본 도심 전경.jpg",
-    "project": "SEOUL043",
-    "reasons": [
-     "rights:license_not_allowed"
     ]
    },
    {
@@ -14791,78 +14789,30 @@
     "reasons": [
      "rights:license_not_allowed"
     ]
+   },
+   {
+    "key": "Dotorgboom vienna.jpg",
+    "project": "Q18694056",
+    "reasons": [
+     "rights:license_not_allowed"
+    ]
    }
   ]
  },
- "removed": {
-  "not_a_candidate_this_run": 10
- },
- "removed_examples": {
-  "not_a_candidate_this_run": [
-   {
-    "id": "img-63e25c18f8b6",
-    "project": "REG-KR-0066",
-    "title": "瞻星台, 瞻星臺, 慶州, 徐羅伐, 韓國, 南韓, 大韓民國, Chomsongdae, Gyeongju, South Korea, Republic of Korea, ROK, Daehan Minguk, 첨성대, 경주시, 대한민국"
-   },
-   {
-    "id": "img-ab8dcedd297b",
-    "project": "REG-KR-0066",
-    "title": "Cheomsongdae (첨성대): Gyeongju (경주), Korea"
-   },
-   {
-    "id": "img-a5127861dc65",
-    "project": "SEOUL043",
-    "title": "N Seoul Tower"
-   },
-   {
-    "id": "img-c4e1b178c6d3",
-    "project": "SEOUL043",
-    "title": "N Seoul Tower on Mt. Namsan"
-   },
-   {
-    "id": "img-48ad237c5b62",
-    "project": "SEOUL031",
-    "title": "Old Seoul Station"
-   },
-   {
-    "id": "img-6361db84d79b",
-    "project": "Q127586928",
-    "title": "Münster - Babak Saed - OBEYNOBODY"
-   },
-   {
-    "id": "img-be2713339469",
-    "project": "REG-JP-0009",
-    "title": "Nagasaki Lantern Festival"
-   },
-   {
-    "id": "img-734f5a3920b2",
-    "project": "REG-JP-0006",
-    "title": "Sapporo White Illumination 2"
-   },
-   {
-    "id": "img-7f521f73d5fb",
-    "project": "REG-NZ-0002",
-    "title": "Auckland Lantern Festival"
-   },
-   {
-    "id": "img-077b19df864d",
-    "project": "Q6731738",
-    "title": "Magnificent Mile Lights Festival"
-   }
-  ]
- },
+ "removed": {},
+ "removed_examples": {},
  "schema": 1,
  "summary": {
   "cards": {
    "all": {
     "projects": 1031,
-    "rate_pct": 37.1,
-    "with_valid_card": 383
+    "rate_pct": 37.2,
+    "with_valid_card": 384
    },
    "korea": {
     "projects": 296,
-    "rate_pct": 7.4,
-    "with_valid_card": 22
+    "rate_pct": 7.8,
+    "with_valid_card": 23
    },
    "world": {
     "projects": 735,
@@ -14872,22 +14822,22 @@
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 13,
-  "images": 2852,
-  "low_res_rejected": 95,
+  "images": 2854,
+  "low_res_rejected": 96,
   "mislinked_rejected": 23,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
-  "person_rejected": 81,
+  "newly_added_valid": 2,
+  "person_rejected": 68,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2862,
-  "rechecked_kept": 32,
-  "relevance_verified": 2820,
-  "removed_total": 10
+  "previous_images": 2852,
+  "rechecked_kept": 0,
+  "relevance_verified": 2854,
+  "removed_total": 0
  },
  "totals": {
   "by_kind": {
-   "architecture_context": 450,
+   "architecture_context": 452,
    "event_documentation": 14,
    "project_installation": 58,
    "project_media": 2324,
@@ -14895,11 +14845,12 @@
   },
   "by_provider": {
    "commons": 2848,
-   "editor": 4
+   "editor": 4,
+   "openverse": 2
   },
   "by_role": {
-   "card": 195,
-   "context": 414,
+   "card": 196,
+   "context": 415,
    "featured": 197,
    "gallery": 2036,
    "hero": 10
@@ -14909,9 +14860,9 @@
    "2": 418,
    "3": 1874,
    "4": 47,
-   "5": 452
+   "5": 454
   },
-  "images": 2852,
+  "images": 2854,
   "portraits": 3
  }
 }
