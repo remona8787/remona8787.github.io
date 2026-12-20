@@ -97,3 +97,15 @@ test('archive project pages: facts, sources, citation and similar projects rende
 });
 // The first render runs while app.js is still loading: every page must render then (no late declarations in use).
 test('the app boots straight into every page',()=>{for(const page of ['home','explore','map','place/SEOUL001','place/SEOUL007','saved','settings','data','calendar']){const t=setup('#'+page);assert.ok(t.nodes.get('#view').innerHTML.length>100,page)}});
+
+test('coarse usage signals require explicit consent, omit identity and deduplicate each section per tab',()=>{
+ const t=setup('#place/SEOUL001?privateSearch=secret'),requests=[],session={};
+ t.context.AOL_CONFIG={VISITOR_SIGNALS:true,SUPABASE_URL:'https://example.com',SUPABASE_PUBLISHABLE_KEY:'public-key'};
+ t.context.sessionStorage={getItem:k=>session[k]||null,setItem:(k,v)=>{session[k]=v}};
+ t.context.fetch=(url,opts)=>{requests.push([url,opts]);return Promise.resolve({ok:true})};
+ t.eval('signalSection()');assert.equal(requests.length,0);
+ t.saved.aol_section_signal_consent='yes';t.eval('signalSection()');t.eval('signalSection()');
+ assert.equal(requests.length,1);assert.equal(requests[0][1].body,'{"section":"place"}');assert.equal(requests[0][1].credentials,'omit');assert.equal(requests[0][1].referrerPolicy,'no-referrer');
+ t.context.location.hash='#account';t.eval('signalSection()');assert.equal(requests.length,1);
+ t.saved.aol_section_signal_consent='no';t.context.location.hash='#calendar';t.eval('signalSection()');assert.equal(requests.length,1);
+});

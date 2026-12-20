@@ -300,7 +300,9 @@ function attention(list){
  if(!bad.length)return html`<p class="muted">실패하거나 재시도를 기다리는 규칙이 없어요.</p>`;
  return html`<ul class="picklist">${bad.map(r=>html`<li><div><b>${r.name}</b> <span class="muted small">${lbl('rule_kind',r.kind)} · 연속 실패 ${num(r.failure_count||0)}회${until(r.backoff_until)?` · ${until(r.backoff_until)} 재시도`:''}</span></div>${can('admin')&&r.enabled?html`<button type="button" class="btn" data-act="rule-retry" data-id="${r.id}">다시 시도</button>`:''}</li>`)}</ul><div data-result aria-live="polite"></div>`;
 }
-async function loadDashboard(){
+async function loadVisitorStats(){const root=$('#visitorStats');if(!root||!can('admin'))return;put(root,html`<p class="muted">불러오는 중…</p>`);try{const start=new Date(Date.now()+9*3600000-29*86400000).toISOString().slice(0,10),{data,error}=await sb.from('visitor_section_stats').select('day,section,count').gte('day',start).limit(500);if(error)throw error;const counts=new Map();for(const r of data||[])counts.set(r.section,(counts.get(r.section)||0)+Number(r.count));const labels={home:'홈',explore:'검색',map:'지도',calendar:'전시·축제',place:'사례 상세',korea:'국내',world:'세계',programs:'미디어아트',data:'연구 데이터',magazine:'읽기',community:'커뮤니티',saved:'컬렉션'};put(root,counts.size?html`<div class="table-scroll"><table><thead><tr><th scope="col">메뉴</th><th scope="col">참여 신호 수</th></tr></thead><tbody>${[...counts].sort((a,b)=>b[1]-a[1]).map(([k,n])=>html`<tr><td>${labels[k]||k}</td><td>${num(n)}</td></tr>`)}</tbody></table></div>`:html`<p class="muted">집계된 참여 신호가 아직 없습니다.</p>`)}catch(e){put(root,errBox(e,'통계를 불러오지 못했어요. 관리자 권한 또는 데이터베이스 설정을 확인하세요.'))}}
+async function loadDashboard(){loadVisitorStats();
+
  put($('#dashTiles'),html`<p class="muted">불러오는 중…</p>`);
  const [d,runs,rules]=await Promise.allSettled([rpc('archive_admin_dashboard'),rpc('archive_admin_list_runs',{p_limit:10,p_rule_id:null}),rpc('archive_admin_list_rules')]);
  if(rules.status==='fulfilled'){S.rules=rows(rules.value);fillRuleSelects();put($('#dashRules'),attention(S.rules))}else put($('#dashRules'),errBox(rules.reason,'규칙을 불러오지 못했어요.'));

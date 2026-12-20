@@ -19,5 +19,6 @@ window.AOL_CONFIG = {
  // 전국·세계 빛 장소 6시간 자동 동기화(Wikidata). false로 끄기.
  PLACE_GLOBAL_SYNC: true,
  // 후원·광고 슬롯(docs/BUSINESS.md 7절): data/sponsors.json을 올린 뒤 true로 켜기. 끈 동안에는 그 파일을 요청하지 않음.
+ VISITOR_SIGNALS: true,
  SPONSORS: false
 };
