@@ -50,7 +50,7 @@ test('SITE_URL goes into config.js PUBLIC_URL, config.example.js, robots.txt, si
   assert.match(robots, new RegExp(`^Sitemap: ${SITE}/sitemap\\.xml$`, 'm'))
   assert.match(robots, /^Disallow: \/admin\/$/m)
   const locs = [...(await readFile(path.join(out, 'sitemap.xml'), 'utf8')).matchAll(/<loc>([^<]*)<\/loc>/g)].map((m) => m[1])
-  assert.deepEqual(locs, ['/', '/about.html', '/privacy.html', '/terms.html', '/support.html', '/delete-account.html', '/partner.html', '/updates.html'].map((p) => SITE + p))
+  assert.deepEqual(locs, ['/', '/about.html', '/privacy.html', '/terms.html', '/support.html', '/delete-account.html', '/partner.html', '/updates.html', '/discover.html', '/events-guide.html', '/research-guide.html', '/share.html'].map((p) => SITE + p))
   for (const p of locs.slice(1)) assert.ok((await stat(path.join(out, new URL(p).pathname))).isFile(), p)
   const index = await readFile(path.join(out, 'index.html'), 'utf8')
   assert.match(index, new RegExp(`<link rel="canonical" href="${SITE}/">`))
@@ -85,7 +85,7 @@ test('every built page carries the _headers Content-Security-Policy (minus frame
   assert.ok(directives.find((d) => d.startsWith('connect-src '))?.split(/\s+/).includes("'self'"))
   const list = await pages(out)
   // The policy pages scripts/policy-v2.mjs adds for a while (-next while a change is announced, -v1 after) are checked too.
-  assert.deepEqual(list.filter((f) => !/^(privacy|terms)-(next|v1)\.html$/.test(f)), ['404.html', 'about.html', 'admin/index.html', 'delete-account.html', 'index.html', 'partner.html', 'privacy.html', 'support.html', 'terms.html', 'updates.html'])
+  assert.deepEqual(list.filter((f) => !/^(privacy|terms)-(next|v1)\.html$/.test(f)), ['404.html', 'about.html', 'admin/index.html', 'delete-account.html', 'discover.html', 'events-guide.html', 'index.html', 'partner.html', 'privacy.html', 'research-guide.html', 'share.html', 'support.html', 'terms.html', 'updates.html'])
   for (const f of list) {
     const html = await readFile(path.join(out, f), 'utf8')
     const metas = [...html.matchAll(/<meta http-equiv="Content-Security-Policy" content="([^"]*)">/g)]

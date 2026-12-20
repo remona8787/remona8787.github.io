@@ -9,7 +9,7 @@
 | 항목 | 내용 |
 |---|---|
 | robots.txt | 전체 허용, `/admin/`·`/data/admin/`만 제외, `Sitemap: https://remona8787.github.io/sitemap.xml` |
-| sitemap.xml | 정적 페이지 8개 + 프로젝트 목록 `/p/` + 프로젝트마다 `/p/<id>/` (배포 때마다 공개 데이터로 다시 만듦) |
+| sitemap.xml | 정적 페이지 12개 + 프로젝트 목록 `/p/` + 프로젝트마다 `/p/<id>/` (배포 때마다 공개 데이터로 다시 만듦) |
 | 프로젝트 페이지 | `/p/<id>/` — 스크립트 없이 읽히는 HTML: 제목, 설명, canonical, OG, JSON-LD(작가가 밝혀진 작품은 `VisualArtwork`, 그 밖은 `CreativeWork` + 장소 + 사진 `ImageObject` + 이동 경로) |
 | 첫 화면 | canonical, 설명, OG, `WebSite` JSON-LD, 바닥글의 일반 링크(프로젝트 목록 `/p/`, 서비스 소개) |
 | 앱 화면 주소 | `#place/<id>` 같은 `#` 주소는 검색엔진이 따로 색인하지 않는다. 검색용 주소는 `/p/<id>/` 하나뿐이라 중복 제출이 없다 |
@@ -68,3 +68,9 @@ HTML 파일 방식(`google<hex>.html`, `naver<hex>.html`)을 쓰려면 받은 �
 | 색인 | Google “페이지” 보고서, 네이버 리포트, Bing Site Explorer, `site:remona8787.github.io` 검색 | 며칠~몇 주 뒤 |
 
 키워드 반복이나 숨긴 문구로 순위를 올리려 하지 않는다. 같은 내용의 주소를 여러 개 제출하지 않는다(`#` 주소는 제출하지 않는다).
+
+## IndexNow 자동 갱신 알림
+
+배포 및 라이브 검증 성공 후 `pipeline/indexnow.mjs`가 공식 주소의 공개 키 파일, sitemap과 index, 안내 페이지를 확인한 뒤 참여 검색엔진에 알립니다. 최초에는 이번 개편으로 변경·추가된 안내 페이지와 홈만 알리고 기존 프로젝트는 기준으로 보존합니다. 이후에는 새 프로젝트·삭제·검색 인덱스 행 또는 안내 HTML이 바뀐 URL만 알립니다. HTTP 200은 수신, 202는 검증 대기이며 검색 색인·순위·클릭을 보장하지 않습니다. `data` 브랜치 `review/live/indexnow.json`에서 결과를 확인하고, 실패 시 배포와 데이터는 그대로 유지합니다. Google은 별도 Search Console 등록이 필요합니다.
+
+공개 공유 링크: `/share.html`; 공간 탐색: `/discover.html`; 행사: `/events-guide.html`; 연구: `/research-guide.html`. 공유 URL의 UTM은 채널 구분용이며 별도 추적 수집을 설치하지 않습니다.

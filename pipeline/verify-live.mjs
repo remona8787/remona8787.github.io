@@ -363,6 +363,14 @@ if (process.argv[1] && pathToFileURL(path.resolve(process.argv[1])).href === imp
   try {
     const r = await verifyLive({ site: a.site, outDir: path.resolve(a.out), buildId: a['build-id'] || null, deployId: a['deploy-id'] || null, waitMinutes: Number(a['wait-minutes'] || 15), log: (s) => console.log('[verify-live] ' + s) })
     const s = r.summary
+    if (s.ok && a['deploy-id']) {
+      try {
+        const { notifySearch } = await import('./indexnow.mjs')
+        r.search_index = await notifySearch({ site: a.site, outDir: path.resolve(a.out) })
+      } catch (e) { r.search_index = {status:'error',error:String(e?.message || e)} }
+      await writeFile(path.join(path.resolve(a.out), 'report.json'), JSON.stringify(r, null, 1) + '\n')
+      console.log('[verify-live] IndexNow:', r.search_index.status, r.search_index.http_status ?? '', r.search_index.submitted ?? 0)
+    }
     console.log(`[verify-live] ${s.ok ? 'ok' : 'FAILED'}: ${s.loaded}/${s.pages} pages, ${s.console_errors} console errors, ${s.failed_requests} failed requests, max LCP ${s.max_lcp_ms ?? '-'} ms`)
     const strictFail = a.strict && (s.console_errors || s.failed_requests || s.internal_terms.length || s.gallery_forbidden)
     if (!s.ok || strictFail) process.exitCode = 1
