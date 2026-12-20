@@ -11,7 +11,7 @@ const ASSETS=['./index.html','./updates.html','./styles.css','./app.js','./art-p
 // the entries of other builds are dropped. data/admin/ is never cached.
 const DATA='aol-data';
 const scopeURL=new URL(self.registration.scope);
-self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
+self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(url=>new Request(new URL(url,scopeURL),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
  const old=(await caches.keys()).filter(k=>k.startsWith('aol-')&&k!==CACHE&&k!==DATA);
  await Promise.all(old.map(k=>caches.delete(k)));
@@ -26,7 +26,7 @@ async function prune(cache,build){
 async function latest(event,req,url){
  const cache=await caches.open(DATA);
  try{
-  const res=await fetch(req);
+  const res=await fetch(req,{cache:'no-cache'});
   if(res.ok&&/json/i.test(res.headers.get('content-type')||'')){
    event.waitUntil((async()=>{await cache.put(req,res.clone());await prune(cache,(await res.clone().json().catch(()=>null))?.build_id)})());
   }
@@ -52,12 +52,12 @@ self.addEventListener('fetch',event=>{
  if(relative.startsWith('p/'))return;
  if(relative.startsWith('data/')&&relative.endsWith('.json')){event.respondWith(/^data\/(manifest|home)\.json$/.test(relative)?latest(event,req,url):data(event,req,url));return}
  if(req.mode==='navigate'){
-  event.respondWith(fetch(req).catch(async()=>{const hit=await caches.match(new URL('index.html',scopeURL).href);return hit||Response.error()}));return;
+  event.respondWith(fetch(req,{cache:'no-cache'}).catch(async()=>{const hit=await caches.match(new URL('index.html',scopeURL).href);return hit||Response.error()}));return;
  }
  // Font chunks (unicode-range subsets) are cached as pages use them, so text keeps its typeface offline.
  if(relative.startsWith('assets/fonts/pretendard/woff2-dynamic-subset/')){
   event.respondWith(caches.open(CACHE).then(cache=>cache.match(req).then(hit=>hit||fetch(req).then(res=>{if(res.ok)cache.put(req,res.clone());return res}))));return;
  }
  if(!ASSETS.includes('./'+relative))return;
- event.respondWith(fetch(req).then(res=>{if(res.ok){const copy=res.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put(req,copy)))}return res}).catch(()=>caches.match(req).then(hit=>hit||Response.error())));
+ event.respondWith(fetch(req,{cache:'no-cache'}).then(res=>{if(res.ok){const copy=res.clone();event.waitUntil(caches.open(CACHE).then(cache=>cache.put(req,copy)))}return res}).catch(()=>caches.match(req).then(hit=>hit||Response.error())));
 });

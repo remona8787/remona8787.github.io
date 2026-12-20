@@ -181,7 +181,7 @@ const S={
  'world.eyebrow':['세계','World'],'world.sub':['국외의 미디어파사드, 프로젝션 매핑, 라이트아트와 빛 축제를 권역과 나라별로 둘러봐요.','Media façades, projection mapping, light art and light festivals outside Korea, by region and country.'],
  'world.stats':['{c}개 나라 · {n}곳','{c} countries · {n} projects'],'world.all':['세계 전체','The whole world'],'world.onMap':['지도에서 보기','View on the map'],'world.mapAria':['세계 지도: 좌표가 있는 {n}곳 · 지도 크게 보기','World map: {n} projects with coordinates · open the map'],
  'world.none':['조건에 맞는 프로젝트가 없어요','No projects match'],'world.noneBody':['다른 권역이나 나라를 골라 보세요.','Pick another region or country.'],'world.search':['아카이브 검색에서 필터로 보기','Filter in the archive search'],
- 'home.statsKr':['국내 {k}곳 · 세계 {w}곳','{k} in Korea · {w} worldwide'],'home.searchHint':["작품명, 건물명, 도시명 검색", "Search works, buildings and cities"],
+ 'home.statsKr':['국내 {k}곳 · 세계 {w}곳','{k} in Korea · {w} worldwide'],'home.searchHint':["작품·건물·도시 검색", "Works, buildings, cities"],
  'home.krEyebrow':['국내 미디어파사드','Media façades in Korea'],'home.krRegions':['지역으로 만나는 한국의 빛','Korea by region'],'home.krRegionsSub':['여덟 개 권역에 수록된 프로젝트','Projects in each of the eight regions'],'home.krAll':['국내 전체 보기','All of Korea'],
  'home.krFeatured':['주요 프로젝트','Featured projects'],'home.krFeaturedSub':['미디어가 살아 움직이는 모습이 담긴 사진으로 골랐어요','Chosen for photographs of the media at work'],
  'home.krPrograms':['전시 · 축제 · 미디어아트','Exhibitions, festivals and media art'],'home.krProgramsSub':['빛 축제와 몰입형 전시, 도시의 야간경관','Light festivals, immersive exhibitions and the city at night'],

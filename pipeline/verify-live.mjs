@@ -22,6 +22,7 @@ import { mkdir, readdir, rm, writeFile } from 'node:fs/promises'
 import { pathToFileURL } from 'node:url'
 
 export const VIEWPORTS = [
+  { name: 'compact', width: 320, height: 740, deviceScaleFactor: 2, isMobile: true, hasTouch: true, homeOnly: true },
   { name: 'mobile', width: 390, height: 844, deviceScaleFactor: 2, isMobile: true, hasTouch: true },
   { name: 'desktop', width: 1440, height: 900, deviceScaleFactor: 1, isMobile: false, hasTouch: false },
 ]
@@ -35,6 +36,7 @@ export function screens(detailId, { regression = REGRESSION_PAGES } = {}) {
   return [
     { name: 'home', path: '', public: true },
     { name: 'explore', path: '#explore', public: true },
+    { name: 'calendar', path: '#calendar', public: true },
     { name: 'map', path: '#map', public: true, map: true },
     ...(detailId ? [{ name: 'detail', path: '#place/' + encodeURIComponent(detailId), public: true, project: detailId }] : []),
     ...regression.filter((id) => id !== detailId).map((id) => ({ name: 'place-' + id, path: '#place/' + encodeURIComponent(id), public: true, project: id })),
@@ -206,6 +208,37 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
         gallery: [...document.querySelectorAll('#detailPhotos .dp-slide img')].map(src).filter(Boolean),
       }
     }).catch(() => ({ all: [], portraits: [], gallery: [] }))
+    if (screen.public) {
+      r.responsive = await page.evaluate(() => ({
+        viewport: document.documentElement.clientWidth,
+        document: document.documentElement.scrollWidth,
+        overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2,
+        navigation: [...document.querySelectorAll('#navigation a[href]')].filter(a => a.getClientRects().length && getComputedStyle(a).visibility !== 'hidden').map(a => a.getAttribute('href')),
+        calendar_present: location.hash === '#calendar' ? !!document.querySelector('#view h1') : null,
+        comparison_present: location.hash === '#data' ? !!document.querySelector('#caseCompare') : null,
+      }))
+    }
+    if (screen.name === 'home') {
+      const geometry = () => page.evaluate(() => {
+        const q = sel => document.querySelector(sel), box = el => el?.getBoundingClientRect(), overlap = (a,b) => !!(a && b && Math.min(a.right,b.right)-Math.max(a.left,b.left)>1 && Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>1);
+        const copy = box(q('.hero-copy')), stage = box(q('.hero-stage')), photo = box(q('.hero-slide.is-on .hero-photo-link')), plate = box(q('.hero-slide.is-on .hero-plate')), controls = box(q('.hero-controls'));
+        const all = [...document.querySelectorAll('.hero-slide')], visible = all.filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden' && Number(getComputedStyle(el).opacity) > 0);
+        const overlapCount = [overlap(copy,stage),overlap(photo,plate),overlap(photo,controls),overlap(plate,controls)].filter(Boolean).length;
+        const fit = q('.hero-slide.is-on .hero-img') && getComputedStyle(q('.hero-slide.is-on .hero-img')).objectFit;
+        const hiddenInert = all.filter(el => !visible.includes(el)).every(el => el.hasAttribute('inert') && el.getAttribute('aria-hidden') === 'true');
+        return { copy: !!copy, photo: !!photo, total_slides: all.length, visible_slides: visible.length, active: all.indexOf(visible[0]), overlap_count: overlapCount, photo_fit: fit ?? null, hidden_inert: hiddenInert, controls: !!controls, ok: !!copy && !!stage && overlapCount === 0 && (!all.length || (visible.length === 1 && fit === 'contain' && hiddenInert)) };
+      })
+      const before = await geometry()
+      let after = null, manual = null
+      if (before.total_slides > 1 && await page.locator('[data-hero-next]').count()) {
+        await page.locator('[data-hero-next]').click({timeout:5000})
+        after = await geometry()
+        manual = after.active === (before.active + 1) % before.total_slides && after.ok && await page.locator('[data-hero-pause]').getAttribute('aria-pressed') === 'true'
+        await page.locator('[data-hero-prev]').click({timeout:5000})
+        await page.evaluate(() => { document.activeElement?.blur(); window.scrollTo({top:0,behavior:'instant'}) })
+      }
+      r.hero_layout = {before, after, manual, ok: before.ok && (before.total_slides < 2 || manual === true) && !r.responsive?.overflow}
+    }
     const file = `${vp.name}-${screen.name}.jpg`
     await page.screenshot({ path: path.join(outDir, file), type: 'jpeg', quality: 60, fullPage: false })
     r.screenshot = file
@@ -234,6 +267,9 @@ export function summarize(pages) {
   const lcps = pages.filter((p) => p.lcp?.ms != null)
   return {
     pages: pages.length,
+    responsive_overflow: pages.filter(p => p.responsive?.overflow).map(p => `${p.viewport}-${p.page}`),
+    hero_layout: Object.fromEntries(pages.filter(p => p.hero_layout).map(p => [p.viewport, p.hero_layout])),
+    hero_layout_failed: pages.filter(p => p.page === 'home' && p.hero_layout && !p.hero_layout.ok).map(p => p.viewport),
     loaded: pages.filter((p) => p.ok).length,
     console_errors: sum((p) => p.console_errors.length + p.page_errors.length),
     failed_requests: sum((p) => p.failed_requests.length),
@@ -292,10 +328,10 @@ export async function verifyLive({ site, outDir, buildId = null, deployId = null
       // mobile-home, always measured first, swung between 1.0 and 2.8 s while desktop-home stayed near 0.5 s, and a
       // second load of it took 0.8–1.4 s (2026-12-01). One load of the home page goes first and is not counted; its LCP
       // is reported as cold_first_load.
-      const first = await measure(browser, base, screens(detailId)[0], VIEWPORTS[0], outDir)
+      const first = await measure(browser, base, screens(detailId)[0], VIEWPORTS.find(v=>v.name==='mobile'), outDir)
       coldFirstLoad = { page: `${first.viewport}-${first.page}`, lcp_ms: first.lcp?.ms ?? null, ok: first.ok }
       log(`cold first load (not counted) ${coldFirstLoad.page}: lcp ${coldFirstLoad.lcp_ms ?? '-'} ms`)
-      for (const vp of VIEWPORTS) for (const s of screens(detailId)) {
+      for (const vp of VIEWPORTS) for (const s of screens(detailId).filter(s=>!vp.homeOnly||s.name==='home')) {
         const r = await measure(browser, base, s, vp, outDir)
         if (s.project) { const pi = r.page_images || { all: [] }; r.gallery = galleryCheck(pi.all || [], records.get(s.project) || null, { portraits: pi.portraits || [], gallery: pi.gallery || [] }); delete r.page_images }
         log(`${vp.name} ${s.name}: ${r.ok ? 'ok' : 'FAILED ' + (r.error || r.status)} lcp ${r.lcp?.ms ?? '-'} ms, ${Math.round(r.transfer.total_bytes / 1024)} KB, ${r.console_errors.length + r.page_errors.length} console errors, ${r.failed_requests.length} failed requests`)
@@ -308,7 +344,7 @@ export async function verifyLive({ site, outDir, buildId = null, deployId = null
     schema: 1, site: base, started_at: startedAt, finished_at: new Date().toISOString(),
     expected: { build_id: buildId, deploy_id: deployId }, wait, detail_project: detailId,
     viewports: VIEWPORTS.map(({ name, width, height, deviceScaleFactor }) => ({ name, width, height, device_scale_factor: deviceScaleFactor })),
-    summary: { ...summary, cold_first_load: coldFirstLoad, admin_data_public: adminPublic, ok: wait.ok && pages.length > 0 && summary.loaded === pages.length && adminPublic !== true },
+    summary: { ...summary, cold_first_load: coldFirstLoad, admin_data_public: adminPublic, ok: wait.ok && pages.length > 0 && summary.loaded === pages.length && adminPublic !== true && summary.hero_layout_failed.length === 0 },
     pages,
   }
   await writeFile(path.join(outDir, 'report.json'), JSON.stringify(report, null, 1) + '\n')

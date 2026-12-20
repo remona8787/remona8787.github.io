@@ -303,8 +303,8 @@ test('verify-live: waits until the live site serves this deploy and build, or re
 })
 
 test('verify-live: screens, viewports, detail pick and the summary', async () => {
-  assert.deepEqual(VIEWPORTS.map((v) => [v.width, v.height]), [[390, 844], [1440, 900]])
-  assert.deepEqual(screens('Q1 x').map((s) => [s.name, s.path]), [['home', ''], ['explore', '#explore'], ['map', '#map'], ['detail', '#place/Q1%20x'], ['place-SEOUL006', '#place/SEOUL006'], ['data', '#data'], ['community', '#community'], ['account', '#account'], ['admin', 'admin/']])
+  assert.deepEqual(VIEWPORTS.map((v) => [v.width, v.height]), [[320, 740], [390, 844], [1440, 900]])
+  assert.deepEqual(screens('Q1 x').map((s) => [s.name, s.path]), [['home', ''], ['explore', '#explore'], ['calendar','#calendar'], ['map', '#map'], ['detail', '#place/Q1%20x'], ['place-SEOUL006', '#place/SEOUL006'], ['data', '#data'], ['community', '#community'], ['account', '#account'], ['admin', 'admin/']])
   // The member screens (v2.0): ok only when the list came from the server (posts or the empty notice) and the form asks for the confirmation.
   const mem = (page, viewport, member) => ({ page, viewport, ok: true, console_errors: [], page_errors: [], failed_requests: [], http_errors: [], broken_images: 0, internal_terms: [], lcp: { ms: 500 }, transfer: { total_bytes: 1 }, data_files: [], member })
   assert.deepEqual(summarize([mem('community', 'mobile', { backend: true, menu: true, posts: 0, empty: true, error: null }), mem('account', 'mobile', { backend: true, sign_up_form: true, consent: true })]).member, { ok: true, failed: [], community_posts: 0 })
