@@ -9,7 +9,7 @@ const S={
  'shell.brand':['빛의 건축','Architecture of Light'],'shell.skip':['본문으로','Skip to content'],'shell.home':['빛의 건축 홈','Architecture of Light home'],'shell.nav':['주 메뉴','Main menu'],'shell.back':['뒤로','Back'],
  'shell.search':['장소 검색','Search places'],'shell.searchText':['장소, 도시, 작가 검색','Search places, cities, artists'],'shell.my':['마이 아카이브','My archive'],'shell.support':['지원','Support'],'shell.footerNav':['안내','About'],'shell.version':['빛의 건축 v{v}','Architecture of Light v{v}'],
  'shell.langShort':['EN','KO'],'shell.langAria':['EN — Show in English','KO — 한국어로 보기'],
- 'nav.home':['홈','Home'],'nav.explore':['공간 검색','Space search'],'nav.map':['지도','Map'],'nav.saved':['내 컬렉션','My collection'],'nav.my':['마이','My'],'nav.community':['커뮤니티','Community'],'nav.data':['연구 데이터','Research data'],'nav.settings':['설정 · 데이터','Settings and data'],
+ 'nav.home':['홈','Home'],'nav.calendar':['전시·축제','Events'],'nav.explore':['공간 검색','Space search'],'nav.map':['지도','Map'],'nav.saved':['내 컬렉션','My collection'],'nav.my':['마이','My'],'nav.community':['커뮤니티','Community'],'nav.data':['연구 데이터','Research data'],'nav.settings':['설정 · 데이터','Settings and data'],
  'footer.data':['연구 데이터','Research data'],'footer.projects':['프로젝트 목록','All projects'],'footer.about':['서비스 소개','About'],'footer.settings':['데이터 안내','About the data'],
  'footer.note':["세계의 빛 건축과 미디어아트 아카이브. 사진별 저작자·라이선스와 자료 출처를 제공합니다.", "An archive of light architecture and media art worldwide, with photo credits, licences and sources."],
  'title.place':['장소 정보','Place'],'title.route':['답사 코스','Course'],'title.routes':['나의 답사 코스','My courses'],'title.curation':['에디토리얼 코스','Editorial course'],'title.calendar':['일정','Calendar'],'title.journal':['현장 기록','Field notes'],'title.account':['계정','Account'],'title.settings':['설정','Settings'],'title.magazine':['빛의 건축 읽기','Reading'],'title.article':['빛의 건축 읽기','Reading'],'title.data':['연구 데이터','Research data'],
@@ -167,7 +167,7 @@ const S={
  'nearby.title':['가까운 좌표 보유 장소','Nearest places with coordinates'],'nearby.distance':['직선 {d}km','{d} km in a straight line'],'nearby.none':['좌표가 확인된 장소가 없어요. 지역 이름으로 검색해 보세요.','No places with confirmed coordinates. Search by a place name.'],'nearby.failed':['위치를 확인하지 못했어요. 발견에서 지역 이름으로 검색해 보세요.','Your location could not be found. Search by a place name in Explore.'],
  // v0.18: Korea first — the menu, the Korean and world sections, the home page, the collection
  'nav.korea':['국내 미디어파사드','Media façades in Korea'],'nav.programs':['국내 미디어아트·전시','Media art in Korea'],'nav.world':["세계 사례", "Worldwide"],
- 'navShort.home':['홈','Home'],'navShort.korea':['국내','Korea'],'navShort.programs':['아트·전시','Art'],'navShort.map':['지도','Map'],'navShort.world':['세계','World'],'navShort.explore':['검색','Search'],'navShort.saved':['컬렉션','Collection'],'navShort.community':['커뮤니티','Community'],
+ 'navShort.home':['홈','Home'],'navShort.calendar':['일정','Events'],'navShort.korea':['국내','Korea'],'navShort.programs':['아트·전시','Art'],'navShort.map':['지도','Map'],'navShort.world':['세계','World'],'navShort.explore':['검색','Search'],'navShort.saved':['컬렉션','Collection'],'navShort.community':['커뮤니티','Community'],
  'shell.more':['전체 메뉴','All sections'],'shell.moreNav':['전체 메뉴','All sections'],'title.my':['마이','My'],
  'facet.country':['나라','Country'],'facet.kr_region':['국내 지역','Region of Korea'],
  'korea.eyebrow':['대한민국','Korea'],'korea.switch':['국내 분야','Korean sections'],'korea.sub':['서울에서 제주까지, 건축의 외벽을 캔버스로 쓰는 국내 프로젝트를 지역별로 모았어요.','From Seoul to Jeju: projects in Korea that turn building façades into a canvas, by region.'],

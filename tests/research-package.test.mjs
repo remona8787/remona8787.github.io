@@ -196,3 +196,26 @@ test('research package: archive.xlsx holds every table and the data dictionary, 
   for (const f of [...PROJECT_FIELDS, ...AGENT_FIELDS]) assert.ok(dictionary.includes(`>${f[0]}<`), f[0])
   assert.ok(id)
 })
+
+test('research package includes source-linked registry editions and updates linked event counts', async () => {
+  const files = await dataset()
+  const idx = JSON.parse(files.get('index.json'))
+  const id = idx.rows[0][idx.fields.indexOf('id')]
+  const baseOut = researchPackage(files), baseDir = [...baseOut.keys()][0].replace(/[^/]+$/, '')
+  const baseEvents = parseCSV(baseOut.get(baseDir + 'events.csv')).length - 1
+  files.set('events.json', JSON.stringify({series:[
+    {id:'REG-KR-9999',project_id:id,kind:'exhibition',name_ko:'검증 전시',editions:[
+      {id:'2026',title:'겨울 전시',start:'2026-12-17',end:'2026-12-31',status:'ongoing',source:'https://example.org/official',checked_at:'2026-12-20'},
+      {id:'unverified',title:'출처 없는 행사는 제외'}]},
+    {id:'REG-KR-9998',project_id:null,kind:'festival',name_ko:'미연결 행사',editions:[{id:'2026',source:'https://example.org/festival',status:'unconfirmed'}]}
+  ]}))
+  const out=researchPackage(files), events=parseCSV(out.get(baseDir+'events.csv'))
+  assert.equal(events.length-1,baseEvents+2)
+  const cols=events[0], row=events.find(r=>r[cols.indexOf('event_id')]==='REG-KR-9999:2026')
+  assert.equal(row[cols.indexOf('project_id')],id)
+  assert.equal(row[cols.indexOf('license')],'')
+  assert.equal(row[cols.indexOf('source_url')],'https://example.org/official')
+  const projects=JSON.parse(out.get(baseDir+'projects.json')).projects
+  const old=JSON.parse(baseOut.get(baseDir+'projects.json')).projects.find(p=>p.id===id)
+  assert.equal(projects.find(p=>p.id===id).event_count,old.event_count+1)
+})

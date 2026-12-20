@@ -38,7 +38,7 @@ const TITLE = '빛의 건축 미디어파사드·미디어아트 아카이브 �
 const str = (/** @type {any} */ v) => typeof v === 'string' ? v : Buffer.isBuffer(v) ? v.toString('utf8') : String(v ?? '')
 // The package format: raised whenever the files or their columns change (1: projects, sources, images; 2: kind, status,
 // field confidence, relations, events, agents, archive.xlsx).
-export const PACKAGE_FORMAT = 2
+export const PACKAGE_FORMAT = 3
 export const packageVersion = (/** @type {string} */ buildId) => `${buildId}-p${PACKAGE_FORMAT}`
 const sha256 = (/** @type {string|Buffer} */ s) => createHash('sha256').update(s).digest('hex')
 
@@ -98,7 +98,7 @@ export const RELATION_FIELDS = /** @type {const} */ ([
   ['subject_commons_category', 'string', '대상 Commons 분류', ''],
 ])
 export const EVENT_FIELDS = /** @type {const} */ ([
-  ['project_id', 'string', '프로젝트 ID', '행사가 열리는 장소의 레코드'], ['event_id', 'string', '행사 ID', ''], ['kind', 'string', '종류', 'event(행사), exhibition(전시)'],
+  ['project_id', 'string', '프로젝트 ID', '연결된 프로젝트 ID(미연결 일정은 공란)'], ['event_id', 'string', '행사 ID', ''], ['kind', 'string', '종류', 'event(행사), exhibition(전시)'],
   ['title', 'string', '행사명', ''], ['program', 'string', '프로그램', ''], ['start', 'date', '시작일', ''], ['end', 'date', '종료일', ''], ['date_text', 'string', '기간(원문)', ''],
   ['status', 'string', '진행 상태', 'checked_at 기준'], ['checked_at', 'string', '확인일', 'YYYY-MM-DD'], ['place', 'string', '장소(원문)', ''], ['district', 'string', '구·군', ''],
   ['org', 'string', '주최·주관', ''], ['fee', 'string', '요금(원문)', ''], ['is_free', 'boolean', '무료', ''], ['url', 'string', '행사 URL', ''],
@@ -229,6 +229,30 @@ export function researchPackage(datasetFiles, { previous = null, siteURL = 'http
     place: e.place, district: e.district, org: e.org, fee: e.fee, is_free: typeof e.is_free === 'boolean' ? e.is_free : null, url: e.url,
     source_dataset: e.source?.dataset, publisher: e.source?.publisher, license: e.source?.license, license_url: e.source?.license_url, source_url: e.source?.url,
   })))
+  // Dated, source-linked editions in the public event registry, even when the series is not yet linked to a project.
+  // Registry dates and status are copied verbatim; no implied permission/licence or invented fields.
+  if (datasetFiles.has('events.json')) {
+    const registry = JSON.parse(str(datasetFiles.get('events.json')))
+    const ids = new Set(records.map(p => p.id))
+    const seen = new Set(events.map(e => String(e.project_id || '') + '|' + String(e.event_id || '')))
+    for (const series of registry.series || []) for (const e of series.editions || []) {
+      if (!series.id || !e.id || !/^https?:\/\//i.test(e.source || '')) continue
+      const project_id = ids.has(series.project_id) ? series.project_id : null
+      const event_id = series.id + ':' + e.id
+      const key = String(project_id || '') + '|' + event_id
+      if (seen.has(key)) continue
+      seen.add(key)
+      events.push({ project_id, event_id, kind: series.kind === 'exhibition' ? 'exhibition' : 'event',
+        title: e.title || series.name_ko || series.name_en || series.name_original,
+        program: series.name_ko || series.name_en || series.name_original,
+        start: e.start, end: e.end, status: e.status, checked_at: e.checked_at, place: e.venue || series.city_ko || series.city,
+        fee: e.admission || series.admission, is_free: e.admission === 'free' ? true : e.admission === 'paid' ? false : null,
+        url: e.source, source_dataset: 'Architecture of Light event registry', source_url: e.source })
+    }
+  }
+  const eventCounts = new Map()
+  for (const e of events) if (e.project_id) eventCounts.set(e.project_id, (eventCounts.get(e.project_id) || 0) + 1)
+  for (const row of rows) row.event_count = eventCounts.get(row.id) || 0
   const agents = agentsOf(records)
   const TABLES = { projects: PROJECT_FIELDS, sources: SOURCE_FIELDS, images: IMAGE_FIELDS, relations: RELATION_FIELDS, events: EVENT_FIELDS, agents: AGENT_FIELDS }
   const count = (/** @type {string} */ k) => Object.fromEntries([...rows.reduce((m, r) => (r[k] && m.set(r[k], (m.get(r[k]) || 0) + 1), m), new Map())].sort((a, b) => b[1] - a[1] || String(a[0]).localeCompare(String(b[0]))))
@@ -322,7 +346,7 @@ projects.csv · projects.json · projects.geojson · sources.csv · images.csv �
 
 - Wikidata에서 온 사실 정보는 CC0 1.0입니다.
 - 그 밖의 정보는 sources.csv에 적힌 각 출처의 조건을 따릅니다.
-- events.csv의 행사 정보는 행마다 적힌 원천 데이터셋과 라이선스(예: 공공누리 제1유형, 출처 표시)를 따릅니다.
+- events.csv의 행사 정보는 행마다 적힌 원천 데이터셋·출처 및 라이선스를 따릅니다. 라이선스 공란은 이용 허락이 확인되지 않았음을 뜻하며, 외부 자료의 재사용 권리를 보장하지 않습니다.
 - 이미지는 이 데이터셋에 들어 있지 않습니다. 쓰려면 images.csv의 원본 페이지에서 저작자와 라이선스를 확인하고 그 조건을 지켜야 합니다. \`commercial_use\`가 false인 이미지는 상업적으로 이용할 수 없습니다.
 - 이 데이터셋에 대해 독점적 권리를 주장하지 않습니다.
 

@@ -790,6 +790,14 @@
      "checked_at": "2026-11-11",
      "method": "web_search",
      "title": "서울라이트 DDP 가을"
+    },
+    {
+     "url": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
+     "kind": "official",
+     "publisher": "서울특별시",
+     "checked_at": "2026-12-20",
+     "method": "web_search",
+     "title": "서울라이트 DDP 2026 겨울"
     }
    ],
    "attach_to": "SEOUL006",
@@ -807,11 +815,14 @@
     },
     {
      "id": "2026-winter",
+     "title": "서울라이트 DDP 2026 겨울",
      "start": "2026-12-17",
-     "end": null,
+     "end": "2026-12-31",
      "source": "https://festival.seoul.go.kr/festival/main/festivalView.do?festacode=452",
-     "checked_at": "2026-11-11",
-     "title": "서울라이트 DDP 2026 겨울"
+     "checked_at": "2026-12-20",
+     "hours": "18:00–22:00 (연장 운영일 공식 안내)",
+     "venue": "DDP 전면부 및 일대",
+     "admission": "free"
     }
    ]
   },
@@ -1133,10 +1144,42 @@
      "checked_at": "2026-11-11",
      "method": "web_search",
      "title": "「2026 서울라이트 광화문」미디어파사드 작품 공모전"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2020380",
+     "kind": "official",
+     "publisher": "서울특별시",
+     "checked_at": "2026-12-20",
+     "method": "web_search",
+     "title": "2026 서울윈터페스티벌 공식 안내"
     }
    ],
    "district": "종로구",
-   "recurrence": "annual"
+   "recurrence": "annual",
+   "editions": [
+    {
+     "id": "2026-facade",
+     "title": "서울라이트 광화문 미디어파사드 쇼",
+     "start": "2026-12-11",
+     "end": "2027-01-03",
+     "source": "https://mediahub.seoul.go.kr/archives/2020380",
+     "checked_at": "2026-12-20",
+     "hours": "18:00–23:00, 매시 정각·30분",
+     "venue": "광화문",
+     "admission": null
+    },
+    {
+     "id": "2026-light",
+     "title": "서울라이트 광화문 빛의 여정",
+     "start": "2026-12-11",
+     "end": "2027-01-10",
+     "source": "https://mediahub.seoul.go.kr/archives/2020380",
+     "checked_at": "2026-12-20",
+     "hours": "매시 20분·50분 라이팅 공연",
+     "venue": "광화문광장 세종대왕 동상 북측~광화문",
+     "admission": null
+    }
+   ]
   },
   {
    "id": "REG-KR-0030",
@@ -2499,6 +2542,14 @@
      "checked_at": "2026-11-11",
      "method": "web_search",
      "title": "발걸음 붙잡는 미디어아트의 향연! 3대 전시 플랫폼서 겨울편 개막"
+    },
+    {
+     "url": "https://news.seoul.go.kr/culture/archives/535498",
+     "kind": "official",
+     "publisher": "서울특별시",
+     "checked_at": "2026-12-20",
+     "method": "web_search",
+     "title": "2026 아뜰리에 광화 네 번째 전시"
     }
    ],
    "admission": "free",
@@ -2511,6 +2562,17 @@
      "checked_at": "2026-11-11",
      "hours": "18:00–23:00",
      "title": "겨울 시즌"
+    },
+    {
+     "id": "2026-winter",
+     "title": "2026 아뜰리에 광화 네 번째 전시",
+     "start": "2026-12-01",
+     "end": "2027-03-19",
+     "source": "https://news.seoul.go.kr/culture/archives/535498",
+     "checked_at": "2026-12-20",
+     "hours": "18:00–23:00",
+     "venue": "세종문화회관 외벽 미디어파사드",
+     "admission": "free"
     }
    ]
   },
@@ -7638,6 +7700,43 @@
      "source": "https://news.tf.co.kr/read/ogmeta/2137774.htm",
      "checked_at": "2026-11-12",
      "admission": "free"
+    }
+   ]
+  },
+  {
+   "id": "REG-KR-0919",
+   "kind": "exhibition",
+   "project_type": "media_facade",
+   "name_ko": "서울로미디어캔버스",
+   "country_iso2": "KR",
+   "kr_division": "seoul",
+   "city": "Seoul",
+   "city_ko": "서울특별시",
+   "timezone": "Asia/Seoul",
+   "confidence": "A",
+   "attach_to": "SEOUL005",
+   "address": "서울특별시 중구 만리재로 215",
+   "sources": [
+    {
+     "url": "https://news.seoul.go.kr/culture/archives/535092",
+     "kind": "official",
+     "publisher": "서울특별시",
+     "checked_at": "2026-12-20",
+     "method": "web_search",
+     "title": "2026 서울로미디어캔버스 네 번째 전시"
+    }
+   ],
+   "editions": [
+    {
+     "id": "2026-fourth",
+     "title": "2026 서울로미디어캔버스 네 번째 전시",
+     "start": "2026-12-01",
+     "end": "2027-02-28",
+     "source": "https://news.seoul.go.kr/culture/archives/535092",
+     "checked_at": "2026-12-20",
+     "hours": "18:00–23:00 (일몰에 따라 조정)",
+     "venue": "우리은행 중림동지점",
+     "admission": null
     }
    ]
   }

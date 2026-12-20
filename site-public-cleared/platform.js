@@ -58,7 +58,7 @@
     const box = document.getElementById('pfFeed'); if (!box) return
     try {
       const list = await api().posts({ kind, limit: 30 })
-      box.innerHTML = list.length ? list.map(postCard).join('') : `<p class="muted">${E(L('아직 공개된 글이 없어요.', 'Nothing published yet.'))}</p>`
+      box.innerHTML = list.length ? list.map(postCard).join('') : `<div class="community-welcome"><h3>${E(L('첫 기록을 함께 만들어 주세요','Be the first to share'))}</h3><p>${E(L('아직 이 게시판에는 검수 후 공개된 글이 없습니다. 방문 후기나 새로운 전시 정보를 남겨 주세요.','No approved posts yet. Share a visit or a new exhibition.'))}</p><div class="pf-actions"><a class="button" href="${api()?.user?.()?'#community/write':'#account'}">${E(L('기록 참여','Contribute'))}</a><a class="button subtle" href="#calendar">${E(L('전시·축제 찾아보기','Browse events'))}</a><a class="button subtle" href="#explore">${E(L('공간 탐색','Explore places'))}</a></div></div>`
     } catch (e) { box.innerHTML = `<p class="form-message">${E(errText(e))}</p>` }
   }
   function postPage(id) { return `<div id="pfPost" data-post="${E(id)}"><p class="muted">${E(L('불러오는 중…', 'Loading…'))}</p></div>` }

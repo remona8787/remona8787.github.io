@@ -33,7 +33,7 @@ export const EDITOR_KINDS = ['project_media', 'project_installation', 'architect
 // REG-<CC>-<4 digits>: records of the research registry (editorial/registry), so a reviewed photo, an edit or a
 // takedown can reach them too.
 const ID_RE = /^(?:Q[1-9]\d{0,11}|[A-Z]{2,12}\d{1,6}|CAT-[0-9A-Z]{1,13}|REG-[A-Z]{2}-\d{4}|ED-[a-z0-9-]{1,60}|X-[0-9A-Z]{1,13}|KTO-\d{1,12}|cand-[0-9a-z]{1,13}|new:[a-z0-9-]{1,60})$/
-const EDIT_FIELDS = ['name_ko', 'name_en', 'name_original', 'name_original_lang', 'country_iso2', 'city', 'city_ko', 'lat', 'lng', 'project_type', 'kr_region', 'official_url', 'description_ko', 'description_en', 'visit']
+const EDIT_FIELDS = ['name_ko', 'name_en', 'name_original', 'name_original_lang', 'country_iso2', 'city', 'city_ko', 'lat', 'lng', 'project_type', 'kr_region', 'official_url', 'description_ko', 'description_en', 'visit', 'address', 'location_precision', 'location_source']
 const VISIT_STATUS = new Set(['operating', 'seasonal', 'event_based', 'ended', 'inactive', 'demolished', 'unknown'])
 
 const text = (v, max = 300) => typeof v === 'string' && v.trim() ? v.replace(/\s+/g, ' ').trim().slice(0, max) : null
@@ -48,6 +48,8 @@ export function cleanFields(fields) {
     if (v === null) { out[k] = null; continue }
     switch (k) {
       case 'country_iso2': { const c = String(v).toUpperCase(); if (T.regionOf(c)) out[k] = c; else problems.push('bad_country_iso2'); break }
+      case 'location_precision': if (['exact','approximate'].includes(v)) out[k] = v; else problems.push('bad_location_precision'); break
+      case 'location_source': { const u = httpsUrl(v); if (u) out[k] = u; else problems.push('bad_location_source'); break }
       case 'lat': if (validLat(Number(v))) out.lat = Number(v); else problems.push('bad_lat'); break
       case 'lng': if (validLng(Number(v))) out.lng = Number(v); else problems.push('bad_lng'); break
       case 'project_type': if (T.valid('project_type', v)) out[k] = v; else problems.push('bad_project_type'); break
@@ -237,8 +239,8 @@ export function applyToProject(ed, p) {
       const f = e.fields
       const fs = p.field_sources || (p.field_sources = {})
       const put = (k, v) => { p[k] = v; if (v === null) delete fs[k]; else fs[k] = 'editorial' }
-      for (const k of ['name_ko', 'name_en', 'name_original', 'name_original_lang', 'country_iso2', 'city', 'city_ko', 'project_type', 'official_url', 'description_ko', 'description_en']) if (k in f) put(k, f[k])
-      if ('lat' in f) { put('latitude', f.lat); put('longitude', f.lng); p.location_precision = f.lat === null ? (p.city ? 'city' : 'unknown') : 'exact' }
+      for (const k of ['name_ko', 'name_en', 'name_original', 'name_original_lang', 'country_iso2', 'city', 'city_ko', 'project_type', 'official_url', 'description_ko', 'description_en', 'address']) if (k in f) put(k, f[k])
+      if ('lat' in f) { put('latitude', f.lat); put('longitude', f.lng); p.location_precision = f.lat === null ? (p.city ? 'city' : 'unknown') : f.location_precision || 'exact'; if (f.location_source) { fs.latitude = fs.longitude = 'editorial:location'; if (!p.sources.some(s => s.url === f.location_source)) p.sources.push({id:'editorial:location',kind:'reference',title:'Location reference',url:f.location_source,publisher:null}) } }
       if ('country_iso2' in f) p.region = f.country_iso2 ? T.regionOf(f.country_iso2) : null
       // kr_region: the edit wins over every derived rule (lib/korea.mjs krRegionOf reads kr_region_edit).
       if ('kr_region' in f) p.kr_region_edit = f.kr_region
