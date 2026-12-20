@@ -175,7 +175,7 @@ function need() {
   let page = 'home', id = ''
   // A search address carries its filters after "?" (site-public-cleared/search-state.js): "#explore?q=…".
   try { [page = 'home', id = ''] = decodeURIComponent((location.hash.slice(1) || 'home').split('?')[0]).split('/') } catch {}
-  if (page === 'calendar') ensureEvents()
+  if (['home','calendar','place'].includes(page)) ensureEvents()
   if (page === 'home' && home && homeStatusFile) ensureRunStatus()
   // The data page shows the collection status (v1.0.1): the same file, asked for only when home.json names it.
   if (page === 'data') (home ? Promise.resolve() : loadHome().then(() => publish(status))).then(() => { if (homeStatusFile) ensureRunStatus() }, () => {})
