@@ -418,12 +418,13 @@ export function fromHome(json, o = {}) {
     return places.get(p.place_id)
   }
   const list = (/** @type {any} */ v, n = 24) => (Array.isArray(v) ? v : []).slice(0, n).map(take).filter(Boolean)
-  const hero = (Array.isArray(json.hero) ? json.hero : []).slice(0, 8).map((/** @type {any} */ h) => {
+  const heroList = (v, n) => (Array.isArray(v) ? v : []).slice(0, n).map((/** @type {any} */ h) => {
     const p = take(h?.project ?? h?.id), img = ART.isRepresentative(h?.image) ? image(h?.image) : null
     // A hero slide needs media-active evidence: v0.18 a reviewed tier-1/2 image, before that a tier-1 one (the
     // reviewed hero list). Whether it is large enough for the slot is the app's call (its width and sizes).
     return p && img && (img.v18 ? img.tier <= 2 && img.approved === true : img.tier === 1) ? { place: p, image: img } : null
   }).filter(Boolean)
+  const hero = heroList(json.hero, 8), heroPool = heroList(json.hero_pool, 36)
   const group = (/** @type {any} */ v, /** @type {(k: any) => string|null} */ key, n = 24) => (Array.isArray(v) ? v : []).slice(0, n).map((/** @type {any} */ g) => {
     const k = key(g?.key), count = Number(g?.count)
     if (!k || !Number.isInteger(count) || count < 0) return null
@@ -448,7 +449,7 @@ export function fromHome(json, o = {}) {
   return {
     shape: v18 ? 'v18' : 'v17', build_id: text(json.build_id, 80), generated_at: time(json.generated_at),
     counts: { projects: count(c.projects), countries: count(c.countries), with_images: count(c.with_art_representative ?? c.with_images), kr: count(c.kr ?? c.korea), world: count(c.world ?? c.foreign) },
-    hero, krRegions: group(json.kr_regions, krKey, 8), krFeatured: list(json.kr_featured), krPrograms: list(json.kr_programs), world,
+    hero, heroPool, krRegions: group(json.kr_regions, krKey, 8), krFeatured: list(json.kr_featured), krPrograms: list(json.kr_programs), world,
     featured: list(json.featured), recent: list(json.recent, 12),
     regions: group(json.regions, voc('region')), types: group(json.types, voc('project_type')), themes,
     places: [...places.values()], media,

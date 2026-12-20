@@ -198,6 +198,16 @@ export function checkHome(h) {
   const known = h.projects && typeof h.projects === 'object' ? h.projects : {}
   const ref = (id, p) => need(typeof id === 'string' && id in known, p, 'names a project missing from projects')
   ;(h.hero || []).forEach((x, i) => { ref(x.project, `home.hero[${i}].project`); checkImage(x.image, `home.hero[${i}].image`, need, { maxTier: 2 }); need(x.image?.role === 'hero', `home.hero[${i}].image.role`, 'must be hero') })
+  if (h.hero_pool !== undefined && need(Array.isArray(h.hero_pool) && h.hero_pool.length <= 36, 'home.hero_pool', 'at most 36 approved hero candidates')) {
+    const seen = new Set()
+    h.hero_pool.forEach((x, i) => {
+      const p = `home.hero_pool[${i}]`
+      ref(x.project, p + '.project')
+      need(!seen.has(x.project), p + '.project', 'duplicate rotation project'); seen.add(x.project)
+      checkImage(x.image, p + '.image', need, { maxTier: 2 })
+      need(x.image?.role === 'hero' && x.image.approved === true && x.image.width >= 1600, p + '.image', 'reviewed high-resolution hero')
+    })
+  }
   // Korea first: at least 70 % Korean hero slides when any Korean one exists.
   const krHero = (h.hero || []).filter((x) => known[x.project]?.country_iso2 === 'KR').length
   need(!krHero || krHero / (h.hero || []).length >= 0.7 - 1e-9, 'home.hero', 'at least 70 % Korean when Korean heroes exist')

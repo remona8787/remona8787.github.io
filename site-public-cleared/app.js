@@ -265,8 +265,8 @@ function worldMap(ps){const pts=ps.filter(X.mappable);if(!pts.length)return '';c
 // else the designed placeholder or the LED graphic.
 function homeData(){const ds=window.AOL_DATASET;if(ds?.status==='ok'&&ds.home)return homeFrom(ds.home);if(ds?.status==='probing')return {source:'probing',hero:[],krRegions:[],krFeatured:[],krPrograms:[],world:{highlights:[],count:null},counts:{}};return homeLocal()}
 let homeMemo=null;function homeFrom(h){if(homeMemo&&homeMemo.h===h&&homeMemo.L===uiLang())return homeMemo.d;const known=h.places||[],kr=known.filter(X.isKR),lit=p=>!!photoFor(p,'home'),facade=p=>X.sectionOf(p)==='facade';let d;
- if(h.shape==='v18'){const regions=new Map((h.krRegions||[]).map(r=>[r.key,r]));d={source:'dataset',hero:h.hero||[],krRegions:KR_KEYS.map(k=>{const r=regions.get(k);return {key:k,count:r?r.count:null,image:r?.image?asMedia(r.image):null,place:r?.place||null}}),krFeatured:h.krFeatured||[],krPrograms:h.krPrograms||[],world:{highlights:h.world?.highlights||[],count:h.world?.count??h.counts?.world??null},counts:h.counts||{}}}
- else{const picks=[...(h.hero||[]).map(x=>x.place),...(h.featured||[]),...(h.recent||[]),...known].filter((p,i,a)=>p&&a.indexOf(p)===i),krPicks=picks.filter(X.isKR);d={source:'dataset',hero:h.hero||[],krRegions:KR_KEYS.map(k=>({key:k,count:null,image:null,place:kr.find(p=>X.krRegionOf(p)===k&&photoFor(p,'home','tile'))||null})),krFeatured:krPicks.filter(p=>facade(p)&&lit(p)),krPrograms:krPicks.filter(p=>!facade(p)&&lit(p)),world:{highlights:picks.filter(p=>!X.isKR(p)&&lit(p)),count:null},counts:h.counts||{}}}
+ if(h.shape==='v18'){const regions=new Map((h.krRegions||[]).map(r=>[r.key,r]));d={source:'dataset',hero:h.hero||[],heroPool:h.heroPool||[],krRegions:KR_KEYS.map(k=>{const r=regions.get(k);return {key:k,count:r?r.count:null,image:r?.image?asMedia(r.image):null,place:r?.place||null}}),krFeatured:h.krFeatured||[],krPrograms:h.krPrograms||[],world:{highlights:h.world?.highlights||[],count:h.world?.count??h.counts?.world??null},counts:h.counts||{}}}
+ else{const picks=[...(h.hero||[]).map(x=>x.place),...(h.featured||[]),...(h.recent||[]),...known].filter((p,i,a)=>p&&a.indexOf(p)===i),krPicks=picks.filter(X.isKR);d={source:'dataset',hero:h.hero||[],heroPool:h.heroPool||[],krRegions:KR_KEYS.map(k=>({key:k,count:null,image:null,place:kr.find(p=>X.krRegionOf(p)===k&&photoFor(p,'home','tile'))||null})),krFeatured:krPicks.filter(p=>facade(p)&&lit(p)),krPrograms:krPicks.filter(p=>!facade(p)&&lit(p)),world:{highlights:picks.filter(p=>!X.isKR(p)&&lit(p)),count:null},counts:h.counts||{}}}
  homeMemo={h,L:uiLang(),d};return d}
 function homeLocal(){const ps=allPlaces().filter(p=>p.origin!=='wikidata'),kr=ps.filter(X.isKR),lit=p=>!!photoFor(p,'home'),counts=countBy(kr,X.krRegionOf),pick=p=>lit(p)||p.MVP_priority==='A'||p.mvp_priority==='A';return {source:'local',hero:[],krRegions:KR_KEYS.map(k=>({key:k,count:counts.get(k)||0,image:null,place:kr.find(p=>X.krRegionOf(p)===k&&photoFor(p,'home','tile'))||null})),krFeatured:kr.filter(p=>X.sectionOf(p)==='facade'&&pick(p)).slice(0,7),krPrograms:kr.filter(p=>X.sectionOf(p)!=='facade'&&pick(p)).slice(0,8),world:{highlights:ps.filter(p=>!X.isKR(p)&&lit(p)).slice(0,6),count:ps.length-kr.length},counts:{projects:ps.length,kr:kr.length,world:ps.length-kr.length,countries:new Set(ps.map(p=>X.region(p).iso).filter(Boolean)).size}}}
 // Collection health (v1.0.1), from status.json: hours since the collector last checked its sources, on a six-hour
@@ -303,10 +303,8 @@ function homeIntro(h){const n=h.counts?.projects,en=uiLang()==='en',label=(ko,en
 // A portrait screen shows the hero 64vh tall and cropped to the screen's width: at most 1920 px there (a 3840 px
 // rendition made the live phone home page 5 MB, LCP 7.1 s, 2026-10-27); wide screens keep up to 3840 px.
 const portraitHero=()=>typeof matchMedia==='function'&&matchMedia('(max-aspect-ratio: 1/1)').matches;
-// The banner: up to three work photos of different types (and countries), Korean projects only whenever there is one
-// (the owner asked for Korean photos in the banner, not the Canadian one). On a phone the lead photo is at most 1920 px:
-// a 3840 px rendition made the live phone home page load 5 MB (LCP 7.1 s, 2026-10-27).
-function heroSlides(h){const ok=(h.hero||[]).filter(s=>s?.place&&s.image&&window.AOLArtPhotos.isPremium(asMedia(s.image))&&widest(asMedia(s.image))>=SLOT_MIN.hero),kr=ok.filter(s=>X.isKR(s.place)),candidates=kr.length?kr:ok,chosen=[],countries=new Set(),types=new Set();while(candidates.length&&chosen.length<3){candidates.sort((a,b)=>(Number(!countries.has(X.region(b.place).iso))*2+Number(!types.has(X.typeOf(b.place))))-(Number(!countries.has(X.region(a.place).iso))*2+Number(!types.has(X.typeOf(a.place)))));const next=candidates.shift();chosen.push(next);countries.add(X.region(next.place).iso);types.add(X.typeOf(next.place))}return chosen}
+// The current banner rotates verified, high-resolution actual work photos every three KST days.
+function heroSlides(h){const valid=s=>s?.place&&s.image&&window.AOLArtPhotos.isPremium(asMedia(s.image))&&widest(asMedia(s.image))>=SLOT_MIN.hero,pool=(h.heroPool||[]).filter(valid);if(pool.length)return C.rotateHeroSlides(pool);const ok=(h.hero||[]).filter(valid),kr=ok.filter(s=>X.isKR(s.place)),candidates=kr.length?kr:ok,chosen=[],countries=new Set(),types=new Set();while(candidates.length&&chosen.length<3){candidates.sort((a,b)=>(Number(!countries.has(X.region(b.place).iso))*2+Number(!types.has(X.typeOf(b.place))))-(Number(!countries.has(X.region(a.place).iso))*2+Number(!types.has(X.typeOf(a.place)))));const next=candidates.shift();chosen.push(next);countries.add(X.region(next.place).iso);types.add(X.typeOf(next.place))}return chosen}
 function homeHero(h){const slides=heroSlides(h);
  if(!slides.length)return `<section class="hero hero-generative" aria-label="${E(t('home.heroLabel'))}">${homeIntro(h)}<div class="hero-stage"><canvas class="led-canvas" data-led="hero" aria-hidden="true"></canvas><p class="hero-graphic-note">${E(t('home.graphic'))}</p></div></section>`;
  const n=slides.length;
@@ -314,10 +312,11 @@ function homeHero(h){const slides=heroSlides(h);
 // The home stage (styles.css 7 Home, 13 Motion): one photo at a time, a crossfade every 6.5 s with a progress bar per
 // photo (each a button), a pause button and swipe. It waits while the stage is off screen or the tab hidden, and does
 // not advance by itself under reduced motion. Hidden photos are inert, so their links leave the tab order.
-let heroTimer=0,heroIO=null,heroRun=null
+let heroTimer=0,heroRefreshTimer=0,heroIO=null,heroRun=null,heroBucket=null
 function heroMount(){
- clearTimeout(heroTimer);heroIO?.disconnect?.();heroIO=null;heroRun=null
+ clearTimeout(heroTimer);clearTimeout(heroRefreshTimer);heroIO?.disconnect?.();heroIO=null;heroRun=null;heroBucket=null
  const hero=document.querySelector?.('#view .hero-gallery'),track=hero?.querySelector?.('#heroTrack');if(!track?.querySelectorAll)return
+ heroBucket=C.heroRotationBucket();heroRefreshTimer=setTimeout(()=>{if(pagePath()[0]==='home')render()},Math.max(100,C.nextHeroRotation()-Date.now()+100))
  const slides=[...track.querySelectorAll('.hero-slide')],dots=[...hero.querySelectorAll('[data-hero-go]')],pause=hero.querySelector('[data-hero-pause]'),stage=hero.querySelector('.hero-stage'),n=slides.length,ms=6500
  if(n<2)return
  let i=0,visible=true,playing=!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches,swiped=false,x0=null,y0=0
@@ -335,7 +334,7 @@ function heroMount(){
  if(typeof IntersectionObserver==='function'){heroIO=new IntersectionObserver(es=>{visible=es[es.length-1]?.isIntersecting!==false;run()},{threshold:.2});heroIO.observe(hero)}
  heroRun=run;setPlaying(playing)
 }
-document.addEventListener?.('visibilitychange',()=>heroRun?.())
+document.addEventListener?.('visibilitychange',()=>{if(!document.hidden&&heroBucket!==null&&C.heroRotationBucket()!==heroBucket&&pagePath()[0]==='home'){render();return}heroRun?.()})
 function homeSkeleton(){return `<section class="home-section" aria-busy="true"><div class="section-head home-head"><span class="sk sk-line w40" aria-hidden="true"></span></div><div class="kr-grid" aria-hidden="true">${'<span class="sk sk-tile"></span>'.repeat(8)}</div></section>`}
 // Featured: one large lead (a photo big enough for it, else the first card with one) and four beside it.
 function featureGrid(list){const lead=list.find(p=>photoFor(p,'home','lead'))||list[0],rest=list.filter(p=>p!==lead).slice(0,4);return `<div class="feature-grid">${card(lead,{surface:'home',slot:photoFor(lead,'home','lead')?'lead':'card',cls:'feature-lead',sizes:'(min-width:1024px) 50vw, 100vw',base:960})}${rest.map(p=>card(p,{surface:'home',sizes:'(min-width:1024px) 25vw, 50vw'})).join('')}</div>`}

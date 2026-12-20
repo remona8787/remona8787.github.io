@@ -99,6 +99,11 @@ test('home.json v0.18: Korea first (hero ≥ 70 % Korean, eight regions, feature
   const krHero = home.hero.filter((h) => home.projects[h.project].country_iso2 === 'KR').length
   assert.ok(krHero >= 1, 'a Korean hero exists in this world')
   assert.ok(krHero / home.hero.length >= 0.7, `${krHero} of ${home.hero.length} hero slides are Korean`)
+  assert.ok(home.hero_pool.length >= home.hero.length)
+  assert.ok(home.hero_pool.every(h => h.image.approved === true && h.image.tier <= 2 && h.image.width >= 1600 && home.projects[h.project]))
+  assert.equal(new Set(home.hero_pool.map(h => h.project)).size, home.hero_pool.length)
+  assert.ok(checkHome({ ...home, hero_pool: [{ ...home.hero_pool[0], image: { ...home.hero_pool[0].image, approved: false } }] }).length > 0)
+
   assert.equal(home.kr_regions.length, 8)
   assert.deepEqual(home.kr_regions.map((g) => g.key), KR_REGIONS)
   assert.equal(home.kr_regions.reduce((n, g) => n + g.count, 0), rs.filter((r) => r.kr_region).length)

@@ -7,6 +7,16 @@ function safeURL(value){try{const u=new URL(value);return ['https:','http:'].inc
 function today(now=new Date()){return new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(now)}
 function validDate(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s}
 function days(a,b){return Math.floor((Date.parse(b)-Date.parse(a))/86400000)}
+// A new set of three at midnight in Asia/Seoul, every three calendar days from launch.
+const HERO_ROTATION_EPOCH=Date.UTC(2026,11,20)-9*3600000,HERO_ROTATION_MS=3*86400000;
+function heroRotationBucket(now=Date.now()){return Math.floor((Number(now)-HERO_ROTATION_EPOCH)/HERO_ROTATION_MS)}
+function nextHeroRotation(now=Date.now()){return HERO_ROTATION_EPOCH+(heroRotationBucket(now)+1)*HERO_ROTATION_MS}
+function rotateHeroSlides(slides,now=Date.now()){
+ const unique=[...new Map(slides.map(s=>[s.place.place_id,s])).values()],n=unique.length;
+ if(!n)return [];
+ const start=((heroRotationBucket(now)*3%n)+n)%n;
+ return Array.from({length:Math.min(n,3)},(_,i)=>unique[(start+i)%n]);
+}
 function freshness(p,date=today()){
  const checked=p.verified_at,age=validDate(checked)?days(checked,date):null,ttl=Number(p.refresh_days)||30;
  if(p.origin==='wikidata')return {key:'unverified',label:'검색 후보 · 미검토',tone:'warn',age:null};
@@ -90,5 +100,5 @@ function ics(route,lookup){
  // RFC5545: fold at 75 octets, never split a Unicode code point.
  return lines.map(line=>{let s='',n=0;for(const ch of line){const bytes=new TextEncoder().encode(ch).length;if(n+bytes>75){s+='\r\n ';n=1}s+=ch;n+=bytes}return s}).join('\r\n')+'\r\n';
 }
-return {VERSION,KEY,esc,safeURL,today,validDate,days,freshness,coords,commonsSrcset,THUMB_WIDTHS,filterPlaces,empty,id,validate,read,write,csv,ics};
+return {VERSION,KEY,esc,safeURL,today,validDate,days,heroRotationBucket,nextHeroRotation,rotateHeroSlides,freshness,coords,commonsSrcset,THUMB_WIDTHS,filterPlaces,empty,id,validate,read,write,csv,ics};
 });

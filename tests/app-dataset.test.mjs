@@ -254,6 +254,10 @@ test('home.json v0.18: hero, Korean regions, featured and programmes, the world 
   // Korean hero slides first; each a reviewed tier-1/2 image.
   assert.equal(h.hero[0].place.country_iso2, 'KR')
   assert.ok(h.hero.every(x => x.image.tier <= 2 && x.image.approved === true))
+  const pool = R.fromHome({ ...d.home, hero_pool: [...d.home.hero, { ...d.home.hero[0], image: { ...d.home.hero[0].image, approved: false } }] })
+  assert.equal(pool.heroPool.length, h.hero.length)
+  assert.ok(pool.heroPool.every(x => x.image.approved === true))
+
   // A hero image without the editorial verdict is not a slide (v0.18); a v0.17 one needs tier 1.
   assert.equal(R.fromHome({ ...d.home, hero: [{ project: d.home.hero[0].project, image: { ...d.home.hero[0].image, approved: null } }] }).hero.length, 0)
   const v17 = R.fromHome(siteData(RECORDS, { home: 'v17' }).home)

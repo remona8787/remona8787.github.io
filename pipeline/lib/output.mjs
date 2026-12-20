@@ -300,6 +300,7 @@ const VISIT_FIRST = { operating: 0, seasonal: 1, event_based: 2 }
  * home.json (docs/STATIC_ARCHIVE.md v0.18 "Home and navigation"): Korean first.
  *  - hero: approved hero images (tier 1–2, editorial/hero.json, set_hero or approve_image); at least 70 % Korean when
  *    any Korean hero exists (foreign slides ≤ 3/7 of the Korean ones);
+ *  - hero_pool: wider reviewed high-resolution pool for the three-day banner rotation (legacy hero stays Korea-first);
  *  - kr_regions: the eight Korean regions with counts, a representative image and their top projects;
  *  - kr_featured: Korean projects by the strength of their home image (then curated ones without one: the designed
  *    placeholder, never a daytime photo);
@@ -328,6 +329,20 @@ export function buildHome(records, picks, { buildId, generatedAt, heroMax = 6, f
   const worldN = krN ? Math.min(worldHeroes.length, heroMax - krN, Math.floor(krN * (1 - krShare) / krShare)) : Math.min(worldHeroes.length, heroMax)
   const hero = [...krHeroes.slice(0, krN), ...worldHeroes.slice(0, worldN)].map((r) => { const img = picks.get(r.id).hero; return { project: name(r, img), image: imageOut(img) } })
   const heroIds = new Set(hero.map((h) => h.project))
+  // Editorial launch order: visually reviewed actual photographs: Bright Brussels, Urba Morphic, Boseong;
+  // then other reviewed light-art and projection-mapping works (not generated or unapproved images).
+  // Keep this initial order stable across collection runs, and include additional approved projects automatically.
+  const launchOrder = ['Q63319303', 'CAT-1GGUXSH', 'CAT-0AEBIPR', 'CAT-0QJFC3C', 'CAT-06RUPY4', 'CAT-080XNRV', 'CAT-14IPYSX', 'CAT-1OKTAW1', 'Q12618343', 'Q4173984']
+  const order = new Map(launchOrder.map((id, i) => [id, i]))
+  const rotationHeroes = heroes.filter(r => {
+    const img = picks.get(r.id).hero
+    return img.approved === true && img.tier <= 2 && img.width >= 1600
+  }).sort((a, b) => (order.get(a.id) ?? 999) - (order.get(b.id) ?? 999) || compareStrings(a.id, b.id))
+  const heroPool = rotationHeroes.slice(0, 36).map(r => {
+    const img = picks.get(r.id).hero
+    return { project: name(r, img), image: imageOut(img) }
+  })
+
 
   // Korean featured: the strongest home images, then curated places without one (placeholder).
   const krFeatured = []
@@ -386,7 +401,7 @@ export function buildHome(records, picks, { buildId, generatedAt, heroMax = 6, f
       by_kr_region: Object.fromEntries(T.keys('kr_region').map((k) => [k, records.filter((r) => r.kr_region === k).length])),
       by_kr_division: Object.fromEntries(KR_DIVISION_KEYS.map((k) => [k, records.filter((r) => r.kr_division === k).length])),
     },
-    hero, kr_regions: krRegions, kr_featured: krFeatured, kr_programs: krPrograms,
+    hero, hero_pool: heroPool, kr_regions: krRegions, kr_featured: krFeatured, kr_programs: krPrograms,
     world: { highlights: worldHighlights, count: records.length - korea.length, countries: new Set(records.filter((r) => !kr(r)).map((r) => r.country_iso2)).size },
     featured, regions, types, themes: [], recent, projects,
     // v0.26: the collector's status (when it last checked, when the data last changed), read by the home page.
