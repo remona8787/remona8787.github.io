@@ -197,7 +197,7 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
       const backend = !view?.querySelector('[data-platform="not-configured"]')
       if (name === 'account') return { backend, sign_up_form: !!view?.querySelector('#authForm'), consent: !!view?.querySelector('#authForm input[name=consent]') }
       const error = [...(view?.querySelectorAll('.form-message') || [])].map((e) => e.textContent.trim()).filter(Boolean)[0] || null
-      return { backend, menu: !!document.querySelector('#navigation a[href="#community"]'), posts: view?.querySelectorAll('.pf-cards > *').length ?? 0, empty: /아직 공개된 글이 없어요/.test(text), error }
+      return { backend, menu: !!document.querySelector('#navigation a[href="#community"], #moreMenu a[href="#community"]'), posts: view?.querySelectorAll('.pf-cards > *').length ?? 0, empty: /아직 공개된 글이 없어요/.test(text), error }
     }, screen.name).catch((e) => ({ error: String(e?.message || e).slice(0, 200) }))
     // Creator portraits belong inside [data-creator-portrait]; everything else on the page is checked against the record.
     if (screen.project) r.page_images = await page.evaluate(() => {
@@ -217,6 +217,19 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
         calendar_present: location.hash.split('?')[0] === '#calendar' ? !!document.querySelector('#view h1') : null,
         comparison_present: location.hash.split('?')[0] === '#data' ? !!document.querySelector('#caseCompare') : null,
       }))
+    }
+    if (screen.name === 'data') {
+      await page.locator('[data-compare-pick]').first().waitFor({timeout:15000})
+      const contrast = await page.locator('[data-compare-jump]').evaluate(el=>{
+        const style=getComputedStyle(el),rgb=s=>s.match(/\d+(?:\.\d+)?/g).slice(0,3).map(Number),lum=c=>rgb(c).map(x=>{x/=255;return x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4}).reduce((n,x,i)=>n+x*[.2126,.7152,.0722][i],0),a=lum(style.color),b=lum(style.backgroundColor);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)
+      })
+      await page.locator('[data-compare-pick]').first().click({timeout:5000})
+      await page.locator('#compareSearch').fill('DDP')
+      await page.locator('[data-compare-choice]:not([disabled])').first().click({timeout:10000})
+      const selected=await page.locator('.comparison-table').count()>0
+      await page.locator('[data-compare-remove]').first().click({timeout:5000})
+      r.compare_ux={contrast:Math.round(contrast*100)/100,selected,cleared:await page.locator('.comparison-table').count()===0,ok:contrast>=4.5&&selected}
+      r.compare_ux.ok=r.compare_ux.ok&&r.compare_ux.cleared
     }
     if (screen.name === 'home') {
       const geometry = () => page.evaluate(() => {
@@ -269,6 +282,8 @@ export function summarize(pages) {
     pages: pages.length,
     responsive_overflow: pages.filter(p => p.responsive?.overflow).map(p => `${p.viewport}-${p.page}`),
     hero_layout: Object.fromEntries(pages.filter(p => p.hero_layout).map(p => [p.viewport, p.hero_layout])),
+    comparison_ux: Object.fromEntries(pages.filter(p=>p.compare_ux).map(p=>[p.viewport,p.compare_ux])),
+    comparison_ux_failed: pages.filter(p=>p.page==='data'&&!p.compare_ux?.ok).map(p=>p.viewport),
     hero_layout_failed: pages.filter(p => p.page === 'home' && p.hero_layout && !p.hero_layout.ok).map(p => p.viewport),
     loaded: pages.filter((p) => p.ok).length,
     console_errors: sum((p) => p.console_errors.length + p.page_errors.length),
@@ -344,7 +359,7 @@ export async function verifyLive({ site, outDir, buildId = null, deployId = null
     schema: 1, site: base, started_at: startedAt, finished_at: new Date().toISOString(),
     expected: { build_id: buildId, deploy_id: deployId }, wait, detail_project: detailId,
     viewports: VIEWPORTS.map(({ name, width, height, deviceScaleFactor }) => ({ name, width, height, device_scale_factor: deviceScaleFactor })),
-    summary: { ...summary, cold_first_load: coldFirstLoad, admin_data_public: adminPublic, ok: wait.ok && pages.length > 0 && summary.loaded === pages.length && adminPublic !== true && summary.hero_layout_failed.length === 0 },
+    summary: { ...summary, cold_first_load: coldFirstLoad, admin_data_public: adminPublic, ok: wait.ok && pages.length > 0 && summary.loaded === pages.length && adminPublic !== true && summary.hero_layout_failed.length === 0 && summary.comparison_ux_failed.length === 0 },
     pages,
   }
   await writeFile(path.join(outDir, 'report.json'), JSON.stringify(report, null, 1) + '\n')

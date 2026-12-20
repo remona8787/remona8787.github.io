@@ -2402,3 +2402,34 @@ a.group-row:hover .row-chev{transform:translateX(3px)}
  .hero-photo-link{aspect-ratio:16/9}
  .hero-plate{padding:9px 10px}
 }
+
+/* Visitor audit, 2026-12-21: contrast, compact cards, and searchable comparison. */
+@media screen {
+.data-scope .data-compare-jump{color:#fff!important;background:#37316c!important;border-color:#37316c}
+.data-scope .data-compare-jump:hover{background:#27214e!important}
+.card-compare{display:inline-flex;align-items:center;gap:5px;min-height:44px;max-width:100%;color:var(--text);font-size:.79rem;font-weight:650;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.card-compare .icon{width:15px;height:15px;flex:none}
+.comparison-slot{min-width:0;display:grid;align-content:start;gap:5px}
+.comparison-slot>span{font-size:.85rem;font-weight:650}
+.comparison-slot>.button{width:100%;justify-content:flex-start;white-space:normal;text-align:left;min-width:0;min-height:44px;overflow-wrap:anywhere}
+.comparison-slot>.text-link{min-height:44px}
+.coverage-line.coverage-unknown{grid-template-columns:minmax(90px,1fr) minmax(0,2fr)}
+.coverage-unknown>span:last-child{font-size:.8rem;overflow-wrap:anywhere}
+.saved-event-panel{padding:16px;border:1px solid var(--line);border-radius:12px;margin:16px 0;background:var(--surface)}
+.saved-event-panel h2{font-size:1rem}
+.saved-event-panel p{margin:8px 0;line-height:1.55}
+.visitor-no-current,.visitor-record-period{font-size:.82rem;line-height:1.5;color:var(--text-muted)}
+#compareResults{max-height:min(56vh,440px);overflow-y:auto}
+#compareResults .pick-row{min-height:52px;white-space:normal}
+:where(.card-compare,.data-compare-jump,.comparison-slot .button,.comparison-slot .text-link):focus-visible{outline:3px solid #9478d8;outline-offset:3px}
+@media(max-width:599px){
+.hero-title{font-size:clamp(1.72rem,6.5vw,2.18rem);line-height:1.18}
+.hero.hero-gallery,.hero.hero-generative{min-height:0}
+.hero-photo-link{aspect-ratio:16/9}
+.comparison-selects{grid-template-columns:1fr;gap:9px}
+.comparison-slot{grid-template-columns:3.5rem minmax(0,1fr) auto;align-items:center}
+.comparison-slot>.text-link{padding:5px}
+.card-compare{font-size:.76rem}
+}
+@media(prefers-reduced-motion:reduce){.hero-slide,.hero-img,.hero-controls,.hero-title{transition:none!important;animation:none!important}}
+}
