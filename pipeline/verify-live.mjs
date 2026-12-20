@@ -214,8 +214,8 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
         document: document.documentElement.scrollWidth,
         overflow: document.documentElement.scrollWidth > document.documentElement.clientWidth + 2,
         navigation: [...document.querySelectorAll('#navigation a[href]')].filter(a => a.getClientRects().length && getComputedStyle(a).visibility !== 'hidden').map(a => a.getAttribute('href')),
-        calendar_present: location.hash === '#calendar' ? !!document.querySelector('#view h1') : null,
-        comparison_present: location.hash === '#data' ? !!document.querySelector('#caseCompare') : null,
+        calendar_present: location.hash.split('?')[0] === '#calendar' ? !!document.querySelector('#view h1') : null,
+        comparison_present: location.hash.split('?')[0] === '#data' ? !!document.querySelector('#caseCompare') : null,
       }))
     }
     if (screen.name === 'home') {

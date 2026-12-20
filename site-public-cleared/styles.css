@@ -2390,3 +2390,15 @@ a.group-row:hover .row-chev{transform:translateX(3px)}
   #events .chip{min-height:44px}
  }
 }
+
+@media screen and (max-width:359px){
+ .hero.hero-gallery,.hero.hero-generative{gap:12px;padding-top:calc(var(--topbar-h) + env(safe-area-inset-top) + 10px);padding-bottom:16px}
+ .hero-copy{gap:7px}
+ .hero-kicker{margin-bottom:6px}
+ .hero-lede{font-size:.88rem;line-height:1.45}
+ .hero-stats{margin-top:6px}
+ .hero-search{margin-top:8px}
+ .hero-actions{margin-top:6px}
+ .hero-photo-link{aspect-ratio:16/9}
+ .hero-plate{padding:9px 10px}
+}
