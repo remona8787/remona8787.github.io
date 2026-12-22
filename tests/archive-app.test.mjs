@@ -198,7 +198,7 @@ test('export: CSV with a BOM, the warning line and provenance columns; JSON with
   assert.match(json.meta.warning, /may be wrong/)
   assert.match(json.meta.licenses.wikidata, /CC0/)
   assert.match(json.meta.licenses.commons, /per file/)
-  assert.match(json.meta.licenses.editorial, /운영자 확정 필요/)
+  assert.match(json.meta.licenses.editorial, /CC BY 4\.0/)
   assert.deepEqual(json.meta.data_dictionary.map(d => d.field), X.EXPORT_FIELDS.map(f => f[0]))
   assert.ok(json.meta.data_dictionary.every(d => d.type && d.description))
   assert.ok(json.meta.data_dictionary.every(d => !/[가-힣]/.test(d.type + d.description)), 'the English dictionary is English; types are language-neutral')

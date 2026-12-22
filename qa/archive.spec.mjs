@@ -368,7 +368,7 @@ test('research data page: statistics of the filtered set; CSV and JSON exports c
  expect(json.meta.warning).toBe(X.WARNING.ko);
  expect(json.meta.licenses.wikidata).toContain('CC0');
  expect(json.meta.licenses.commons).toContain('파일마다 다름');
- expect(json.meta.licenses.editorial).toContain('운영자 확정 필요');
+ expect(json.meta.licenses.editorial).toContain('CC BY 4.0');
  expect(json.meta.data_dictionary.map(d=>d.field)).toEqual(X.EXPORT_FIELDS.map(f=>f[0]));
  expect(json.meta.citation).toContain(`${europe.length}곳`);
  expect(json.projects.map(p=>p.place_id).sort()).toEqual(europe.map(p=>p.place_id).sort());

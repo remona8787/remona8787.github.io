@@ -19,8 +19,8 @@
 // and data/research/latest.json, which names the current version and the checksum of each file.
 // The version is the dataset's build id and the package format (<build id>-p<format>), so a version names exactly one
 // dataset in one file layout and never changes; a new format is a new version of the same data. Earlier versions stay in the
-// history of the site's main branch. Editorial summaries (summary_ko/summary_en) are left out until the operator sets
-// their terms of use; images are listed with their own licence and author, never copied.
+// history of the site's main branch. Editorial summaries (summary_ko/summary_en) are left out (on the site
+// they are CC BY 4.0, the operator's decision of 2026-12-22); images are listed with their own licence and author, never copied.
 // Pure and deterministic: the same dataset gives byte-identical files (no clock, no network, no file access).
 //
 // Module: researchPackage(datasetFiles, {previous, siteURL}) → Map(path → string, or Buffer for archive.xlsx)
@@ -37,8 +37,8 @@ const DATASET_ID = 'light-architecture-archive'
 const TITLE = '빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋'
 const str = (/** @type {any} */ v) => typeof v === 'string' ? v : Buffer.isBuffer(v) ? v.toString('utf8') : String(v ?? '')
 // The package format: raised whenever the files or their columns change (1: projects, sources, images; 2: kind, status,
-// field confidence, relations, events, agents, archive.xlsx).
-export const PACKAGE_FORMAT = 3
+// field confidence, relations, events, agents, archive.xlsx; 4: the editorial part is CC BY 4.0).
+export const PACKAGE_FORMAT = 4
 export const packageVersion = (/** @type {string} */ buildId) => `${buildId}-p${PACKAGE_FORMAT}`
 const sha256 = (/** @type {string|Buffer} */ s) => createHash('sha256').update(s).digest('hex')
 
@@ -294,7 +294,7 @@ export function researchPackage(datasetFiles, { previous = null, siteURL = 'http
     profile: 'tabular-data-package', id: `${DATASET_ID}@${version}`, name: DATASET_ID, title: TITLE, version, build_id: buildId, package_format: PACKAGE_FORMAT, created, data_as_of: asOf,
     homepage: site + '/', description: '미디어파사드·건축 미디어아트·빛 설치 작품의 사실 정보(이름, 유형, 위치, 연도, 운영 상태, 식별자, 출처, 필드별 신뢰도), 레코드 사이의 관계, 공공 행사 정보, 공개 이미지의 저작권 정보. 편집부 해설문과 이미지 파일은 포함하지 않습니다.',
     counts: { projects: rows.length, with_coordinates: geo.features.length, sources: sources.length, images: images.length, relations: relations.length, events: events.length, agents: agents.length, agents_by_type: Object.fromEntries(AGENT_TYPE_ORDER.concat('other').map((t) => [t, agents.filter((a) => a.entity_type === t).length]).filter(([, n]) => n)), by_country: count('country_iso2'), by_kr_region: count('kr_region'), by_type: count('project_type'), by_kind: count('kind'), by_status: count('status') },
-    licenses: [{ name: 'CC0-1.0', path: 'https://creativecommons.org/publicdomain/zero/1.0/', title: 'Wikidata에서 온 사실 정보' }, { name: 'other', title: '그 밖의 출처: sources.csv의 각 출처 조건, 이미지는 images.csv의 각 라이선스' }],
+    licenses: [{ name: 'CC0-1.0', path: 'https://creativecommons.org/publicdomain/zero/1.0/', title: 'Wikidata에서 온 사실 정보' }, { name: 'CC-BY-4.0', path: 'https://creativecommons.org/licenses/by/4.0/', title: '빛의 건축 편집부가 만든 분류와 입력값' }, { name: 'other', title: '그 밖의 출처: sources.csv의 각 출처 조건, 이미지는 images.csv의 각 라이선스' }],
     sources: [{ title: 'Wikidata', path: 'https://www.wikidata.org/' }, { title: 'Wikimedia Commons', path: 'https://commons.wikimedia.org/' }, { title: 'Wikipedia', path: 'https://www.wikipedia.org/' }, { title: '빛의 건축 편집부 수록 레코드', path: site + '/' }, ...(events.length ? [{ title: '공공 행사 데이터 (events.csv의 source_dataset·license)', path: site + '/' }] : [])],
     citation, ...(changes ? { changes: { from: changes.from, added: changes.added.length, removed: changes.removed.length, changed: changes.changed.length } } : {}),
     resources: [
@@ -339,12 +339,13 @@ projects.csv · projects.json · projects.geojson · sources.csv · images.csv �
 - \`confidence_*\` 열은 유형·지역·날짜·작가·건축가·좌표가 어디서 왔는지 나타냅니다: sourced(출처가 밝힘), inferred(규칙으로 추정한 값이라 확인 필요), editorial(편집부 입력), unknown(자료 없음).
 - \`status\`는 출처가 진행 상태를 밝힌 경우에만 unknown이 아니며, 그 출처는 \`status_source\`에 있습니다.
 - 이미지는 자동 규칙(동일성·관련성·권리)을 통과한 것만 실립니다. 사람의 육안 검수를 거쳤다는 뜻은 아닙니다.
-- 편집부 해설문(summary)은 이용 조건이 정해질 때까지 이 데이터셋에 넣지 않습니다.
+- 편집부 해설문(summary)은 이 데이터셋에 들어 있지 않습니다. 사이트에 실린 해설문은 CC BY 4.0입니다.
 - CSV에서 \`=\`, \`+\`, \`-\`, \`@\`로 시작하는 텍스트는 스프레드시트가 수식으로 실행하지 않도록 앞에 \`'\`를 붙였습니다.
 
 ## 이용 조건
 
 - Wikidata에서 온 사실 정보는 CC0 1.0입니다.
+- 빛의 건축 편집부가 만든 분류와 입력값은 CC BY 4.0입니다. 아래 인용 문구로 출처를 밝혀 주세요.
 - 그 밖의 정보는 sources.csv에 적힌 각 출처의 조건을 따릅니다.
 - events.csv의 행사 정보는 행마다 적힌 원천 데이터셋·출처 및 라이선스를 따릅니다. 라이선스 공란은 이용 허락이 확인되지 않았음을 뜻하며, 외부 자료의 재사용 권리를 보장하지 않습니다.
 - 이미지는 이 데이터셋에 들어 있지 않습니다. 쓰려면 images.csv의 원본 페이지에서 저작자와 라이선스를 확인하고 그 조건을 지켜야 합니다. \`commercial_use\`가 false인 이미지는 상업적으로 이용할 수 없습니다.

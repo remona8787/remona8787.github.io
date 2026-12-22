@@ -71,3 +71,11 @@ test('the Big Roof: seats and banners are blocked, the lit roof is approved', as
   assert.equal(ed.imageApprovals.get('REG-KR-0049|Busan Cinema Center.jpg'), true)
   assert.ok(readdirSync(new URL('../editorial/decisions', import.meta.url)).length > 0)
 })
+test('the licence of editorial texts is decided, and the help pages describe the member features the site has', async () => {
+  const read = (f) => import('node:fs/promises').then((m) => m.readFile(new URL('../site-public-cleared/' + f, import.meta.url), 'utf8'))
+  for (const f of ['i18n.js', 'catalog.js', 'about.html']) { const s = await read(f); assert.match(s, /CC BY 4\.0/); assert.doesNotMatch(s, /운영자 확정 필요/) }
+  const support = await read('support.html'), del = await read('delete-account.html'), account = await read('account.js')
+  assert.doesNotMatch(support + del, /로그인 기능이 없|회원 계정이 없/)
+  for (const label of ['계정 및 서버 기록 삭제']) assert.ok(del.includes(label) && account.includes(label), 'the page names the real button')
+  assert.ok(support.includes('비회원 기록 이관') && account.includes('비회원 기록 이관'))
+})
