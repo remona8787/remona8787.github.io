@@ -69,6 +69,27 @@ test('Openverse: a failed search answers with the last answer to the same query 
   assert.equal(seen.length, 1)
 })
 
+test('Openverse: with the allowance spent (offline), no request; the cached answer, fresh or expired, still comes back', async () => {
+  // 2026-12-17..21: anon_search reached 0 part-way through runs and the projects after that point lost their approved photos.
+  const env = fixtureEnvironment()
+  const cache = new Cache({ clock: env.clock })
+  const c = createClient({ fetch: env.fetch, clock: env.clock, sleep: env.sleep, cache })
+  const first = await openverseSearch(c, 'lotte world tower', { cache })
+  assert.ok(first.length)
+  let requests = 0
+  const counting = createClient({ fetch: async () => { requests++; return new Response('{}', { status: 200 }) }, clock: env.clock, sleep: env.sleep, cache })
+  const seen = []
+  const fresh = await openverseSearch(counting, 'lotte world tower', { cache, offline: true, onStale: (e) => seen.push(String(e.message)) })
+  assert.deepEqual(fresh.map((x) => x.source_id), first.map((x) => x.source_id))
+  assert.equal(seen.length, 0, 'a fresh answer is not stale')
+  env.advance(20 * 24 * 3600e3)
+  const old = await openverseSearch(counting, 'lotte world tower', { cache, offline: true, onStale: (e) => seen.push(String(e.message)) })
+  assert.deepEqual(old.map((x) => x.source_id), first.map((x) => x.source_id))
+  assert.equal(seen.length, 1, 'an expired answer is marked stale')
+  assert.deepEqual(await openverseSearch(counting, 'a query never asked', { cache, offline: true }), [], 'nothing cached: no candidates, no error')
+  assert.equal(requests, 0, 'offline never asks')
+})
+
 test('Flickr: licence ids from the live licence list, a bounding box around the project, every size up to the original', async () => {
   const { env, c } = client()
   const lic = await flickrLicenses(c, FIXTURE_ENV.FLICKR_API_KEY, {})

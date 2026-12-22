@@ -74,8 +74,18 @@ export function openverseCandidate(r) {
   }
 }
 
-/** Openverse search (anonymous unless keyed). The answer's rate-limit headers are kept: available 0 stops the run's searches. */
-export async function openverseSearch(client, q, { cache, env = {}, ttlHours = 336, limits = null, onStale = null } = {}) {
+/** Openverse search (anonymous unless keyed). The answer's rate-limit headers are kept: available 0 stops the run's new requests (offline: cached answers only). */
+export async function openverseSearch(client, q, { cache, env = {}, ttlHours = 336, limits = null, onStale = null, offline = false } = {}) {
+  const pick = (json) => (json?.results || []).filter((r) => !/wikimedia/i.test(String(r.provider || r.source || ''))).map(openverseCandidate).filter(Boolean)
+  if (offline) {
+    // The run's search allowance is spent (a rate-limit header at 0): no request, but the cached answer to the same
+    // query, fresh or expired, still counts. 2026-12-17..21: once Openverse began sending anon_search, it reached 0
+    // part-way through most runs and the projects after that point lost their approved photos until the next run.
+    const e = cache?.entry('openverse', q)
+    if (!e) return []
+    if (client.clock() - e.at >= e.ttl) onStale?.(new Error('Openverse rate limit reached: last answer used'))
+    return pick(e.v)
+  }
   const token = await openverseAuth(client, env).catch(() => null)
   let json
   try {
@@ -93,7 +103,7 @@ export async function openverseSearch(client, q, { cache, env = {}, ttlHours = 3
     onStale?.(e)
     json = old
   }
-  return (json?.results || []).filter((r) => !/wikimedia/i.test(String(r.provider || r.source || ''))).map(openverseCandidate).filter(Boolean)
+  return pick(json)
 }
 
 // ---------------------------------------------------------------- Flickr (FLICKR_API_KEY)

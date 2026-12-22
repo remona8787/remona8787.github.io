@@ -11,7 +11,7 @@ import { runPipeline } from '../pipeline/run.mjs'
 import { USER_AGENT } from '../pipeline/lib/net.mjs'
 import { loadSharp } from '../pipeline/lib/visual.mjs'
 import { checkDataset, checkReport, checkQuality, checkCandidates } from '../pipeline/lib/schema.mjs'
-import { fixtureEnvironment, FIXTURE_OVERRIDES, FIXTURE_ENV } from './fixtures/pipeline/fake-fetch.mjs'
+import { fixtureEnvironment, FIXTURES, FIXTURE_OVERRIDES, FIXTURE_ENV } from './fixtures/pipeline/fake-fetch.mjs'
 import { tilePixels, tileShowsPicture, REVIEW } from '../pipeline/lib/contact-sheet.mjs'
 
 const FIX = path.join(import.meta.dirname, 'fixtures/pipeline')
@@ -499,6 +499,32 @@ test('class queries Wikidata does not answer keep their last answer: public type
   assert.ok(r.report.sources.wikidata.stale_classes.includes('Q1823448'))
   assert.equal(r.report.sources.wikidata.status, 'error', 'no live answer is still an error')
   assert.deepEqual([...after.records.keys()].sort(), [...data.records.keys()].sort())
+})
+
+test('an Openverse allowance spent part-way through a run keeps the approved photos of the projects after that point', needSharp, async () => {
+  // 2026-12-17..21: Openverse began sending x-ratelimit-available-anon_search, it reached 0 early in most runs, and
+  // five approved photos (Magnificent Mile, Sapporo, Nagasaki, Auckland, GEHORCHEKEINEM) came and went between runs.
+  const { dir } = await firstRun()
+  const copy = await tmp()
+  await cp(dir, copy, { recursive: true })
+  const asked = []
+  const spentAfterOne = (url) => {
+    const u = new URL(url)
+    if (u.host !== 'api.openverse.org' || u.pathname !== '/v1/images/') return null
+    const q = u.searchParams.get('q')
+    asked.push(q)
+    if (asked.length > 1) return new Response('{"detail":"Request was throttled."}', { status: 403, headers: { 'content-type': 'application/json' } })
+    const results = FIXTURES.openverse[q] || []
+    return new Response(JSON.stringify({ result_count: results.length, page_count: results.length ? 1 : 0, page_size: 20, page: 1, results }), { status: 200, headers: { 'content-type': 'application/json', 'x-ratelimit-available-anon_search': '0', 'x-ratelimit-available-anon_burst': '19' } })
+  }
+  // 20 days on: every cached Openverse answer has expired (336 h × at most 1.2), so each search would ask again.
+  const r = await run(copy, { start: START + 480 * HOUR, fail: spentAfterOne })
+  assert.equal(asked.length, 1, 'after the allowance reached 0 no further search was sent')
+  assert.ok(!/lotte|롯데/i.test(asked[0]), 'the spent allowance comes before the Lotte World Tower search: ' + asked[0])
+  const ov = (await site(copy)).records.get('SEOUL018').images.find((i) => i.provider === 'openverse')
+  assert.ok(ov, 'the approved Openverse photo stays')
+  assert.equal(ov.approved, true)
+  assert.ok(r.report.images.provider_stale.openverse >= 1, 'answered from the expired cache and counted as stale')
 })
 
 test('a project that disappears from complete sources is stale for two runs, then removed', needSharp, async () => {

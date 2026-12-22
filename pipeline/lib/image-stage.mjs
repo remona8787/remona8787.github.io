@@ -193,10 +193,13 @@ export async function imageStage(ctx) {
       const q = ko || p.name_ko
       for (const ph of await ask('kto_photo', 'kto-photo', 'kw:' + q, () => galleryPhotos(client, P.kto_photo || {}, q, { key: photoKey, cache })) || []) out.push(ktoPhotoCandidate(ph, { defaultLicense: P.kto_photo?.default_license_when_missing ?? null }))
     }
-    if (providerOn('openverse') && !(Object.values(openverseLimits).some((v) => v === 0))) {
+    if (providerOn('openverse')) {
       for (const q of uniq([en, korean ? ko : null, !en ? qn.other || ko : null]).slice(0, 2)) {
         const onStale = (e) => { count(stats.provider_stale, 'openverse'); providerLog.push({ provider: 'openverse', key: q, status: 'stale', message: msg(e) }) }
-        const r = await ask('openverse', 'openverse', q, () => openverseSearch(client, q, { cache, env, limits: openverseLimits, onStale }))
+        // An allowance at 0 stops new requests only: the cached answers still come back (offline), so an approved
+        // photo does not depend on how far through the run the allowance lasted.
+        const spent = Object.values(openverseLimits).some((v) => v === 0)
+        const r = spent ? await openverseSearch(client, q, { cache, offline: true, onStale }) : await ask('openverse', 'openverse', q, () => openverseSearch(client, q, { cache, env, limits: openverseLimits, onStale }))
         out.push(...(r || []))
       }
     }
