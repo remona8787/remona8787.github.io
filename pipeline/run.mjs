@@ -50,6 +50,7 @@ import { recoverPlaces, loadCountryCoder, countryAt, sameNameAs } from './lib/pl
 import { relationsOf } from './lib/relations.mjs'
 import T from '../site-public-cleared/archive-taxonomy.js'
 import { loadEditorial, compileEditorial, heroAllowSet, applyToProject, finishLog } from './lib/editorial.mjs'
+import { readHomePhotos, approvedKeys, fileKey } from '../scripts/home-photos.mjs'
 import { publicRecord, buildIndex, buildHome, buildStats, buildManifest, shardCount, shardOf, contentHash, upgradeRecord, withoutCheckDates } from './lib/output.mjs'
 import { checkDataset, checkRecord, checkReport, checkQuality, checkCandidates } from './lib/schema.mjs'
 import { loadState, saveState, updateFailures, trackProjects, ORIGIN_SOURCE } from './lib/state.mjs'
@@ -146,6 +147,9 @@ export async function runPipeline(o) {
 
   // ---------------------------------------------------------------- editorial + seed
   const loadedEditorial = await loadEditorial(o.editorialDir ?? null)
+  // The photos a person approved for the home page (editorial/home-photos.json): they come first in the home picks.
+  const homePhotosFile = o.editorialDir ? path.join(o.editorialDir, 'home-photos.json') : null
+  const homeApproved = new Set(homePhotosFile && existsSync(homePhotosFile) ? approvedKeys(await readHomePhotos(homePhotosFile)) : [])
   const ed = compileEditorial(loadedEditorial, { candidates: state.candidates })
   const heroAllow = heroAllowSet(ed)
   const seed = await loadSeed(o.seedFile ?? path.join(PROJECT_ROOT, 'site-public-cleared/assets/seed.js'))
@@ -803,7 +807,8 @@ export async function runPipeline(o) {
     // A hero kept from a v0.17 run counts only when its original reaches the fallback width.
     const hero = r.images.find((i) => i.role === 'hero' && i.tier <= 2 && (i.width || 0) >= (P.images?.hero_fallback_min_width ?? 1920)) || null
     const featured = r.images.find((i) => i.role === 'featured') || null
-    picks.set(r.id, { hero, featured, home: ir?.home ?? featured ?? hero ?? null, score: ir?.score ?? (hero ? 80 : 0) })
+    const own = homeApproved.size ? r.images.find((i) => i.tier <= 3 && homeApproved.has(r.id + '|' + fileKey(i.src))) || null : null
+    picks.set(r.id, { hero, featured, home: own ?? ir?.home ?? featured ?? hero ?? null, score: (ir?.score ?? (hero ? 80 : 0)) + (own ? 100 : 0) })
   }
   const sourcesManifest = Object.fromEntries(['wikidata', 'commons', 'wikipedia', 'tourapi', 'seoul_events', 'curated', 'web'].filter((k) => sourceStatus[k]).map((k) => [k, { status: sourceStatus[k].status, last_success: sourceStatus[k].last_success, items: sourceStatus[k].items ?? null }]))
   // Events (lib/registry.mjs): the registry's series and editions, each edition's status in its own time zone. Part of
@@ -817,7 +822,7 @@ export async function runPipeline(o) {
     for (let i = 0; i < 5 && !publishedIdSet.has(to) && idAliases.has(to); i++) to = idAliases.get(to)
     if (!publishedIdSet.has(from) && publishedIdSet.has(to) && from !== to) moved[from] = to
   }
-  const hashParts = { records, events: events.series, ...(Object.keys(moved).length ? { moved } : {}) }
+  const hashParts = { records, events: events.series, ...(homeApproved.size ? { home_photos: [...homeApproved] } : {}), ...(Object.keys(moved).length ? { moved } : {}) }
   const hash = contentHash(hashParts)
   const unchanged = state.runs.last_good?.content_hash === hash && prev.manifest
   const buildId = unchanged ? prev.manifest.build_id : `${compactTime(startedAt).slice(0, 15)}Z-${hash.slice(0, 8)}`

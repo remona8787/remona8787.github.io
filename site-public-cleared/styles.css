@@ -2418,7 +2418,20 @@ a.group-row:hover .row-chev{transform:translateX(3px)}
 .saved-event-panel{padding:16px;border:1px solid var(--line);border-radius:12px;margin:16px 0;background:var(--surface)}
 .saved-event-panel h2{font-size:1rem}
 .saved-event-panel p{margin:8px 0;line-height:1.55}
-.visitor-no-current,.visitor-record-period{font-size:.82rem;line-height:1.5;color:var(--text-muted)}
+.visit-now{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:1.02rem;line-height:1.5}
+.visit-what{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;font-size:.88rem}
+.visit-checked{font-size:.8rem;color:var(--text-muted)}
+.visit-line+.visit-line,.visit-next{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.visit-next h3{font-size:.9rem;margin:0 0 4px}
+.visit-past{margin:12px 0 0;font-size:.86rem}
+.visit-past summary{cursor:pointer;min-height:44px;display:list-item;line-height:44px;font-weight:600;color:var(--text-muted)}
+.visit-past summary:focus-visible{outline:3px solid #9478d8;outline-offset:3px}
+.visit-past ul{margin:0;padding:0 0 0 18px}
+.visit-past li{margin:6px 0;line-height:1.55}
+.stop-row .stop-state{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:4px}
+.stop-row .stop-state .pill{margin-top:0}
+.stop-row .leg-meta{display:flex;align-items:center;gap:4px;margin-top:8px}
+.visitor-no-current{font-size:.82rem;line-height:1.5;color:var(--text-muted)}
 #compareResults{max-height:min(56vh,440px);overflow-y:auto}
 #compareResults .pick-row{min-height:52px;white-space:normal}
 :where(.card-compare,.data-compare-jump,.comparison-slot .button,.comparison-slot .text-link):focus-visible{outline:3px solid #9478d8;outline-offset:3px}

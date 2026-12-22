@@ -14,6 +14,14 @@ await mkdir(out,{recursive:true});
 await cp(path.join(root,'site-public-cleared'),out,{recursive:true});
 console.log('Built static app from site-public-cleared →',path.relative(root,out)||'.');
 
+// The photos a person approved for the home page (editorial/home-photos.json, scripts/home-photos.mjs).
+{
+ const {readHomePhotos,approvedKeys}=await import('./home-photos.mjs');
+ const approved=approvedKeys(await readHomePhotos());
+ await writeFile(path.join(out,'assets/home-photos.js'),'window.AOL_HOME_PHOTOS='+JSON.stringify({approved}).replace(/</g,'\\u003c')+';\n');
+ console.log('Home photos approved by a person:',approved.length);
+}
+
 const {build}=await import('esbuild');
 await build({entryPoints:[path.join(root,'client/cloud.js'),path.join(root,'client/cloud-boot.js'),path.join(root,'client/platform-api.js'),path.join(root,'client/native.js'),path.join(root,'client/supabase.js'),path.join(root,'client/live-media.js'),path.join(root,'client/global-places.js'),path.join(root,'client/archive.js'),path.join(root,'client/dataset.js'),path.join(root,'client/led-facade.js')],bundle:true,minify:true,format:'esm',target:'es2022',outdir:path.join(out,'assets')});
 // Third-party browser libraries are self-hosted (pinned by package-lock) instead of loaded from public CDNs.
