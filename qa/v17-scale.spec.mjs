@@ -25,7 +25,7 @@ test(`explore, its count, the map list and the map points agree on ${N} projects
  await expect.poll(()=>page.evaluate(()=>window.AOL_DATASET?.index),{timeout:20000}).toBe('ok');
  const ALL=N+await curated(page);
  await expect(meta(page)).toHaveAttribute('data-count',String(ALL));
- await expect(page.locator('#placeResults .place-card')).toHaveCount(24);
+ await expect(page.locator('#placeResults .place-card')).toHaveCount(12);
  // One full render of explore with every filter count, and one result update as typing causes.
  const t=await page.evaluate(()=>{const time=f=>{const a=performance.now();f();return performance.now()-a};const render=Math.min(time(()=>AOLApp.render()),time(()=>AOLApp.render()));filters.q='Scale test project 3199';const search=time(()=>showResults());filters.q='';showResults();return {render,search}});
  console.log(`explore with ${N} projects: render ${t.render.toFixed(0)} ms, search update ${t.search.toFixed(0)} ms`);
@@ -73,7 +73,7 @@ test(`explore, its count, the map list and the map points agree on ${N} projects
  await expect(meta(page)).toHaveAttribute('data-count',String(ALL));
 });
 
-test(`the index of ${N} projects is read once and paged 24 at a time on a phone`,async({page})=>{
+test(`the index of ${N} projects is read once and paged 12 at a time on a phone`,async({page})=>{
  test.setTimeout(60000);
  const seen=await serveDataset(page,FILES);
  await page.setViewportSize({width:390,height:844});
@@ -81,9 +81,9 @@ test(`the index of ${N} projects is read once and paged 24 at a time on a phone`
  await expect.poll(()=>page.evaluate(()=>window.AOL_DATASET?.index),{timeout:20000}).toBe('ok');
  const ALL=N+await curated(page);
  await expect(meta(page)).toHaveAttribute('data-count',String(ALL));
- await expect(page.locator('#placeResults .place-card')).toHaveCount(24);
+ await expect(page.locator('#placeResults .place-card')).toHaveCount(12);
  await page.getByRole('button',{name:/더 보기/}).click();
- await expect(page.locator('#placeResults .place-card')).toHaveCount(48);
+ await expect(page.locator('#placeResults .place-card')).toHaveCount(24);
  await page.locator('#navigation a[href="#map"]').click();
  await page.locator('[data-map-scope="world"]').click();
  await expect(page.locator('#mapResults .result-meta')).toHaveAttribute('data-count',String(MAPPABLE));

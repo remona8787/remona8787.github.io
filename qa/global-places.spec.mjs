@@ -47,7 +47,7 @@ const many=(n,{korea=0,desc=true}={})=>({
 });
 const canvases=page=>page.evaluate(()=>({dom:document.querySelectorAll('#mapCanvas .leaflet-overlay-pane canvas').length,layers:(()=>{let n=0;currentMap.eachLayer(l=>{if(l instanceof L.Canvas)n++});return n})()}));
 const rail=(page,title)=>page.locator('section',{has:page.locator('h2',{hasText:title})});
-// Explore with every result on the page (24 per page otherwise).
+// Explore with every result on the page (12 per page otherwise, c7963fe).
 const allResults=async page=>{await page.goto('/#explore');await page.evaluate(()=>{showCount=1000;AOLApp.render()})};
 const card=(page,name)=>page.locator('#placeResults .place-card',{hasText:name});
 const counts=page=>page.evaluate(()=>{const g=window.AOL_GLOBAL;return {korea:g.places.filter(p=>p.scope==='korea').length,world:g.places.filter(p=>p.scope!=='korea').length,failed:(g.branches||[]).filter(b=>!b.ok).map(b=>b.id+' ('+b.error+')')}});
@@ -86,7 +86,7 @@ test('home without the dataset: the LED graphic, counts from curated and synced 
  expect(await page.evaluate(()=>window.__xss)).toBeUndefined();
 });
 
-test('explore: country and city filters from all places, 24 results per page, search covers synced places',async({page})=>{
+test('explore: country and city filters from all places, 12 results per page, search covers synced places',async({page})=>{
  await mockApis(page);
  await page.goto('/#explore');
  await expect.poll(()=>status(page)).toBe('partial');
@@ -95,10 +95,12 @@ test('explore: country and city filters from all places, 24 results per page, se
  for(const c of ['대한민국','일본','오스트레일리아','프랑스','오스트리아'])await expect(country.locator('option',{hasText:c})).toHaveCount(1);
  await country.selectOption('일본');
  await expect(page.locator('.result-meta')).toHaveText('일본 · 31곳');
- await expect(page.locator('.more-row')).toContainText('31곳 중 24곳');
+ await expect(page.locator('.more-row')).toContainText('31곳 중 12곳');
  // The filter sheet updates the results live and closes with its live count.
  await page.getByRole('button',{name:'31개 결과 보기'}).click();
  await expect(page.locator('.advanced-filters')).not.toHaveAttribute('open','');
+ await expect(page.locator('#placeResults .place-card')).toHaveCount(12);
+ await page.getByRole('button',{name:'더 보기'}).click();
  await expect(page.locator('#placeResults .place-card')).toHaveCount(24);
  await page.getByRole('button',{name:'더 보기'}).click();
  await expect(page.locator('#placeResults .place-card')).toHaveCount(31);
@@ -148,7 +150,7 @@ test('map: synced places are drawn from their Wikidata coordinates on one canvas
  await page.goto('/#map/world');
  await expect.poll(()=>status(page)).toBe('partial');
  await expect(page.locator('#mapResults .result-meta b')).toContainText(`${KOREA_SHOWN+WORLD_SHOWN}곳`);
- await expect(page.locator('#mapResults .map-list-item')).toHaveCount(24);
+ await expect(page.locator('#mapResults .map-list-item')).toHaveCount(12);
  await page.getByRole('button',{name:'지도 불러오기'}).click();
  await expect(page.locator('#mapCanvas.map-loaded')).toBeVisible();
  await expect.poll(()=>page.evaluate(()=>Number(document.querySelector('#mapCanvas').dataset.points))).toBe(KOREA_SHOWN+WORLD_SHOWN);

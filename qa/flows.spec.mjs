@@ -71,7 +71,7 @@ test.describe('offline',()=>{
   await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByRole('heading',{name:'빛이 바꾸는 공간'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'오늘 볼 빛의 공간, 세계의 건축 사례'})).toBeVisible();
   await page.goto('/#place/SEOUL001');await expect(page.locator('#view h1')).toBeVisible();
  });
 });
@@ -99,7 +99,7 @@ test.describe('updates',()=>{
   deploy='C';
   await page.reload();
   expect(await page.evaluate(()=>window.__aolDeploy)).toBe('C');
-  await expect(page.getByRole('heading',{name:'빛이 바꾸는 공간'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'오늘 볼 빛의 공간, 세계의 건축 사례'})).toBeVisible();
  });
 });
 test('self-hosted map library loads under the production CSP',async({page})=>{

@@ -12,16 +12,17 @@ const tiles=page=>page.route(/^https:\/\/([abc]\.)?tile\.openstreetmap\.org\//,r
 const rec=id=>RECORDS.find(r=>r.id===id);
 // The largest width in an <img>'s srcset (or its src's px width): what the browser may load at most.
 const widest=loc=>loc.evaluateAll(xs=>xs.map(x=>{const s=x.getAttribute('srcset');if(s)return Math.max(...s.split(',').map(p=>Number(p.trim().split(/\s+/)[1]?.replace('w',''))||0));const m=/\/(\d+)px-/.exec(x.getAttribute('src')||'');return m?Number(m[1]):-1}));
-const SECTIONS=['home','korea','programs','map','world','explore','saved'];
+// v2.0 menu (5321dc4, 2ae5065): search, events, map and the collection follow home; Korea, the world and the programmes after.
+const SECTIONS=['home','explore','calendar','map','saved','korea','world','programs'];
 
 test.describe('menu',()=>{
- test('wide screens list every section, Korea first; the archive search is one of them',async({page})=>{
+ test('wide screens list every section: search, events and map first, then Korea, the world and the programmes',async({page})=>{
   await serveDataset(page);await serveImages(page);
   await page.setViewportSize({width:1440,height:900});
   await page.goto('/#home');
-  await expect(page.locator('#navigation .nav-link')).toHaveCount(7);
+  await expect(page.locator('#navigation .nav-link')).toHaveCount(8);
   expect(await page.locator('#navigation .nav-link').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')))).toEqual(SECTIONS.map(s=>'#'+s));
-  await expect(page.locator('#navigation .nav-link .nav-label')).toHaveText(['홈','국내 미디어파사드','국내 미디어아트·전시','지도','세계 사례','아카이브 검색','내 컬렉션']);
+  await expect(page.locator('#navigation .nav-link .nav-label')).toHaveText(['홈','공간 검색','전시·축제','지도','내 컬렉션','국내 미디어파사드','세계 사례','국내 미디어아트·전시']);
   await expect(page.locator('#navigation a[href="#home"]')).toHaveAttribute('aria-current','page');
   await page.locator('#navigation a[href="#korea"]').click();
   await expect(page.locator('#view h1')).toHaveText('국내 미디어파사드');
@@ -34,20 +35,20 @@ test.describe('menu',()=>{
   await page.goto('/#home');
   const tabs=page.locator('#navigation .nav-link:visible');
   await expect(tabs).toHaveCount(5);
-  await expect(tabs.locator('.nav-short')).toHaveText(['홈','국내','지도','세계','컬렉션']);
+  await expect(tabs.locator('.nav-short')).toHaveText(['홈','검색','일정','지도','컬렉션']);
   // Every tab is a 44 px target at least.
   for(const b of await tabs.evaluateAll(xs=>xs.map(x=>{const r=x.getBoundingClientRect();return [r.width,r.height]})))expect(Math.min(...b)).toBeGreaterThanOrEqual(44);
   await page.locator('#quickSearch').click();
   await expect(page).toHaveURL(/#explore(\?.*)?$/);
-  await expect(page.locator('#view h1')).toHaveText('아카이브 검색');
+  await expect(page.locator('#view h1')).toHaveText('공간 통합 검색');
   await page.locator('.top-more summary').click();
   const items=page.locator('#moreMenu .menu-item');
   expect(await items.evaluateAll(xs=>xs.map(x=>x.getAttribute('href')))).toEqual([...SECTIONS.map(s=>'#'+s),'#my','#data','#settings','./about.html','./support.html']);
   await items.filter({hasText:'국내 미디어아트·전시'}).click();
   await expect(page).toHaveURL(/#programs$/);
   await expect(page.locator('#moreMenu')).toBeHidden();
-  // The programmes page lights the 국내 tab on a phone (its own item is in the menu).
-  await expect(page.locator('#navigation a[href="#korea"].phone-active')).toBeVisible();
+  // The programmes have no phone tab of their own (국내 is in the menu since 2ae5065): no visible tab claims the page.
+  await expect(page.locator('#navigation .nav-link:visible[aria-current="page"]')).toHaveCount(0);
  });
 });
 
@@ -81,7 +82,12 @@ test.describe('home',()=>{
   await expect(first).not.toHaveAttribute('loading','lazy');
   await expect(first).toHaveAttribute('decoding','async');
   expect(await first.getAttribute('srcset')).toMatch(/ 1920w$/);
-  await expect(slides.nth(1).locator('img')).toHaveAttribute('loading','lazy');
+  // The other photos wait in a template until their slide is shown (c7963fe), then load at once.
+  await expect(slides.nth(1).locator('img')).toHaveCount(0);
+  expect(await slides.nth(1).locator('template[data-hero-image]').evaluate(t=>t.content.querySelector('img')?.getAttribute('loading'))).toBe('lazy');
+  await page.locator('[data-hero-go]').nth(1).click();
+  await expect(slides.nth(1).locator('img')).toHaveAttribute('loading','eager');
+  await expect(slides.nth(1).locator('template[data-hero-image]')).toHaveCount(0);
   await expect(page.locator('.hero-intro .hero-stats')).toHaveText(`${HOME.counts.countries}개국 · ${HOME.counts.projects}개 사례`);
   // Quick topics with their counts; each opens the archive search with that type in the address.
   const topics=page.locator('.home-discovery .topic-link');
@@ -108,7 +114,7 @@ test.describe('home',()=>{
   const order=(await page.locator('#view .home-section').evaluateAll(xs=>xs.map(x=>x.className.split(' ')[1]))).filter(c=>['home-featured','home-programs','home-kr-regions','home-world'].includes(c));
   expect(order).toEqual(['home-featured',...(await programs.count()?['home-programs']:[]),'home-kr-regions','home-world']);
   await page.waitForLoadState('networkidle');
-  expect(seen,'the home page reads home.json only').toEqual(['home.json']);
+  expect([...seen].sort(),'the home page reads home.json and the manifest (event registry, 70be36f) only').toEqual(['home.json','manifest.json']);
   // A region tile opens that region.
   await page.locator('.home-kr-regions a[href="#korea/jeju"]').click();
   await expect(page.locator('#view h1')).toHaveText('제주');
@@ -119,6 +125,9 @@ test.describe('home',()=>{
   for(const [w,h] of [[390,844],[1440,900]]){
    await page.setViewportSize({width:w,height:h});
    await page.goto('/#home');await expect(page.locator('.hero-slide').first()).toBeVisible();
+   // Show every slide once so the deferred photos are in the page (c7963fe).
+   for(const dot of await page.locator('[data-hero-go]').all())await dot.click();
+   await page.locator('[data-hero-go]').first().click();
    for(const [sel,min] of [['.hero-lead img',1600],['.hero-slide:not(.hero-lead) img',960],['.feature-lead .card-art img',960],['.kr-tile .region-art img',480]]){
     const ws=await widest(page.locator(sel));
     expect(ws.length,sel).toBeGreaterThan(0);
@@ -173,7 +182,8 @@ test.describe('home',()=>{
   await expect(page.locator('.home-kr-regions .region-count')).toHaveCount(0);
   await expect(page.locator('#view img[data-place-photo]')).toHaveCount(0);
   await page.waitForLoadState('networkidle');
-  expect(seen).toEqual(['home.json']);
+  // The sections come from home.json alone; the manifest is read for the event registry (70be36f).
+  expect([...seen].sort()).toEqual(['home.json','manifest.json']);
  });
 });
 

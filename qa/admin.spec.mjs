@@ -82,6 +82,8 @@ for(const role of ['admin','editor','researcher'])test(`every tab renders for ${
  if(role!=='researcher'){
   await openTab(page,'dashboard');
   await expect(page.locator('#runNowCard')).toBeVisible({visible:role==='admin'});
+  // Opt-in menu signals: admins only, summed per section over 30 days, most used first.
+  if(role==='admin')await expect(page.locator('#visitorStats tbody tr').first().locator('td')).toHaveText(['홈','12']);
   await expect(page.locator('#dashTiles .tile').first()).toBeVisible();
   await expect(page.locator('#dashTiles')).toContainText('검수 대기');
   await expect(page.locator('#dashTiles .tile').first().locator('.tile-num')).toHaveText('5');

@@ -394,8 +394,8 @@ test('KO/EN: the top-bar switch and the settings choice change the interface, <h
  // The switch names the other language, in that language.
  await expect(toggle).toHaveText('KO');await expect(toggle).toHaveAttribute('aria-label','KO — 한국어로 보기');await expect(toggle).toHaveAttribute('lang','ko');
  // Explore: title, navigation, search, count, filters, the link to the data page; the results are unchanged.
- await expect(page.locator('#view h1')).toHaveText('Archive search');
- await expect(page).toHaveTitle('Archive search · Architecture of Light');
+ await expect(page.locator('#view h1')).toHaveText('Space search');
+ await expect(page).toHaveTitle('Space search · Architecture of Light');
  await expect(page.getByRole('link',{name:'Map',exact:true}).first()).toBeVisible();
  await expect(page.locator('#placeSearch')).toHaveAttribute('placeholder','Search names, cities, artists, buildings');
  await expect(page.locator('#placeResults .result-meta')).toContainText(`${total} places`);

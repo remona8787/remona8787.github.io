@@ -48,7 +48,7 @@ test.describe('home',()=>{
   const p2=await page.context().newPage();await noDataset(p2);
   await p2.goto('/#home');
   await expect(p2.locator('.hero-generative canvas.led-canvas')).toHaveCount(1);
-  await expect(p2.locator('.hero-title')).toHaveText('빛이 바꾸는 공간');
+  await expect(p2.locator('.hero-title')).toHaveText('오늘 볼 빛의 공간, 세계의 건축 사례');
   await expect(p2.locator('#view img[data-place-photo]')).toHaveCount(0);
  });
 
@@ -71,12 +71,13 @@ test.describe('home',()=>{
  });
 });
 
-test('the home page reads only home.json; explore and map read the index; a project page reads its shard',async({page})=>{
+test('the home page reads home.json and the manifest only; explore and map read the index; a project page reads its shard',async({page})=>{
  const seen=await serveDataset(page);await serveImages(page);
  await page.goto('/#home');
  await expect(page.locator('.hero-slide').first()).toBeVisible();
  await page.waitForLoadState('networkidle');
- expect(seen,'first paint of the home page').toEqual(['home.json']);
+ // The manifest names the event registry, which the home page loads since 70be36f; never the index or a shard.
+ expect([...seen].sort(),'first paint of the home page').toEqual(['home.json','manifest.json']);
  // A project from the home page: its shard only (home.json names it), no index.
  const first=HERO[0].project,shard=siteData(RECORDS).index.rows.find(r=>r[0]===first)[12];
  await page.locator('.hero-slide .plate-title').first().click();

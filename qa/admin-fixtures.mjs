@@ -259,6 +259,8 @@ export async function mockSupabase(page,{fail={},data=seed()}={}){
   if(path==='/rest/v1/image_permission_requests'){calls.push({kind:'rest',name:'image_permission_requests',method:req.method(),body});if(req.method()==='PATCH'&&fail.image_permission_requests&&(!fail.image_permission_requests.when||fail.image_permission_requests.when(body)))return reply(fail.image_permission_requests.status,fail.image_permission_requests.body);return req.method()==='GET'?reply(200,[{id:2,project_id:'SEOUL018',image_ref:XSS,rights_holder:'홍보팀',contact_channel:'email',contact_value:'pr@example.org',status:'draft',purpose:'대표 이미지',requested_scope:'display_with_credit'}]):r.fulfill({status:201,headers:CORS,body:''})}
   if(path==='/rest/v1/research_datasets'){calls.push({kind:'rest',name:'research_datasets'});return reply(200,data.research.datasets)}
   if(path==='/rest/v1/research_dataset_versions'){calls.push({kind:'rest',name:'research_dataset_versions'});return reply(200,data.research.versions)}
+  // Opt-in visitor section signals (supabase/migrations/20261220113259_visitor_section_signals.sql): a view for authenticated staff.
+  if(path==='/rest/v1/visitor_section_stats'&&req.method()==='GET'){calls.push({kind:'rest',name:'visitor_section_stats',query:url.search});return reply(200,user?[{day:'2026-12-20',section:'home',count:7},{day:'2026-12-21',section:'home',count:5},{day:'2026-12-21',section:'map',count:3}]:[])}
   if(path==='/rest/v1/archive_articles'){calls.push({kind:'rest',name:'archive_articles',method:req.method(),body});return r.fulfill({status:201,headers:CORS,body:''})}
   return reply(404,{message:'not mocked: '+path});
  });
