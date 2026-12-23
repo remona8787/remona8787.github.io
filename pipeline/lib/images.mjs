@@ -186,7 +186,7 @@ const IMAGE_MIME = new Set(['image/jpeg', 'image/png', 'image/webp'])
 export function assessCandidate(cand, info, ctx) {
   const reasons = []
   if (!info || info.missing) return { ok: false, reasons: ['missing_file'] }
-  const rights = assessRights({ license: info.license, mime: info.mime, templates: info.templates || [], templatesComplete: info.templatesComplete !== false }, { ...DEFAULT_POLICY, ...(ctx.rightsPolicy || {}) })
+  const rights = assessRights({ license: info.license, mime: info.mime, templates: info.templates || [], templatesComplete: info.templatesComplete !== false, categories: info.categories || [] }, { ...DEFAULT_POLICY, ...(ctx.rightsPolicy || {}) })
   if (!rights.ok) reasons.push(...rights.reasons.map((r) => 'rights:' + r))
   if (!IMAGE_MIME.has(info.mime)) reasons.push('format:' + (info.mime || 'unknown'))
   if (BAD_NAME.test(cand.file.replace(/\.[a-z0-9]+$/i, ''))) reasons.push('name:map_plan_logo_diagram_portrait_signature')

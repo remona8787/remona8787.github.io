@@ -62,6 +62,19 @@ test('rights: deletion tags block, Korean FoP follows policy, SVG excluded', () 
   assert.equal(assessRights({ license: 'CC0', mime: 'image/svg+xml' }).ok, false)
 })
 
+test('rights: a permission still pending at the Commons VRT blocks the file; a confirmed one does not', () => {
+  const base = { license: 'CC BY-SA 4.0', mime: 'image/jpeg' }
+  for (const t of ['Template:Permission pending', 'Template:Permission received', 'Template:OTRS pending', 'Template:OTRS received']) {
+    assert.deepEqual(assessRights({ ...base, templates: [t] }).reasons, ['commons_deletion_or_permission_issue'], t)
+  }
+  // The pipeline's cached record lacks the template but keeps the dated category (Max Bill Platz, Zürich, 2026-12-23).
+  const cat = assessRights({ ...base, categories: ['Buildings in Switzerland', 'Permission received as of 14 October 2026'] })
+  assert.equal(cat.ok, false); assert.deepEqual(cat.reasons, ['commons_permission_pending'])
+  assert.equal(assessRights({ ...base, categories: 'Architecture|Permission pending as of 2 December 2026' }).ok, false)
+  assert.equal(assessRights({ ...base, categories: ['Items with VRTS permission confirmed', 'Files with PermissionTicket template but without P6305 SDC statement'] }).ok, true)
+  assert.equal(assessRights({ ...base, templates: ['Template:PermissionTicket'] }).ok, true)
+})
+
 test('Commons metadata is fetched in batches of 50 and continuation merges templates', async () => {
   const files = Array.from({ length: 60 }, (_, i) => `F${i}.jpg`)
   const urls = []

@@ -18,7 +18,14 @@ export const BLOCKING_TEMPLATES = [
   'Template:Delete', 'Template:Copyvio', 'Template:Speedydelete', 'Template:Speedy delete',
   'Template:No permission since', 'Template:No license since', 'Template:No source since',
   'Template:Dw no source since', 'Template:Npd', 'Template:Nsd', 'Template:Fair use',
+  // Permission sent to the Commons VRT but not yet confirmed: the licence is not settled, and the file is deleted when
+  // the permission never arrives or is not enough. Confirmed permission ({{PermissionTicket}}) is not blocked.
+  'Template:Permission pending', 'Template:Permission received', 'Template:OTRS pending', 'Template:OTRS received',
 ]
+// The dated categories those templates add, e.g. "Permission received as of 14 October 2026" (a Zürich photo published
+// until 2026-12-23). The pipeline's cached file records keep only the templates above that existed when the file was
+// fetched, but they keep every category, so a pending permission is also recognised from its category.
+const PERMISSION_PENDING_CATEGORY = /^(Category:)?(Permission|VRTS?|OTRS) (pending|received) as of\b/i
 // South Korea has freedom of panorama only for non-sale uses (Copyright Act Art. 35(2)), so Commons tags
 // such photos. A free service that displays them does not sell copies; the operator can switch this off.
 export const KR_FOP_TEMPLATES = ['Template:NoFoP-South Korea', 'Template:FoP-South Korea']
@@ -179,13 +186,16 @@ export function foreignNoFop(templates = []) {
 
 // Decide whether a Commons file may be shown automatically. Returns {ok, krFop, reasons}.
 // templatesComplete: false when Commons did not return the file's whole template list (then nothing is assumed).
-/** @param {{license?: string, mime?: string, templates?: string[], templatesComplete?: boolean}} file @param {{krFopDisplay: boolean}} [policy] */
-export function assessRights({ license, mime, templates = [], templatesComplete = true }, policy = DEFAULT_POLICY) {
+// categories: the file's categories when the caller has them (an array, or Commons' "a|b" extmetadata string).
+/** @param {{license?: string, mime?: string, templates?: string[], templatesComplete?: boolean, categories?: string[]|string}} file @param {{krFopDisplay: boolean}} [policy] */
+export function assessRights({ license, mime, templates = [], templatesComplete = true, categories = [] }, policy = DEFAULT_POLICY) {
   const reasons = []
   if (!licenseAllowed(license)) reasons.push('license_not_allowed')
   if (mime && !ALLOWED_MIME.has(mime)) reasons.push('unsupported_type')
   const t = new Set(templates.map(baseTemplate))
   if (BLOCKING_TEMPLATES.some(x => t.has(x))) reasons.push('commons_deletion_or_permission_issue')
+  const cats = Array.isArray(categories) ? categories : String(categories || '').split('|')
+  if (cats.some(c => PERMISSION_PENDING_CATEGORY.test(String(c).trim()))) reasons.push('commons_permission_pending')
   const krFop = KR_FOP_TEMPLATES.some(x => t.has(x))
   if (krFop && !policy.krFopDisplay) reasons.push('kr_freedom_of_panorama_disabled')
   if (foreignNoFop(templates)) reasons.push('foreign_no_freedom_of_panorama')

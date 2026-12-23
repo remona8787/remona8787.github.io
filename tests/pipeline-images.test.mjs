@@ -70,6 +70,8 @@ test('rights: licence allowlist, foreign NoFoP, the Korean FoP policy, deletion 
   const variant = (o) => assessCandidate({ file: 'x.jpg', source: 'p18' }, { ...base, ...o }, { project_type: 'light_art' }).reasons
   assert.deepEqual(variant({ templates: ['Template:Delete'] }), ['rights:commons_deletion_or_permission_issue'])
   assert.deepEqual(variant({ templatesComplete: false }), ['rights:commons_templates_incomplete'], 'an incomplete template list is never guessed')
+  assert.deepEqual(variant({ categories: [...(base.categories || []), 'Permission received as of 14 October 2026'] }), ['rights:commons_permission_pending'], 'a cached record names the pending permission only in its categories')
+  assert.deepEqual(variant({ categories: [...(base.categories || []), 'Items with VRTS permission confirmed'] }), [], 'a confirmed permission is fine')
   assert.deepEqual(variant({ mime: 'image/svg+xml' }), ['rights:unsupported_type', 'format:image/svg+xml'])
   assert.deepEqual(variant({ license: 'All rights reserved' }), ['rights:license_not_allowed'])
   assert.deepEqual(variant({ width: 300, height: 200 }), ['too_small'])
