@@ -170,6 +170,26 @@ test.describe('home',()=>{
   await p.close();
  });
 
+ test('the home page shows only photos a person approved; with none approved it is the graphic and text (9ef668a)',async({page})=>{
+  const krBig=HOME.hero.find(h=>rec(h.project).country_iso2==='KR');
+  const key=krBig.project+'|'+decodeURIComponent(new URL(krBig.image.src).pathname.split('/').pop());
+  // One approved photo: that one is the hero, and no other dataset photo is on the page.
+  await serveDataset(page,FIXTURE,{homePhotos:[key]});await serveImages(page);
+  await page.goto('/#home');await page.waitForLoadState('networkidle');
+  await expect(page.locator('.hero-slide')).toHaveCount(1);
+  await expect(page.locator('.hero-slide .plate-title')).toHaveAttribute('href','#place/AR-'+krBig.project);
+  const files=await page.locator('#view img').evaluateAll(xs=>xs.map(x=>decodeURIComponent(x.currentSrc||x.getAttribute('src')||'')).filter(s=>/Fixture_/.test(s)));
+  for(const f of files)expect(f,'only the approved photo').toContain(key.split('|')[1].replace(/\.jpg$/,''));
+  // None approved: the generative graphic, which says it is a graphic, and no dataset photo at all.
+  const p=await page.context().newPage();
+  await serveDataset(p,FIXTURE,{homePhotos:[]});const imgs=await serveImages(p);
+  await p.goto('/#home');await p.waitForLoadState('networkidle');
+  await expect(p.locator('.hero-slide')).toHaveCount(0);
+  await expect(p.locator('.hero-generative .hero-graphic-note')).toHaveText('빛의 건축 그래픽 · 실제 프로젝트 사진이 아니에요');
+  expect(imgs.filter(u=>/Fixture_/.test(decodeURIComponent(u))),'no unapproved photo is loaded').toEqual([]);
+  await p.close();
+ });
+
  test('a home.json of the v0.17 shape (the live dataset today) is regrouped Korea first, from home.json only',async({page})=>{
   const files=filesOf(siteData(RECORDS,{home:'v17'}));
   expect(files['home.json'].kr_regions).toBeUndefined();

@@ -10,8 +10,27 @@ export function filesOf(d){const out={'manifest.json':d.manifest,'home.json':d.h
 // The deployment's public research package (data/research/latest.json, published by scripts/research-package.mjs).
 export const RESEARCH_LATEST={dataset:'architecture-of-light',title:'빛의 건축 공개 데이터',version:'fixture-2026-10-20T06-17Z',created:'2026-10-20T06:20:00Z',data_as_of:'2026-10-20',path:'data/research/fixture-2026-10-20T06-17Z/',citation:'빛의 건축 아카이브 공개 데이터 (시험용), 버전 fixture-2026-10-20T06-17Z.',counts:{projects:RECORDS.length},files:{'projects.csv':{bytes:20480,sha256:'ab'.repeat(32)},'projects.json':{bytes:40960,sha256:'cd'.repeat(32)},'images.csv':{bytes:9000,sha256:'ef'.repeat(32)},'CITATION.txt':{bytes:200,sha256:'01'.repeat(32)}}};
 export const FIXTURE={...filesOf(siteData(RECORDS)),'research/latest.json':RESEARCH_LATEST};
-/** Serves files under /data/; every request is recorded in the returned list (path relative to /data/). */
-export async function serveDataset(page,files=FIXTURE,{delay=0}={}){
+// The home page shows only photos a person approved (assets/home-photos.js, built from editorial/home-photos.json since
+// 9ef668a). That list names production photos, so a spec on a fixture dataset approves the fixture's own photos: every
+// "project id|file name" pair in the files (an image with its project, or a project with its images), as the app keys them.
+const fileName=u=>{try{return decodeURIComponent(new URL(u).pathname.split('/').pop()).replace(/ /g,'_')}catch{return ''}};
+const bareId=id=>String(id||'').replace(/^AR-/,'');
+export function approvedPhotos(files){
+ const keys=new Set(),walk=(v,owner)=>{
+  if(Array.isArray(v)){for(const x of v)walk(x,owner);return}
+  if(!v||typeof v!=='object')return;
+  const id=bareId(v.project||owner);
+  if(id&&typeof v.src==='string'&&fileName(v.src))keys.add(id+'|'+fileName(v.src));
+  for(const [k,x] of Object.entries(v))walk(x,k==='images'||k==='image'||k==='photos'?bareId(v.archive_place_id||v.place_id||v.id||v.project||owner):owner);
+ };
+ walk(files,'');
+ return [...keys].sort();
+}
+/** Serves files under /data/; every request is recorded in the returned list (path relative to /data/).
+ * homePhotos: the approved home photos ('all' approves every photo in the files; [] approves none). */
+export async function serveDataset(page,files=FIXTURE,{delay=0,homePhotos='all'}={}){
+ const approved=homePhotos==='all'?approvedPhotos(files):homePhotos;
+ await page.route(/\/assets\/home-photos\.js(\?.*)?$/,route=>route.fulfill({status:200,contentType:'application/javascript',body:'window.AOL_HOME_PHOTOS='+JSON.stringify({approved})+';\n'}));
  const seen=[];
  await page.route(/\/data\/[^?]*\.json(\?.*)?$/,async route=>{
   const u=new URL(route.request().url()),rel=u.pathname.replace(/^.*?\/data\//,'');seen.push(rel);

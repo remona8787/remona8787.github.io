@@ -51,13 +51,16 @@ test.describe('system dark',()=>{
 test('a curated course lists its stops and copies into my courses',async({page})=>{
  await page.goto('/#curation/CUR001');
  await expect(page.locator('#view h1')).toHaveText('오늘 밤 무료로 보는 빛');
- await expect(page.locator('.timeline .stop-row')).toHaveCount(6);
+ // The editors set the stops in the seed (four since the regional courses of 9ef668a); every one is listed.
+ const stops=await page.evaluate(()=>window.AOL_SEED.curation_places.filter(x=>x.curation_id==='CUR001').length);
+ expect(stops).toBeGreaterThan(1);
+ await expect(page.locator('.timeline .stop-row')).toHaveCount(stops);
  await expect(page.locator('.timeline .stop-number').first()).toHaveText('1');
  await page.getByRole('button',{name:'내 코스로 복사'}).click();
  await page.locator('#newRouteForm button[type=submit]').click();
  await expect(page).toHaveURL(/#route\//);
  await expect(page.locator('#view h1')).toHaveText('오늘 밤 무료로 보는 빛');
- await expect(page.locator('.timeline .stop-row')).toHaveCount(6);
+ await expect(page.locator('.timeline .stop-row')).toHaveCount(stops);
 });
 test('search with no match shows an empty state',async({page})=>{
  await page.goto('/#home');await page.locator('#homeSearch input').fill('zzzz존재하지않음');await page.locator('#homeSearch button').click();
