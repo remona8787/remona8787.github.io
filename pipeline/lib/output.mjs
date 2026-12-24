@@ -197,11 +197,14 @@ export function publicRecord(p, { shard, addedAt }) {
     status: p.status || 'unknown',
     status_source: p.status_source ?? null,
     building_name: p.building_name ?? null,
-    installation_method: null,
-    envelope_type: null,
-    technologies: [],
-    content_types: [],
-    spatial_context: [],
+    installation_method: p.research?.installation_method ?? null,
+    envelope_type: p.research?.envelope_type ?? null,
+    technologies: p.research?.technologies ?? [],
+    content_types: p.research?.content_types ?? [],
+    spatial_context: p.research?.spatial_context ?? [],
+    // Researched facts of the representative works only (editorial/research); absent elsewhere.
+    ...(p.research ? { representative: true } : {}),
+    ...Object.fromEntries(['display_area_m2', 'resolution_text', 'facade_composition', 'interactive'].filter((k) => p.research?.[k] !== undefined).map((k) => [k, p.research[k]])),
     summary_ko: p.description_ko ?? null,
     summary_en: p.description_en ?? null,
     // Events and exhibitions at this place from public data (Seoul cultural events): their own dates, status and source.
@@ -270,10 +273,11 @@ const withArt = (records) => records.filter((r) => artCardOf(r)).length
  * moved maps ids merged into another project to that project's id.
  */
 export function buildIndex(records, { compactAboveBytes = 512 * 1024, buildId = null, moved = {} } = {}) {
-  const installation = [], precision = {}, basis = { completed: [], since: [] }
+  const installation = [], precision = {}, basis = { completed: [], since: [] }, representative = []
   const rows = records.map((r, n) => {
     const yb = yearBasisOf(r)
     if (yb === 'completed' || yb === 'since') basis[yb].push(n)
+    if (r.representative) representative.push(n)
     const card = artCardOf(r)
     if (card?.kind === 'project_installation') installation.push(n)
     if (r.location_precision && r.location_precision !== 'exact') precision[r.id] = r.location_precision
@@ -284,7 +288,7 @@ export function buildIndex(records, { compactAboveBytes = 512 * 1024, buildId = 
   })
   // moved: ids that merged into a published project (old id → its id), so old links keep working.
   const movedOk = Object.fromEntries(Object.entries(moved || {}).filter(([a, b]) => typeof a === 'string' && typeof b === 'string' && a !== b).sort(([a], [b]) => a.localeCompare(b)))
-  const meta = { ...(buildId ? { build_id: buildId } : {}), ...(Object.keys(movedOk).length ? { moved: movedOk } : {}), representative_policy: 'artwork_only', thumb_kind_default: 'project_media', ...(installation.length ? { thumb_installation_rows: installation } : {}), ...(Object.keys(precision).length ? { location_precision: precision } : {}), year_basis_rows: basis }
+  const meta = { ...(buildId ? { build_id: buildId } : {}), ...(Object.keys(movedOk).length ? { moved: movedOk } : {}), representative_policy: 'artwork_only', ...(representative.length ? { representative_rows: representative } : {}), thumb_kind_default: 'project_media', ...(installation.length ? { thumb_installation_rows: installation } : {}), ...(Object.keys(precision).length ? { location_precision: precision } : {}), year_basis_rows: basis }
   const full = { schema: DATA_SCHEMA, ...meta, fields: INDEX_FIELDS, rows }
   if (Buffer.byteLength(JSON.stringify(full)) <= compactAboveBytes) return full
   const t = INDEX_FIELDS.indexOf('thumb')

@@ -37,6 +37,7 @@ import { webRules, collectWeb, mergeCandidates } from './lib/web.mjs'
 import { checkCoordinates } from './lib/overpass.mjs'
 import { checkLinks } from './lib/links.mjs'
 import { loadSeed, seedObservations } from './lib/seed.mjs'
+import { loadResearch, applyResearch } from './lib/research.mjs'
 import { loadRegistry, registryObservations, buildEvents, divisionOfText, KR_DIVISIONS } from './lib/registry.mjs'
 import { routeCap } from './lib/route-cap.mjs'
 import { duplicatesOfPublic } from './lib/public-duplicates.mjs'
@@ -156,6 +157,8 @@ export async function runPipeline(o) {
   const today = startedAt.slice(0, 10)
   const observations = seedObservations(seed, { today })
   // The research registry (lib/registry.mjs): editor-researched records with official sources and event editions.
+  // The representative works' technical facts, each with its source (editorial/research, lib/research.mjs).
+  const research = await loadResearch(o.editorialDir ? path.join(o.editorialDir, 'research') : null)
   const registry = await loadRegistry(o.registryDir ?? (o.editorialDir ? path.join(o.editorialDir, 'registry') : null), { types: PROJECT_TYPES })
   const registryObs = registryObservations(registry.records, { now: clock() })
   observations.push(...registryObs)
@@ -554,6 +557,7 @@ export async function runPipeline(o) {
     applyToProject(ed, p)
     // An edited type: the kind, years and status follow it (entities.mjs retype).
     if (p.type_source === 'editorial') retype(p)
+    applyResearch(research, p)
     const p31 = uniq((p.all_qids || [p.qid]).flatMap((q) => entityP31.get(q) || []))
     const blocked = p31.filter((q) => blockActive.has(q))
     if (exclude && !p.curated_id) for (const l of p.p31_labels || []) if (exclude.test(l) && !(p.origins.includes('wikidata_class') && p.class_publish)) blocked.push('class_label:' + l)

@@ -275,6 +275,7 @@ export function fromIndex(json, o = {}) {
   // Index metadata (pipeline/lib/output.mjs buildIndex): rows whose thumbnail is an installation photo, ids whose
   // thumbnail allows no derivatives, the location precision by id, and whether every thumbnail is a work photo.
   const basisRows = json.year_basis_rows && typeof json.year_basis_rows === 'object' ? json.year_basis_rows : null
+  const representative = new Set(Array.isArray(json.representative_rows) ? json.representative_rows : [])
   const inBasis = (/** @type {string} */ k, /** @type {number} */ n) => Array.isArray(basisRows?.[k]) && basisRows[k].includes(n)
   const installation = new Set(Array.isArray(json.thumb_installation_rows) ? json.thumb_installation_rows : [])
   const noDerivatives = new Set(Array.isArray(json.thumb_no_derivatives) ? json.thumb_no_derivatives.filter((/** @type {any} */ x) => datasetId(x)) : [])
@@ -290,6 +291,7 @@ export function fromIndex(json, o = {}) {
     if (json.representative_policy === 'artwork_only') r.card_kind = installation.has(n) ? 'project_installation' : json.thumb_kind_default || 'project_media'
     const p = toPlace(r, o)
     if (!p || seen.has(p.place_id)) continue
+    if (representative.has(n)) p.representative = true
     seen.add(p.place_id); out.push(p)
   }
   return out
@@ -377,6 +379,12 @@ export function fromRecord(r, o = {}) {
     building_name: text(r.building_name, 200), installation_method: vocab('installation_method', r.installation_method), envelope_type: vocab('envelope_type', r.envelope_type),
     technologies: vocabList('technology', r.technologies ?? r.technology), content_types: vocabList('content_type', r.content_types ?? r.content_type),
     spatial_context: vocabList('spatial_context', r.spatial_context),
+    // Researched facts of the representative works (editorial/research).
+    ...(r.representative === true ? { representative: true } : {}),
+    ...(typeof r.display_area_m2 === 'number' && r.display_area_m2 > 0 ? { display_area_m2: r.display_area_m2 } : {}),
+    ...(text(r.resolution_text, 160) ? { resolution_text: text(r.resolution_text, 160) } : {}),
+    ...(text(r.facade_composition, 160) ? { facade_composition: text(r.facade_composition, 160) } : {}),
+    ...(typeof r.interactive === 'boolean' ? { interactive: r.interactive } : {}),
     credits: credits(r.credits, base.place_id), sources: src, official_url: official, website: official || '',
     visit: visit(r.visit), detail_loaded: true, events: events(r.events),
     field_confidence: fieldConfidence(r.field_confidence), field_sources: fieldSources(r.field_sources), relations: relations(r.relations, r.id),

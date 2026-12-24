@@ -1,0 +1,3167 @@
+{
+ "schema": 1,
+ "about": "Fifty representative works (국내 18, 해외 32) with technical and architectural facts. Each value names its source; a value no source states is left out and listed under open. Applied by pipeline/lib/research.mjs over the collected record.",
+ "records": [
+  {
+   "target": "SEOUL006",
+   "name": "DDP / 서울라이트",
+   "summary_ko": {
+    "value": "자하 하디드가 설계한 DDP의 서쪽 곡면 외벽 약 222m에 영상을 비추는 계절 프로그램이다. 2019년 레픽 아나돌의 「서울해몽」으로 시작했다.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sound",
+      "generative"
+     ],
+     "source": 4
+    },
+    "content_types": {
+     "value": [
+      "event_program",
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_completed": {
+     "value": 2014,
+     "source": 3
+    },
+    "year_operating_since": {
+     "value": 2019,
+     "source": 2
+    },
+    "facade_composition": {
+     "value": "서쪽 전면 약 222m 곡면 외벽",
+     "source": 1
+    },
+    "operating_status": {
+     "value": "seasonal",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "media_artist",
+     "name": "레픽 아나돌",
+     "name_en": "Refik Anadol",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2008972",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2001056",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Dongdaemun_Design_Plaza",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2001136",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2009004",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "외피 유형(알루미늄 패널의 타공 여부)",
+    "프로젝터 사양"
+   ]
+  },
+  {
+   "target": "SEOUL010",
+   "name": "서울스퀘어 미디어 캔버스",
+   "summary_ko": {
+    "value": "옛 대우센터를 고친 서울스퀘어의 4~23층 외벽에 LED 약 4만 개를 설치했다. 2009년 11월 줄리언 오피의 작품으로 처음 불을 켰다.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_linear_pixel",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "led_rgb",
+      "pixel_points"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 2
+    },
+    "year_installed": {
+     "value": 2009,
+     "source": 2
+    },
+    "display_area_m2": {
+     "value": 7722,
+     "source": 1
+    },
+    "resolution_text": {
+     "value": "149×265 픽셀",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "커튼월과 테라코타 외벽에 가로 500·1,000mm, 세로 300mm 간격으로 LED 설치",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "transit_hub"
+     ],
+     "source": 2
+    }
+   },
+   "credits": [
+    {
+     "role": "media_artist",
+     "name": "줄리언 오피",
+     "name_en": "Julian Opie",
+     "source": 2
+    },
+    {
+     "role": "manufacturer",
+     "name": "갤럭시아일렉트로닉스",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://koreascience.kr/article/JAKO201415337598924.pdf",
+     "kind": "academic",
+     "publisher": "KoreaScience",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://weekly.khan.co.kr/article/200911251907151",
+     "kind": "news",
+     "publisher": "주간경향",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.koreatimes.co.kr/southkorea/globalcommunity/20110426/big-building-bright-lights",
+     "kind": "news",
+     "publisher": "The Korea Times",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "외피 유형: 커튼월과 테라코타가 함께 쓰임"
+   ]
+  },
+  {
+   "target": "SEOUL009",
+   "name": "갤러리아 명품관 WEST",
+   "summary_ko": {
+    "value": "기존 콘크리트 외벽에 금속 틀을 덧대고 유리 디스크 4,330장을 붙인 뒤, 디스크마다 뒤에서 LED를 비춘다. UNStudio와 애럽 라이팅이 2004년에 함께 만든 국내 초기 미디어파사드다.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_backlit_cladding",
+     "source": 2
+    },
+    "technologies": {
+     "value": [
+      "led_rgb"
+     ],
+     "source": 5
+    },
+    "year_installed": {
+     "value": 2004,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 3278,
+     "source": 4
+    },
+    "facade_composition": {
+     "value": "금속 틀에 붙인 유리 디스크 4,330장, 디스크별 LED 후면 조명",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "architect",
+     "name": "UNStudio",
+     "name_en": "UNStudio",
+     "source": 2
+    },
+    {
+     "role": "lighting_designer",
+     "name": "애럽 라이팅",
+     "name_en": "Arup Lighting",
+     "source": 2
+    },
+    {
+     "role": "manufacturer",
+     "name": "질버",
+     "name_en": "Xilver",
+     "source": 5
+    },
+    {
+     "role": "owner",
+     "name": "한화스토어즈",
+     "name_en": "Hanwha Stores",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.archiweb.cz/en/b/galleria-hall-west",
+     "kind": "specialist_media",
+     "publisher": "archiweb.cz",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://awards.mediaarchitecture.org/mab/project/201",
+     "kind": "specialist_media",
+     "publisher": "Media Architecture Institute",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://koreascience.kr/article/JAKO201631342683953.pdf",
+     "kind": "academic",
+     "publisher": "KoreaScience",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://world-architects.com/es/projects/view/galleria-department-store",
+     "kind": "specialist_media",
+     "publisher": "World-Architects",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.buildings.com/architecture/interiors/article/55257012/leds-transform-department-store-in-seoul",
+     "kind": "specialist_media",
+     "publisher": "Buildings",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "외피 유형: 유리 디스크는 현재 분류에 없음"
+   ]
+  },
+  {
+   "target": "SEOUL007",
+   "name": "코엑스 K-POP 스퀘어",
+   "summary_ko": {
+    "value": "코엑스 외벽의 두 면을 곡면으로 이은 대형 LED 화면이다. 2018년 3월 설치됐고, 2020년 디스트릭트의 「WAVE」로 널리 알려졌다. 2026년 7월 화면을 새로 바꿨다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_cabinet_screen",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "anamorphic_3d"
+     ],
+     "source": 2
+    },
+    "content_types": {
+     "value": [
+      "advertising",
+      "artwork",
+      "anamorphic_3d"
+     ],
+     "source": 2
+    },
+    "year_installed": {
+     "value": 2018,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "건물 두 면을 곡면으로 이은 LED 화면. 2018년 설치 당시 약 81×20m",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "plaza"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "manufacturer",
+     "name": "삼성전자",
+     "name_en": "Samsung Electronics",
+     "source": 1
+    },
+    {
+     "role": "operator",
+     "name": "CJ CGV",
+     "name_en": "CJ CGV",
+     "source": 2
+    },
+    {
+     "role": "media_artist",
+     "name": "디스트릭트",
+     "name_en": "d’strict",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://news.samsung.com/kr/삼성전자-국내-최대-규모-led사이니지-설치",
+     "kind": "official",
+     "publisher": "삼성전자 뉴스룸",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://cjnews.cj.net/?p=77671",
+     "kind": "official",
+     "publisher": "CJ뉴스룸",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "2026년 교체 후 화면 면적과 해상도"
+   ]
+  },
+  {
+   "target": "SEOUL008",
+   "name": "신세계스퀘어",
+   "summary_ko": {
+    "value": "신세계백화점 본점 외벽을 감싸는 1,292.3㎡ LED 화면이다. 2024년 11월 문을 열어 연말 영상과 광고, 미디어아트를 상영한다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_cabinet_screen",
+     "source": 3
+    },
+    "content_types": {
+     "value": [
+      "advertising",
+      "artwork"
+     ],
+     "source": 3
+    },
+    "year_installed": {
+     "value": 2024,
+     "source": 2
+    },
+    "display_area_m2": {
+     "value": 1292.3,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "본점 외벽을 감싸는 약 71.8×17.9m 화면",
+     "source": 3
+    },
+    "spatial_context": {
+     "value": [
+      "commercial_district"
+     ],
+     "source": 3
+    }
+   },
+   "credits": [
+    {
+     "role": "manufacturer",
+     "name": "삼성전자",
+     "name_en": "Samsung Electronics",
+     "source": 3
+    },
+    {
+     "role": "operator",
+     "name": "신세계백화점",
+     "name_en": "Shinsegae Department Store",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.smarttoday.co.kr/ko-kr/articles/64888",
+     "kind": "news",
+     "publisher": "스마트투데이",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.inews24.com/view/1777356",
+     "kind": "news",
+     "publisher": "아이뉴스24",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://news.samsung.com/kr/삼성전자-신세계백화점-본점-초대형-led-사이니지-공급",
+     "kind": "official",
+     "publisher": "삼성전자 뉴스룸",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "외피 유형"
+   ]
+  },
+  {
+   "target": "SEOUL002",
+   "name": "아뜰리에 광화",
+   "summary_ko": {
+    "value": "세종문화회관 체임버홀과 대극장 측면 벽에 영상을 비추는 서울시의 미디어아트 전시장이다. 광화문광장이 다시 문을 연 2022년 8월에 시작했다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sound"
+     ],
+     "source": 2
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2022,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "체임버홀 벽면 44×11m, 대극장 우측 벽면 13×11m",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "plaza"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2005263",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2007545",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 광원 종류"
+   ]
+  },
+  {
+   "target": "SEOUL005",
+   "name": "서울로미디어캔버스",
+   "summary_ko": {
+    "value": "만리동광장 앞 우리은행 건물의 유리 LED 화면을 쓰는 미디어아트 전시장이다. 2017년 서울시와 우리은행의 협약으로 열렸고 신진 작가 공모전을 이어 왔다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_media_glass",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2017,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "우리은행 건물 상단의 유리 LED 화면",
+     "source": 2
+    },
+    "spatial_context": {
+     "value": [
+      "plaza"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://news.seoul.go.kr/culture/archives/530300",
+     "kind": "public_agency",
+     "publisher": "서울특별시",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2020269",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "화면 면적과 해상도"
+   ]
+  },
+  {
+   "target": "SEOUL003",
+   "name": "해치마당 미디어월",
+   "summary_ko": {
+    "value": "광화문광장에서 해치마당으로 내려가는 길에 놓인 길이 53m의 LED 벽이다. 2022년 8월 광장 재개장과 함께 설치됐다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_cabinet_screen",
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2022,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 106,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "진입부 벽을 따라 길이 53m, 높이 최대 3.25m",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "plaza"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://economist.co.kr/article/view/ecn202208270035",
+     "kind": "news",
+     "publisher": "이코노미스트",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "제작사와 해상도"
+   ]
+  },
+  {
+   "target": "REG-KR-0029",
+   "name": "서울라이트 광화문",
+   "summary_ko": {
+    "value": "광화문과 광화문광장에서 열리는 겨울 빛 축제다. 광화문을 배경으로 한 미디어파사드 쇼와 광장의 조명 공연으로 이뤄진다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "content_types": {
+     "value": [
+      "event_program"
+     ],
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "heritage_site",
+      "plaza"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2020380",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": null
+    }
+   ],
+   "open": [
+    "투사 장비와 설치 방식",
+    "참여 작가"
+   ]
+  },
+  {
+   "target": "REG-KR-0019",
+   "name": "ACC 미디어월",
+   "summary_ko": {
+    "value": "국립아시아문화전당 입구의 미디어월이다. 2025년 새로 지어, LED 벽(37×9m)과 바람에 움직이는 알루미늄 모듈 벽(35m)을 하나로 이었다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "mixed",
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2025,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "LED 벽 37×9m와 알루미늄 모듈 약 9,900개로 된 35m 파라메트릭 벽",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "cultural_district"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://www.twig24.com/news/local_gj/2025/09/25/20250925020011",
+     "kind": "news",
+     "publisher": "서울신문",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "작가·설계자",
+    "해상도"
+   ]
+  },
+  {
+   "target": "REG-KR-0049",
+   "name": "영화의전당 빅루프",
+   "summary_ko": {
+    "value": "쿱 힘멜블라우가 설계한 영화의전당의 큰 지붕이다. 기둥 없이 85m를 내민 지붕 밑면을 LED로 채워 광장 위에 영상을 펼친다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_backlit_cladding",
+     "source": 2
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "event_program"
+     ],
+     "source": 4
+    },
+    "year_completed": {
+     "value": 2011,
+     "source": 3
+    },
+    "facade_composition": {
+     "value": "85m 캔틸레버 지붕의 유리 밑면 뒤 LED",
+     "source": 2
+    },
+    "spatial_context": {
+     "value": [
+      "plaza"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "architect",
+     "name": "쿱 힘멜블라우",
+     "name_en": "Coop Himmelb(l)au",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://coop-himmelblau.at/projects/busan-cinema-center-busan-international-film-festival/",
+     "kind": "official",
+     "publisher": "Coop Himmelb(l)au",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.dezeen.com/2012/09/18/busan-cinema-centre-by-coop-himmelblau/",
+     "kind": "specialist_media",
+     "publisher": "Dezeen",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.archdaily.com/173193/cinema-center-in-busan-south-korea-coop-himmelblau",
+     "kind": "specialist_media",
+     "publisher": "ArchDaily",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://world-architects.com/fa/projects/view/busan-cinema-center",
+     "kind": "specialist_media",
+     "publisher": "World-Architects",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 수량과 해상도"
+   ]
+  },
+  {
+   "target": "REG-KR-0124",
+   "name": "대전 스카이로드",
+   "summary_ko": {
+    "value": "으능정이거리 위를 덮은 길이 214m, 폭 13.3m의 LED 영상 아케이드다. 2013년 완공됐고, 휴대전화로 보낸 문자와 사진을 화면에 띄우기도 한다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_cabinet_screen",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "mobile_interaction"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "advertising",
+      "interactive"
+     ],
+     "source": 1
+    },
+    "year_completed": {
+     "value": 2013,
+     "source": 1
+    },
+    "interactive": {
+     "value": true,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "거리 상부 길이 214m, 폭 13.3m",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "street"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "operator",
+     "name": "대전관광공사",
+     "name_en": "Daejeon Tourism Organization",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=5825",
+     "kind": "public_agency",
+     "publisher": "대전광역시",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "해상도와 제작사"
+   ]
+  },
+  {
+   "target": "REG-KR-0028",
+   "name": "수원화성 미디어아트",
+   "summary_ko": {
+    "value": "수원화성의 성문과 성벽에 영상을 비추는 가을 행사로 2021년에 시작했다. 첫해에는 화서문과 서북공심돈, 양옆 성벽까지 최대 220m를 화면으로 썼다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "envelope_type": {
+     "value": "historic_facade",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "event_program",
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2021,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "화서문·서북공심돈과 성벽 최대 220m(2021년)",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "heritage_site"
+     ],
+     "source": 1
+    },
+    "operating_status": {
+     "value": "seasonal",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "producer",
+     "name": "수원문화재단",
+     "name_en": "Suwon Cultural Foundation",
+     "source": 1
+    },
+    {
+     "role": "producer",
+     "name": "이창근",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://zdnet.co.kr/view/?no=20210924142644",
+     "kind": "news",
+     "publisher": "지디넷코리아",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 수와 사양"
+   ]
+  },
+  {
+   "target": "REG-KR-0025",
+   "name": "빛의 벙커",
+   "summary_ko": {
+    "value": "국가 기간통신망을 운용하던 비밀 벙커를 고쳐 2018년 문을 연 몰입형 전시장이다. 벽과 기둥, 바닥에 명화를 비춘다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 2
+    },
+    "year_operating_since": {
+     "value": 2018,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "옛 통신 벙커의 벽·기둥·바닥",
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://twig24.com/news/lifestyle/trip/2021/12/02/20211202018001",
+     "kind": "news",
+     "publisher": "서울신문",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.khan.co.kr/article/202502220900025",
+     "kind": "news",
+     "publisher": "경향신문",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 수와 면적"
+   ]
+  },
+  {
+   "target": "REG-KR-0024",
+   "name": "아르떼뮤지엄 제주",
+   "summary_ko": {
+    "value": "스피커 공장이던 약 1,400평 공간을 고친 몰입형 미디어아트 전시장이다. 「WAVE」를 만든 디스트릭트가 운영한다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "technologies": {
+     "value": [
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "옛 스피커 공장, 층고 최대 10m",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "producer",
+     "name": "디스트릭트",
+     "name_en": "d’strict",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.ktriptips.com/kor/tourspot/2714241",
+     "kind": "reference",
+     "publisher": "한국관광공사 TourAPI 자료",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "개관 연도",
+    "설치 방식과 프로젝터 수"
+   ]
+  },
+  {
+   "target": "SEOUL045",
+   "name": "반포대교 달빛무지개분수",
+   "summary_ko": {
+    "value": "반포대교 양옆 1,140m 구간에서 노즐 380개로 한강 물을 뿜고 LED 조명과 음악을 더한다. 세계에서 가장 긴 교량 분수로 기네스북에 올랐다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "envelope_type": {
+     "value": "bridge_infrastructure",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "led_rgb",
+      "sound"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2009,
+     "source": 2
+    },
+    "facade_composition": {
+     "value": "교량 양옆 1,140m, 노즐 380개",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "bridge",
+      "waterfront"
+     ],
+     "source": 1
+    },
+    "operating_status": {
+     "value": "seasonal",
+     "source": 2
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2014254",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Banpo_Bridge",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "조명 설계자",
+    "등기구 수"
+   ]
+  },
+  {
+   "target": "SEOUL046",
+   "name": "서울로7017 야간조명",
+   "summary_ko": {
+    "value": "서울역 고가를 고친 보행로의 야간 조명이다. 짙은 푸른빛 바닥 위에서 나무 화분의 띠조명 551개가 별처럼 빛난다. MVRDV의 설계에 로지어르 판데르헤이더의 조명 계획을 더했다.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fields": {
+    "envelope_type": {
+     "value": "bridge_infrastructure",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "led_rgb"
+     ],
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2017,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "통합폴 111개의 LED 조명등 555개, 화분 띠조명 551개",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "bridge",
+      "park"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "architect",
+     "name": "MVRDV",
+     "name_en": "MVRDV",
+     "source": 2
+    },
+    {
+     "role": "lighting_designer",
+     "name": "로지어르 판데르헤이더",
+     "name_en": "Rogier van der Heide",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/1081963",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://rogiervanderheide.com/seoullo-7017-sky-garden-lighting-design",
+     "kind": "official",
+     "publisher": "Rogier van der Heide",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://news.seoul.go.kr/citybuild/archives/234877",
+     "kind": "public_agency",
+     "publisher": "서울특별시",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": []
+  },
+  {
+   "target": "SEOUL047",
+   "name": "홍제유연",
+   "summary_ko": {
+    "value": "50년 동안 막혀 있던 유진상가 지하 물길을 2020년에 연 공공미술 공간이다. 기둥 사이로 빛과 소리, 홀로그램 작품이 이어지고, 「온기」는 관람객의 체온을 감지해 빛깔을 바꾼다.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "mixed",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sensors",
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "interactive"
+     ],
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2020,
+     "source": 2
+    },
+    "interactive": {
+     "value": true,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "건물을 받치는 기둥 100여 개 사이의 물길",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "curator",
+     "name": "장석준",
+     "source": 2
+    },
+    {
+     "role": "media_artist",
+     "name": "팀코워크",
+     "source": 2
+    },
+    {
+     "role": "media_artist",
+     "name": "뮌",
+     "name_en": "Mioon",
+     "source": 2
+    },
+    {
+     "role": "media_artist",
+     "name": "진기종",
+     "source": 2
+    },
+    {
+     "role": "media_artist",
+     "name": "윤형민",
+     "source": 2
+    },
+    {
+     "role": "media_artist",
+     "name": "홍초선",
+     "source": 2
+    },
+    {
+     "role": "media_artist",
+     "name": "염상훈",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/1503245",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/2012092",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://mediahub.seoul.go.kr/archives/1503384",
+     "kind": "public_agency",
+     "publisher": "서울특별시 내 손안에 서울",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": []
+  },
+  {
+   "target": "Q796012",
+   "name": "BIX",
+   "name_ko": "BIX 미디어파사드 (쿤스트하우스 그라츠)",
+   "summary_ko": {
+    "value": "쿤스트하우스 그라츠의 강 쪽 외피 안에 형광등 930개를 넣어 건물 자체를 화면으로 만든 작업이다. 한 등이 한 픽셀이 되어 초당 20프레임으로 움직인다. 2003년 완성됐고 2010년 뉴욕 현대미술관 소장품이 됐다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "other",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2003,
+     "source": 1
+    },
+    "resolution_text": {
+     "value": "형광등 930개(930픽셀), 초당 20프레임",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "동쪽 외피 안쪽에 넣은 형광등 930개",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "facade_designer",
+     "name": "리얼리티스 유나이티드",
+     "name_en": "realities:united",
+     "source": 1
+    },
+    {
+     "role": "architect",
+     "name": "피터 쿡",
+     "name_en": "Peter Cook",
+     "source": 1
+    },
+    {
+     "role": "architect",
+     "name": "콜린 푸르니에",
+     "name_en": "Colin Fournier",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/BIX_Medienfassade",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (de)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "외피 재료"
+   ]
+  },
+  {
+   "target": "Q351126",
+   "name": "블링켄라이츠",
+   "name_ko": "프로젝트 블링켄라이츠",
+   "summary_ko": {
+    "value": "베를린 하우스 데스 레러스의 정면을 흑백 저해상도 화면으로 바꾼 작업이다. 2001년 카오스 컴퓨터 클럽이 창립 20주년을 맞아 만들었고, 시민이 휴대전화로 퐁 게임을 하거나 애니메이션을 보내 띄울 수 있었다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "technologies": {
+     "value": [
+      "mobile_interaction"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "interactive"
+     ],
+     "source": 1
+    },
+    "interactive": {
+     "value": true,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "건물 정면 전체를 흑백 화면으로 사용",
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Project_Blinkenlights",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "광원과 제어 방식"
+   ]
+  },
+  {
+   "target": "Q2494975",
+   "name": "우니카 타워",
+   "name_ko": "우니카 타워",
+   "summary_ko": {
+    "value": "7,000㎡가 넘는 외벽에 LED 약 16만 개를 점처럼 배치한 빈의 사옥이다. 조명 설계는 리히트 쿤스트 리히트, 미디어아트는 마더·슈투블리치·비어만이 맡았다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_linear_pixel",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "pixel_points"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "advertising"
+     ],
+     "source": 1
+    },
+    "resolution_text": {
+     "value": "4만 픽셀 이상, 초당 25프레임",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "7,000㎡가 넘는 외벽의 LED 점 배열, LED 약 16만 개",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "lighting_designer",
+     "name": "리히트 쿤스트 리히트",
+     "name_en": "Licht Kunst Licht",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "홀거 마더",
+     "name_en": "Holger Mader",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "알렉산더 슈투블리치",
+     "name_en": "Alexander Stublić",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "하이케 비어만",
+     "name_en": "Heike Wiermann",
+     "source": 1
+    },
+    {
+     "role": "manufacturer",
+     "name": "바코",
+     "name_en": "Barco",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Uniqa_Tower",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "외피 유형"
+   ]
+  },
+  {
+   "target": "Q184921",
+   "name": "차일갈레리",
+   "name_ko": "차일갈레리",
+   "summary_ko": {
+    "value": "프랑크푸르트의 쇼핑센터로, 2010년 개축 때 디자인 사무소 3deluxe가 LED 약 1만 4천 개짜리 외벽 화면을 더했다. 2016년 철거돼 지금은 볼 수 없다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "year_installed": {
+     "value": 2010,
+     "source": 1
+    },
+    "year_completed": {
+     "value": 1992,
+     "source": 1
+    },
+    "year_ended": {
+     "value": 2016,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 260,
+     "source": 1
+    },
+    "operating_status": {
+     "value": "demolished",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "외벽 260㎡ 화면, LED 약 1만 4천 개",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "street"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "facade_designer",
+     "name": "3deluxe",
+     "name_en": "3deluxe",
+     "source": 1
+    },
+    {
+     "role": "architect",
+     "name": "크람 + 슈트리글",
+     "name_en": "Kramm + Strigl",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Zeilgalerie",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (de)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 설치 방식"
+   ]
+  },
+  {
+   "target": "REG-AE-0004",
+   "name": "부르즈 할리파",
+   "summary_ko": {
+    "value": "828m 타워의 한쪽 면을 LED 120만여 개로 덮은 미디어파사드다. 2015년 행사용으로 설치됐다가 상설 쇼로 자리 잡았다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_linear_pixel",
+     "source": 1
+    },
+    "envelope_type": {
+     "value": "glass_curtain_wall",
+     "source": 4
+    },
+    "technologies": {
+     "value": [
+      "pixel_points"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "event_program"
+     ],
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2015,
+     "source": 2
+    },
+    "display_area_m2": {
+     "value": 33000,
+     "source": 3
+    },
+    "resolution_text": {
+     "value": "LED 약 120만 개",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "유리 커튼월 한쪽 면",
+     "source": 4
+    },
+    "spatial_context": {
+     "value": [
+      "skyline"
+     ],
+     "source": 2
+    }
+   },
+   "credits": [
+    {
+     "role": "manufacturer",
+     "name": "사코 테크놀로지스",
+     "name_en": "Saco Technologies",
+     "source": 2
+    },
+    {
+     "role": "owner",
+     "name": "에마르",
+     "name_en": "Emaar Properties",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://gulfnews.com/uae/how-burj-khalifa-puts-on-its-stellar-light-shows-1.61074857",
+     "kind": "news",
+     "publisher": "Gulf News",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://cdmlight.com/?p=1018",
+     "kind": "official",
+     "publisher": "CD+M Lighting Design Group",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.archdaily.com/796295/watch-how-the-worlds-largest-led-screen-was-installed-at-the-burj-khalifa",
+     "kind": "specialist_media",
+     "publisher": "ArchDaily",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.architectmagazine.com/technology/architectural-detail/detail-burj-khalifa-curtain-wall_o",
+     "kind": "specialist_media",
+     "publisher": "Architect Magazine",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 고정 위치(수직 핀)의 공식 자료"
+   ]
+  },
+  {
+   "target": "Q33993",
+   "name": "카잔 아레나",
+   "summary_ko": {
+    "value": "축구 경기장 정면에 3,622㎡의 LED 화면을 붙인 사례다. 2013년 6월 설치됐다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "year_installed": {
+     "value": 2013,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 3622,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "경기장 정면의 LED 화면",
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://invidis.de/digital-signage-explorer/kazan-kazan-arena/",
+     "kind": "specialist_media",
+     "publisher": "invidis",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 설치 방식과 해상도"
+   ]
+  },
+  {
+   "target": "Q15014400",
+   "name": "타우론 아레나",
+   "name_ko": "타우론 아레나 크라쿠프",
+   "summary_ko": {
+    "value": "원형 금속 격자 외벽을 두른 실내 경기장이다. 외벽 가운데 5,100㎡가 영상 화면으로 작동한다. 2014년 완공됐다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "display_area_m2": {
+     "value": 5100,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "1만 8천㎡ 원형 금속 격자 외벽을 두른 LED 띠",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "manufacturer",
+     "name": "콜로세오",
+     "name_en": "ColosseoEAS",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.colosseoeas.com/?p=10970",
+     "kind": "official",
+     "publisher": "ColosseoEAS",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.stadiaworld.com/ebooks/digital-displays/13/",
+     "kind": "specialist_media",
+     "publisher": "Stadiaworld",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 설치 방식",
+    "건축가"
+   ]
+  },
+  {
+   "target": "Q96055560",
+   "name": "에토피아",
+   "name_ko": "에토피아 예술기술센터",
+   "summary_ko": {
+    "value": "사라고사의 예술·기술 센터로 2013년 문을 열었다. 폭 20m 화면 두 개로 된 미디어파사드에서 센터가 개발한 작품을 상영한다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_completed": {
+     "value": 2013,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "폭 20m 화면 두 구간",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "curator",
+     "name": "하비에르 갈란",
+     "name_en": "Javier Galán",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Etopia_Centre_for_Arts_%26_Technology",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 설치 방식과 해상도",
+    "건축가"
+   ]
+  },
+  {
+   "target": "Q328491",
+   "name": "바이엘 고층사옥",
+   "name_ko": "바이엘 고층사옥 미디어 조형물",
+   "summary_ko": {
+    "value": "122m 사옥을 LED 560만 개의 거대한 미디어 조형물로 바꾸려다 기술 문제로 2011년에 포기한 사례다. 건물은 2012년 철거됐다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "year_ended": {
+     "value": 2012,
+     "source": 1
+    },
+    "operating_status": {
+     "value": "demolished",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "외벽에 LED 560만 개를 붙이는 계획, 미완성",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "architect",
+     "name": "헨트리히, 페치니크 & 파르트너",
+     "name_en": "Hentrich, Petschnigg & Partner",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://de.wikipedia.org/wiki/Bayer-Hochhaus",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (de)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 고정 방식과 실패 원인의 기술 자료"
+   ]
+  },
+  {
+   "target": "Q5839725",
+   "name": "C3A",
+   "name_ko": "안달루시아 현대창작센터 C3A",
+   "summary_ko": {
+    "value": "과달키비르강 쪽 외벽의 오목한 다각형 홈 1,300여 개 뒤에 흑백 LED를 넣었다. 낮에는 콘크리트 벽으로 보이고 밤에는 저해상도 화면이 된다. BIX에서 영감을 받았고 같은 리얼리티스 유나이티드가 참여했다.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_backlit_cladding",
+     "source": 1
+    },
+    "envelope_type": {
+     "value": "concrete",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "led_mono"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 3
+    },
+    "year_completed": {
+     "value": 2013,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 1300,
+     "source": 2
+    },
+    "resolution_text": {
+     "value": "크기가 다른 홈 1,314개가 픽셀 역할",
+     "source": 2
+    },
+    "facade_composition": {
+     "value": "유리섬유 보강 콘크리트(GRC) 패널의 오목한 홈 뒤 LED",
+     "source": 2
+    },
+    "spatial_context": {
+     "value": [
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "architect",
+     "name": "니에토 소베하노",
+     "name_en": "Nieto Sobejano Arquitectos",
+     "source": 2
+    },
+    {
+     "role": "facade_designer",
+     "name": "리얼리티스 유나이티드",
+     "name_en": "realities:united",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://arquitecturaviva.com/works/centro-de-creacion-contemporanea-9",
+     "kind": "specialist_media",
+     "publisher": "Arquitectura Viva",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://awards.mediaarchitecture.org/mab/project/172",
+     "kind": "specialist_media",
+     "publisher": "Media Architecture Institute",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.arc-magazine.com/?p=11875",
+     "kind": "specialist_media",
+     "publisher": "arc magazine",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": []
+  },
+  {
+   "target": "REG-US-0002",
+   "name": "스피어 엑소스피어",
+   "fields": {
+    "installation_method": {
+     "value": "led_linear_pixel",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "pixel_points"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "advertising"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2023,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 54000,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "구형 외피 전체를 덮은 LED 퍽 약 120만 개",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "skyline"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://avnetwork.com/news/spheres-fully-programmable-led-screen-transforms-the-las-vegas-skyline",
+     "kind": "specialist_media",
+     "publisher": "AVNetwork",
+     "checked_at": null
+    },
+    {
+     "url": "https://blooloop.com/technology/news/sphere-las-vegas-illuminated-exterior/",
+     "kind": "specialist_media",
+     "publisher": "blooloop",
+     "checked_at": null
+    }
+   ],
+   "open": [
+    "해상도",
+    "건축가"
+   ]
+  },
+  {
+   "target": "Q131314431",
+   "name": "팀랩 보더리스",
+   "name_ko": "팀랩 보더리스 (아자부다이 힐스)",
+   "summary_ko": {
+    "value": "팀랩과 모리빌딩이 함께 운영하는 상설 디지털아트 전시장이다. 2018년 도쿄 아오미에서 시작해 2024년 2월 아자부다이 힐스로 옮겨 다시 열었다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2018,
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://ko.wikipedia.org/wiki/TeamLab_Borderless:_MORI_Building_DIGITAL_ART_MUSEUM",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (ko)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 수와 면적"
+   ]
+  },
+  {
+   "target": "REG-JP-0001",
+   "name": "팀랩 플래닛",
+   "name_ko": "팀랩 플래닛 도쿄",
+   "summary_ko": {
+    "value": "맨발로 물에 들어가 작품 속을 걷는 도쿄 도요스의 전시장이다. 2018년 7월 문을 열었고 2025년 1월 숲 구역을 더해 1.5배로 넓혔다. 관람객이 다가가면 꽃이 오르내리는 작품도 있다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "content_types": {
+     "value": [
+      "artwork",
+      "interactive"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2018,
+     "source": 1
+    },
+    "interactive": {
+     "value": true,
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "producer",
+     "name": "DMM.com",
+     "name_en": "DMM.com",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/TeamLab_Planets_TOKYO_DMM.com",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "장비 구성"
+   ]
+  },
+  {
+   "target": "REG-FR-0001",
+   "name": "아틀리에 데 뤼미에르",
+   "name_ko": "빛의 아틀리에 (아틀리에 데 뤼미에르)",
+   "summary_ko": {
+    "value": "파리 11구의 옛 철강 주조공장에 프로젝터 140대와 스피커 50대를 설치한 디지털아트 전시장이다. 2018년 4월 클림트 전시로 문을 열었다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2018,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "옛 주조공장 내부, 프로젝터 140대",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "operator",
+     "name": "퀼튀르에스파스",
+     "name_en": "Culturespaces",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "잔프랑코 이안누치",
+     "name_en": "Gianfranco Iannuzzi",
+     "source": 1
+    },
+    {
+     "role": "manufacturer",
+     "name": "바코",
+     "name_en": "Barco",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Atelier_des_Lumi%C3%A8res",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (fr)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 광원 종류"
+   ]
+  },
+  {
+   "target": "REG-FR-0002",
+   "name": "바생 데 뤼미에르",
+   "name_ko": "빛의 수조 (바생 데 뤼미에르)",
+   "summary_ko": {
+    "value": "제2차 세계대전 때 독일군 잠수함 기지였던 보르도의 물이 찬 도크 네 곳을 쓴다. 프로젝터 90대로 1만 2천㎡에 영상을 비춘다. 2020년 6월 열었다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2020,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 12000,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "길이 110m 도크 네 곳, 프로젝터 90대",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "operator",
+     "name": "퀼튀르에스파스",
+     "name_en": "Culturespaces",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Bassins_des_Lumi%C3%A8res",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (fr)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 광원 종류"
+   ]
+  },
+  {
+   "target": "REG-FR-0003",
+   "name": "카리에르 데 뤼미에르",
+   "name_ko": "빛의 채석장 (카리에르 데 뤼미에르)",
+   "summary_ko": {
+    "value": "레보드프로방스의 옛 석회암 채석장 벽과 기둥, 천장에 영상을 비추는 전시장이다. 1977년 「이미지의 성당」으로 시작한 자리를 2012년 새 이름으로 다시 열었다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2012,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "석회암 채석장의 벽·기둥·천장",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "operator",
+     "name": "퀼튀르에스파스",
+     "name_en": "Culturespaces",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Carri%C3%A8res_de_Lumi%C3%A8res",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (fr)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 수와 면적"
+   ]
+  },
+  {
+   "target": "REG-US-0004",
+   "name": "아트 온 더 마트",
+   "summary_ko": {
+    "value": "시카고강 건너편에서 프로젝터 34대로 옛 머천다이즈 마트의 강변 벽면 약 1헥타르를 비춘다. 광고 없이 예술 작품만 상영하며 2018년 9월 시작했다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "envelope_type": {
+     "value": "historic_facade",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 2
+    },
+    "year_operating_since": {
+     "value": 2018,
+     "source": 2
+    },
+    "facade_composition": {
+     "value": "강변 벽면 약 1헥타르, 크리스티 박서 4K30 프로젝터 34대",
+     "source": 3
+    },
+    "spatial_context": {
+     "value": [
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "producer",
+     "name": "옵스큐라 디지털",
+     "name_en": "Obscura Digital",
+     "source": 2
+    },
+    {
+     "role": "architect",
+     "name": "발레리오 듀월트 트레인",
+     "name_en": "Valerio Dewalt Train Associates",
+     "source": 2
+    },
+    {
+     "role": "owner",
+     "name": "보네이도 리얼티 트러스트",
+     "name_en": "Vornado Realty Trust",
+     "source": 2
+    },
+    {
+     "role": "manufacturer",
+     "name": "크리스티",
+     "name_en": "Christie Digital",
+     "source": 3
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://urbanland.uli.org/planning-design/art-on-themart-along-the-chicago-river",
+     "kind": "specialist_media",
+     "publisher": "Urban Land (ULI)",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://chicago.gov/city/en/depts/mayor/press_room/press_releases/2018/august/081618_ArtOntheMart.html",
+     "kind": "public_agency",
+     "publisher": "City of Chicago",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.christiedigital.com/press-releases/obscura-digital-transforms-chicagos-themart",
+     "kind": "official",
+     "publisher": "Christie Digital",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 광원 종류"
+   ]
+  },
+  {
+   "target": "REG-AU-0001",
+   "name": "바두 길리",
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2017,
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://www.sydneyoperahouse.com/experiences/badu-gili",
+     "kind": "official",
+     "publisher": "Sydney Opera House",
+     "checked_at": null
+    }
+   ],
+   "open": [
+    "프로젝터 수",
+    "회차별 작가"
+   ]
+  },
+  {
+   "target": "Q2961245",
+   "name": "샤르트르 빛 축제",
+   "name_ko": "샤르트르 앙 뤼미에르 (빛의 샤르트르)",
+   "summary_ko": {
+    "value": "해마다 4월부터 10월까지 샤르트르 시내 기념물에 빛과 음악을 입히는 행사로 2003년 시작했다. 2016년에는 대성당을 비롯한 24곳을 비췄다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "envelope_type": {
+     "value": "historic_facade",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "event_program"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2003,
+     "source": 1
+    },
+    "operating_status": {
+     "value": "seasonal",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "대성당 등 시내 기념물 24곳(2016년)",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "heritage_site"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Chartres_en_lumi%C3%A8res",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (fr)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "투사 장비와 제작사"
+   ]
+  },
+  {
+   "target": "CAT-1CT46DX",
+   "name": "시테 메무아르",
+   "name_ko": "시테 메무아르 (기억의 도시)",
+   "summary_ko": {
+    "value": "몬트리올 구시가의 벽과 골목, 바닥, 나무에 도시의 역사를 담은 장면 20여 개를 비춘다. 2016년 5월 시작했고 무료 앱으로 대사와 음악을 들을 수 있다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "mobile_interaction",
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2016,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "건물 벽·골목 바닥·나무",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "street"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "media_artist",
+     "name": "미셸 르미외",
+     "name_en": "Michel Lemieux",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "빅토르 필롱",
+     "name_en": "Victor Pilon",
+     "source": 1
+    },
+    {
+     "role": "other",
+     "name": "미셸 마르크 부샤르 (극본)",
+     "name_en": "Michel Marc Bouchard (text)",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://www.mtl.org/en/experience/cite-memoire-brings-past-life-montreal",
+     "kind": "official",
+     "publisher": "Tourisme Montréal",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://www.cbc.ca/news/canada/montreal/cite-memoire-projections-1.3589174",
+     "kind": "news",
+     "publisher": "CBC News",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "프로젝터 수와 사양"
+   ]
+  },
+  {
+   "target": "REG-JP-0005",
+   "name": "도쿄도청 프로젝션 매핑",
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2024,
+     "source": 1
+    },
+    "display_area_m2": {
+     "value": 13904.956,
+     "source": 2
+    },
+    "facade_composition": {
+     "value": "제1본청사 동쪽 벽면",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "skyline"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://www.english.metro.tokyo.lg.jp/w/000-101-010299",
+     "kind": "public_agency",
+     "publisher": "Tokyo Metropolitan Government",
+     "checked_at": null
+    },
+    {
+     "url": "https://www.guinnessworldrecords.com/world-records/760680-largest-architectural-projection-mapped-display-permanent",
+     "kind": "reference",
+     "publisher": "Guinness World Records",
+     "checked_at": null
+    }
+   ],
+   "open": [
+    "프로젝터 수",
+    "참여 작가"
+   ]
+  },
+  {
+   "target": "Q3224819",
+   "name": "이미지 방앗간",
+   "name_ko": "이미지 방앗간 (물랭 아 이마주)",
+   "summary_ko": {
+    "value": "로베르 르파주와 엑스 마키나가 퀘벡시 400주년을 맞아 만든 야외 영상이다. 높이 30m, 길이 600m의 항구 곡물 사일로를 프로젝터 27대로 비췄다. 2008년부터 2013년까지 여름마다 상영하기로 했다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "projection",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "event_program"
+     ],
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2008,
+     "source": 1
+    },
+    "operating_status": {
+     "value": "ended",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "곡물 사일로 높이 30m, 길이 600m, 프로젝터 27대",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "media_artist",
+     "name": "로베르 르파주",
+     "name_en": "Robert Lepage",
+     "source": 1
+    },
+    {
+     "role": "producer",
+     "name": "엑스 마키나",
+     "name_en": "Ex Machina",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://fr.wikipedia.org/wiki/Le_Moulin_%C3%A0_images",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (fr)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "마지막 상영 연도"
+   ]
+  },
+  {
+   "target": "Q118609716",
+   "name": "모빌의 대화",
+   "name_ko": "모빌의 대화",
+   "summary_ko": {
+    "value": "움직이는 조형물 다섯 개가 빛과 소리로 서로 대화하고 관람객도 끼어들 수 있는 초기 인터랙티브 작품이다. 사이버네틱스 학자 고든 파스크가 1967~68년에 만들어 런던 「사이버네틱 세렌디피티」전에 냈다. ZKM에는 2018년 재제작본이 있다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "kinetic",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "sensors",
+      "sound"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "interactive",
+      "artwork"
+     ],
+     "source": 1
+    },
+    "interactive": {
+     "value": true,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "모빌 다섯 개, 약 300×305×366cm",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "other",
+     "name": "폴 팽거로 (재제작)",
+     "name_en": "Paul Pangaro (replica)",
+     "source": 1
+    },
+    {
+     "role": "other",
+     "name": "TJ 매클리시 (재제작)",
+     "name_en": "TJ McLeish (replica)",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://zkm.de/en/node/42230",
+     "kind": "official",
+     "publisher": "ZKM Karlsruhe",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://interactions.acm.org/enter/view/demo-hour64/4",
+     "kind": "academic",
+     "publisher": "ACM Interactions",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "연도: ZKM은 1969년, 전시 기록은 1968년"
+   ]
+  },
+  {
+   "target": "Q116484",
+   "name": "이매진 피스 타워",
+   "name_ko": "이매진 피스 타워",
+   "summary_ko": {
+    "value": "오노 요코가 존 레넌을 기리며 아이슬란드 비데이섬에 세운 빛기둥이다. 서치라이트 15대와 거울 프리즘이 빛을 하늘로 쏘아 올린다. 해마다 10월 9일부터 12월 8일까지, 그리고 연말연시와 춘분 무렵에 켠다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "other",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2007,
+     "source": 1
+    },
+    "operating_status": {
+     "value": "seasonal",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "지름 10m의 흰 돌 우물에서 서치라이트 15대로 투사",
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Imagine_Peace_Tower",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": []
+  },
+  {
+   "target": "Q7715933",
+   "name": "더 베이 라이츠",
+   "name_ko": "더 베이 라이츠",
+   "summary_ko": {
+    "value": "샌프란시스코 베이브리지의 케이블에 흰 LED 2만 5천 개를 단 리오 비야레알의 작품이다. 컴퓨터가 되풀이되지 않는 무늬를 만든다. 2013년 시작해 2023년 꺼졌다가 2026년 3월 다시 켜졌다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_linear_pixel",
+     "source": 1
+    },
+    "envelope_type": {
+     "value": "bridge_infrastructure",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "led_mono",
+      "generative"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "generative"
+     ],
+     "source": 1
+    },
+    "resolution_text": {
+     "value": "LED 2만 5천 개, 밝기 255단계(2013년)",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "현수교 케이블 2.9km, 30cm 간격",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "bridge",
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "producer",
+     "name": "일루미네이트 디 아츠",
+     "name_en": "Illuminate the Arts",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bay_Lights",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "2026년 재설치 후 LED 수와 색"
+   ]
+  },
+  {
+   "target": "Q12640281",
+   "name": "태양에게 인사",
+   "summary_ko": {
+    "value": "지름 22m 원에 유리판 300장을 깔고 그 아래 태양광 모듈과 조명을 넣은 바닷가 광장이다. 낮에 모은 햇빛으로 전기를 만들고 밤에는 빛 쇼를 펼친다. 옆의 「바다 오르간」과 짝을 이룬다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "지름 22m 원형 바닥의 유리판 300장, 아래에 태양광 모듈과 조명",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Monument_to_the_Sun",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 사양"
+   ]
+  },
+  {
+   "target": "Q113318895",
+   "name": "일루미네이티드 리버",
+   "name_ko": "일루미네이티드 리버 (빛의 강)",
+   "summary_ko": {
+    "value": "런던 템스강의 다리 아홉 곳을 LED로 잇는 공공미술이다. 2019년 네 곳에서 시작해 2021년 4월 완성됐다. 무늬가 계속 바뀌며, 야생동물에 미치는 영향을 조사해 빛의 양을 조절했다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "envelope_type": {
+     "value": "bridge_infrastructure",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_completed": {
+     "value": 2021,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "템스강 다리 아홉 곳, 전체 5.1km",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "bridge",
+      "waterfront"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "lighting_designer",
+     "name": "애틀리에 텐",
+     "name_en": "Atelier Ten",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Illuminated_River",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "LED 수량과 색 제어"
+   ]
+  },
+  {
+   "target": "Q10457263",
+   "name": "컬러 바이 넘버스",
+   "name_ko": "컬러 바이 넘버스",
+   "summary_ko": {
+    "value": "스톡홀름 텔레폰플란의 옛 에릭손 탑 창문을 시민이 직접 색칠하는 작품이다. 앱으로 층마다 빛깔을 바꿀 수 있다. 2006~2007년에 설치됐다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "technologies": {
+     "value": [
+      "mobile_interaction"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "interactive",
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_installed": {
+     "value": 2006,
+     "source": 1
+    },
+    "interactive": {
+     "value": true,
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "탑 내부 조명",
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "media_artist",
+     "name": "에리크 크리코르츠",
+     "name_en": "Erik Krikortz",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "로브 브롬스",
+     "name_en": "Loove Broms",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "밀로 라벤",
+     "name_en": "Milo Lavén",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Colour_by_Numbers_(art_installation)",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "광원과 제어 방식"
+   ]
+  },
+  {
+   "target": "Q108865330",
+   "name": "사일로 468",
+   "name_ko": "사일로 468",
+   "summary_ko": {
+    "value": "버려진 기름 저장고에 구멍 2,012개를 뚫고 안쪽에 흰 LED 1,280개를 넣었다. 바람이 세지면 빛의 움직임도 빨라진다. 헬싱키가 세계디자인수도였던 2012년에 완성됐다.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "led_backlit_cladding",
+     "source": 1
+    },
+    "envelope_type": {
+     "value": "perforated_metal",
+     "source": 1
+    },
+    "technologies": {
+     "value": [
+      "led_mono",
+      "realtime_data"
+     ],
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "generative"
+     ],
+     "source": 1
+    },
+    "resolution_text": {
+     "value": "LED 1,280개",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "구멍 2,012개를 뚫은 저장고 벽 뒤 LED",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "waterfront"
+     ],
+     "source": 2
+    }
+   },
+   "credits": [
+    {
+     "role": "lighting_designer",
+     "name": "라이팅 디자인 컬렉티브",
+     "name_en": "Lighting Design Collective",
+     "source": 2
+    },
+    {
+     "role": "owner",
+     "name": "헬싱키시",
+     "name_en": "City of Helsinki",
+     "source": 2
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://architizer.com/projects/silo-468/",
+     "kind": "specialist_media",
+     "publisher": "Architizer",
+     "checked_at": "2026-12-24"
+    },
+    {
+     "url": "https://awards.mediaarchitecture.org/mab/project/123",
+     "kind": "specialist_media",
+     "publisher": "Media Architecture Institute",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": []
+  },
+  {
+   "target": "Q2001578",
+   "name": "트리뷰트 인 라이트",
+   "name_ko": "트리뷰트 인 라이트",
+   "summary_ko": {
+    "value": "9·11 희생자를 기리는 두 줄기 빛이다. 서치라이트 88대를 44대씩 묶어 쌍둥이 빌딩을 나타낸다. 2002년 시작해 해마다 9월 11일에 켜고, 철새가 빠져나가도록 20분씩 끄기도 한다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "installation_method": {
+     "value": "other",
+     "source": 1
+    },
+    "content_types": {
+     "value": [
+      "artwork",
+      "event_program"
+     ],
+     "source": 1
+    },
+    "year_operating_since": {
+     "value": 2002,
+     "source": 1
+    },
+    "operating_status": {
+     "value": "event_based",
+     "source": 1
+    },
+    "facade_composition": {
+     "value": "제논 서치라이트 88대를 두 기둥으로 배치",
+     "source": 1
+    },
+    "spatial_context": {
+     "value": [
+      "skyline"
+     ],
+     "source": 1
+    }
+   },
+   "credits": [
+    {
+     "role": "media_artist",
+     "name": "존 베넷",
+     "name_en": "John Bennett",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "구스타보 보네바르디",
+     "name_en": "Gustavo Bonevardi",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "리처드 내시 굴드",
+     "name_en": "Richard Nash Gould",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "줄리언 라버디에르",
+     "name_en": "Julian LaVerdiere",
+     "source": 1
+    },
+    {
+     "role": "media_artist",
+     "name": "폴 묘다",
+     "name_en": "Paul Myoda",
+     "source": 1
+    },
+    {
+     "role": "lighting_designer",
+     "name": "폴 머랜츠",
+     "name_en": "Paul Marantz",
+     "source": 1
+    }
+   ],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tribute_in_Light",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": []
+  },
+  {
+   "target": "Q1800283",
+   "name": "타이거 앤드 터틀",
+   "name_ko": "타이거 앤드 터틀 – 매직 마운틴",
+   "summary_ko": {
+    "value": "롤러코스터처럼 생겼지만 걸어 오르는 뒤스부르크의 계단 조형물이다. 2011년 완성됐다. 포항 「스페이스워크」와 비슷한 작품이다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "year_completed": {
+     "value": 2011,
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Tiger_and_Turtle_%E2%80%93_Magic_Mountain",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "조명 방식"
+   ]
+  },
+  {
+   "target": "Q62471103",
+   "name": "멀티버스",
+   "name_ko": "멀티버스",
+   "summary_ko": {
+    "value": "워싱턴 국립미술관에 상설 전시된 리오 비야레알의 LED 작품이다. LED 4만 1천 개를 썼다.",
+    "sources": [
+     1
+    ]
+   },
+   "fields": {
+    "content_types": {
+     "value": [
+      "artwork"
+     ],
+     "source": 1
+    },
+    "resolution_text": {
+     "value": "LED 4만 1천 개",
+     "source": 1
+    }
+   },
+   "credits": [],
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/The_Bay_Lights",
+     "kind": "wikipedia",
+     "publisher": "Wikipedia (en)",
+     "checked_at": "2026-12-24"
+    }
+   ],
+   "open": [
+    "설치 연도와 위치"
+   ]
+  }
+ ]
+}

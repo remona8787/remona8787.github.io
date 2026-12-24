@@ -153,7 +153,7 @@ Record fields (`projects/<shard>.json`) follow `docs/ARCHIVE_SPEC.md` §6:
 
 - identity and names: `id`, `curated_place_id`, `wikidata`, `name_ko`, `name_en`, `name_original`, `name_original_lang`, `aliases`;
 - place: `country_iso2`, `region`, `kr_region` (Korean projects; null when unknown and for every other country), `city`, `city_ko`, `district`, `address`, `lat`, `lng`, `location_precision`;
-- the work: `project_type`, `year_installed`, `year_completed`, `year_operating_since`, `year_ended`, `operating_status`, `building_name`, `installation_method`, `envelope_type`, `technologies`, `content_types`, `spatial_context`, `summary_ko`, `summary_en`, `credits[]` (`{role, name, name_en, wikidata_qid}`), `official_url`, `commons_category`;
+- the work: `project_type`, `year_installed`, `year_completed`, `year_operating_since`, `year_ended`, `operating_status`, `building_name`, `installation_method`, `envelope_type`, `technologies`, `content_types`, `spatial_context` (these five, and `facade_composition`, `display_area_m2`, `resolution_text`, `interactive`, `representative`, only from `editorial/research/*.json`, lib/research.mjs, each value with its source), `summary_ko`, `summary_en`, `credits[]` (`{role, name, name_en, wikidata_qid}`), `official_url`, `commons_category`;
 - media and sources:
   - `images[]`: the v0.18 image object (§6), at most 12;
   - `videos[]`;
