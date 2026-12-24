@@ -220,8 +220,13 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
     }
     if (screen.name === 'data') {
       await page.locator('[data-compare-pick]').first().waitFor({timeout:15000})
-      const contrast = await page.locator('[data-compare-jump]').evaluate(el=>{
-        const style=getComputedStyle(el),rgb=s=>s.match(/\d+(?:\.\d+)?/g).slice(0,3).map(Number),lum=c=>rgb(c).map(x=>{x/=255;return x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4}).reduce((n,x,i)=>n+x*[.2126,.7152,.0722][i],0),a=lum(style.color),b=lum(style.backgroundColor);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)
+      // The text contrast of the first case picker, the comparison's entry point since 5c48a3d put the panel at the top
+      // of the page (the separate jump button is gone). A transparent button takes the nearest painted ancestor's colour.
+      const contrast = await page.locator('[data-compare-pick]').first().evaluate(el=>{
+        const parts=s=>(s.match(/\d+(?:\.\d+)?/g)||[]).map(Number),alpha=s=>{const p=parts(s);return p.length>3?p[3]:1}
+        let bg=el;while(bg&&alpha(getComputedStyle(bg).backgroundColor)===0)bg=bg.parentElement
+        const back=bg?getComputedStyle(bg).backgroundColor:'rgb(255,255,255)'
+        const lum=c=>parts(c).slice(0,3).map(x=>{x/=255;return x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4}).reduce((n,x,i)=>n+x*[.2126,.7152,.0722][i],0),a=lum(getComputedStyle(el).color),b=lum(back);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)
       })
       await page.locator('[data-compare-pick]').first().click({timeout:5000})
       await page.locator('#compareSearch').fill('DDP')
