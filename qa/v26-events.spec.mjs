@@ -22,34 +22,35 @@ test('calendar: festivals and exhibitions by period, region and admission, statu
  await page.setViewportSize({width:390,height:844});
  await page.goto('/#calendar');
  const rows=page.locator('#events .event-row'),count=page.locator('#events .result-meta');
- await expect(count).toHaveAttribute('data-count','3');
- await expect(rows.locator('h3')).toHaveText(['진행 중인 빛축제','Fête des Lumières (test)','다음 달 미디어아트']);
+ // The curated places' own programmes are in the same list; without them the editions keep their order.
+ const own=page.locator('#events .event-row:not(:has(a[href*="#place/SEOUL"]))');
+ await expect(own.locator('h3')).toHaveText(['진행 중인 빛축제','Fête des Lumières (test)','다음 달 미디어아트']);
+ await expect(count).toHaveAttribute('data-count',String(await rows.count()));
  await expect(rows.first()).toHaveAttribute('data-status','ongoing');
+ await expect(page.locator('[data-event-group]').first()).toContainText('진행 중');
  await page.locator('[data-ev-filter="past"]').click();
- await expect(rows.locator('h3')).toHaveText(['취소된 행사','지난 유등축제'],{timeout:5000}); // the latest end first
+ await expect(own.locator('h3')).toHaveText(['취소된 행사','지난 유등축제'],{timeout:5000}); // the latest end first
  await page.locator('[data-ev-filter="unconfirmed"]').click();
- await expect(rows.locator('h3')).toHaveText(['일정 미정 축제']);
- await expect(rows.first().locator('.pill').first()).toHaveText('일정 확인 필요');
+ await expect(own.locator('h3')).toHaveText(['일정 미정 축제']);
+ await expect(own.first().locator('.pill').first()).toHaveText('일정 확인 필요');
  await page.locator('[data-ev-filter="live"]').click();
  await page.locator('[data-ev-scope="world"]').click();
  await expect(rows.locator('h3')).toHaveText(['Fête des Lumières (test)']);
- await page.locator('[data-ev-div="jeju"]').click();
+ await page.locator('#evDivision').selectOption('jeju');
  await expect(rows.locator('h3')).toHaveText(['다음 달 미디어아트']);
  await page.locator('[data-ev-scope="all"]').click();
  await page.locator('[data-ev-fee="free"]').click();
- await expect(rows.locator('h3')).toHaveText(['진행 중인 빛축제']);
- await page.locator('[data-ev-fee="paid"]').click();
- await expect(rows.locator('h3')).toHaveText(['다음 달 미디어아트']);
- for (const r of await rows.all()) await expect(r.locator('a[href^="https://example.go.kr/"]')).toHaveCount(1);
+ await expect(own.locator('h3')).toHaveText(['진행 중인 빛축제']);
+ for (const r of await own.all()) await expect(r.locator('a[href^="https://example.go.kr/"]')).toHaveCount(1);
  expect(await page.evaluate(()=>document.documentElement.scrollWidth-innerWidth)).toBeLessThanOrEqual(0);
 });
 
-test('calendar: a dataset without events.json is never asked for it; no events section',async({page})=>{
+test('calendar: a dataset without events.json is never asked for it; only the curated programmes are listed',async({page})=>{
  const seen=await serveDataset(page,FIXTURE);
  await page.goto('/#calendar');
  await expect(page.locator('.large-title')).toBeVisible();
  await expect.poll(()=>page.evaluate(()=>window.AOL_DATASET?.status)).toBe('ok');
- await expect(page.locator('#events')).toHaveCount(0);
+ await expect(page.locator('#events .event-row:not(:has(a[href*="#place/SEOUL"]))')).toHaveCount(0);
  expect(seen.filter(f=>f.startsWith('events.json'))).toHaveLength(0);
 });
 
@@ -61,10 +62,10 @@ test('home: a home.json without status_file is never followed by a status reques
  expect(seen.filter(f=>f.startsWith('status.json'))).toHaveLength(0);
 });
 
-test('home: data change and last collection check are two different times',async({page})=>{
+test('works: data change and last collection check are two different times',async({page})=>{
  const status={schema:1,last_check_at:'2026-10-20T12:20:00Z',data_changed_at:'2026-10-20T06:17:00Z',build_id:FIXTURE['manifest.json'].build_id,last_check:{outcome:'unchanged'}};
  await serveDataset(page,{...FIXTURE,'home.json':{...FIXTURE['home.json'],status_file:'status.json'},'status.json':status});
- await page.goto('/#home');
+ await page.goto('/#home');await expect.poll(()=>page.evaluate(()=>!!window.AOL_DATASET?.runStatus)).toBe(true);await page.goto('/#explore');
  const f=page.locator('.dataset-freshness').first();
  await expect(f.locator('time').first()).toHaveAttribute('datetime','2026-10-20T06:17:00Z');
  await expect(f.locator('.freshness-check time')).toHaveAttribute('datetime','2026-10-20T12:20:00Z');
@@ -77,7 +78,7 @@ for(const [hoursAgo,label,warn] of [[2,'정상',false],[9,'수집 지연',true],
   const at=new Date(Date.now()-hoursAgo*3600e3).toISOString();
   const status={schema:1,last_check_at:at,data_changed_at:'2026-10-20T06:17:00Z',build_id:FIXTURE['manifest.json'].build_id,last_check:{outcome:'unchanged',status:'ok'}};
   await serveDataset(page,{...FIXTURE,'home.json':{...FIXTURE['home.json'],status_file:'status.json'},'status.json':status});
-  await page.goto('/#home');
+  await page.goto('/#home');await expect.poll(()=>page.evaluate(()=>!!window.AOL_DATASET?.runStatus)).toBe(true);await page.goto('/#explore');
   await expect(page.locator('.dataset-freshness').first()).toBeVisible();
   await expect(page.locator('.dataset-freshness .freshness-warn')).toHaveCount(warn?1:0);
   await page.goto('/#data');
@@ -92,4 +93,11 @@ test('collection status: a run that kept the previous data needs a check; no sta
  await expect(page.locator('#collectionStatus .cs-state b')).toHaveText('이전 자료 유지 중 — 확인 필요');
  await serveDataset(page,FIXTURE);await page.goto('/#home');await page.goto('/#data');await page.reload();
  await expect(page.locator('#collectionStatus .cs-state b')).toHaveText('상태 확인 불가');
+});
+
+test('collection status: a run that could not check every source says so',async({page})=>{
+ const status={schema:1,last_check_at:new Date(Date.now()-3600e3).toISOString(),data_changed_at:'2026-10-20T06:17:00Z',build_id:FIXTURE['manifest.json'].build_id,last_check:{outcome:'published',status:'partial'}};
+ await serveDataset(page,{...FIXTURE,'home.json':{...FIXTURE['home.json'],status_file:'status.json'},'status.json':status});
+ await page.goto('/#data');
+ await expect(page.locator('#collectionStatus .cs-state b')).toHaveText('일부 출처 확인 못 함');
 });

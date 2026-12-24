@@ -26,12 +26,12 @@ test.describe('home',()=>{
   await expect(page.locator('.hero-generative canvas.led-canvas[data-led="hero"]')).toHaveCount(1);
   await expect(page.locator('.hero .hero-slide')).toHaveCount(0);
   await expect(page.locator('#view img[data-place-photo]')).toHaveCount(0);
-  // Sections (v0.18, Korea first): Korean regions, then the world; counts of a v0.17 home.json.
-  await expect(page.locator('.home-section h2',{hasText:'지역으로 만나는 한국의 빛'})).toHaveCount(1);
-  await expect(page.locator('.home-kr-regions .kr-tile')).toHaveCount(8);
-  await expect(page.locator('.hero-stats')).toHaveText(`${HOME17.counts.countries}개국 · ${HOME17.counts.projects}개 사례`);
-  // A region opens its page.
-  await page.locator('.home-kr-regions a[href="#korea/seoul"]').click();
+  // Sections (first revision): cities first; counts of a v0.17 home.json.
+  await expect(page.locator('.home-section h2',{hasText:'어느 도시로 떠날까요?'})).toHaveCount(1);
+  await expect(page.locator('.home-cities .city-tile')).toHaveCount(6);
+  await expect(page.locator('.hero-stats')).toHaveText(`${HOME17.counts.countries}개국의 기록 ${HOME17.counts.projects}건`);
+  // An old link to a region still opens it.
+  await page.goto('/#korea/seoul');
   await expect(page).toHaveURL(/#korea\/seoul$/);
   await expect(page.locator('#view h1')).toHaveText('서울');
  });
@@ -44,11 +44,11 @@ test.describe('home',()=>{
   await expect(page.locator('.hero-generative canvas.led-canvas[data-led="hero"]')).toHaveCount(1);
   await expect(page.locator('.hero-generative .hero-graphic-note')).toHaveText('빛의 건축 그래픽 · 실제 프로젝트 사진이 아니에요');
   await expect(page.locator('.hero-slide')).toHaveCount(0);
-  await expect(page.locator('.home-featured .place-card').first()).toBeVisible();
+  await expect(page.locator('.home-cities .city-tile')).toHaveCount(6);
   const p2=await page.context().newPage();await noDataset(p2);
   await p2.goto('/#home');
   await expect(p2.locator('.hero-generative canvas.led-canvas')).toHaveCount(1);
-  await expect(p2.locator('.hero-title')).toHaveText('오늘 볼 빛의 공간, 세계의 건축 사례');
+  await expect(p2.locator('.hero-title')).toHaveText('오늘 밤, 어떤 빛을 만나러 갈까요?');
   await expect(p2.locator('#view img[data-place-photo]')).toHaveCount(0);
  });
 
@@ -87,7 +87,7 @@ test('the home page reads home.json and the manifest only; explore and map read 
  // Explore: the index, once.
  await page.locator('#navigation a[href="#explore"]').click();
  await expect(page.locator('#placeResults .result-meta')).toHaveAttribute('data-count',/\d+/);
- await page.locator('#navigation a[href="#map"]').click();
+ await page.locator('#navigation a[href="#map/world"]').click();
  await expect(page.locator('#mapResults .result-meta')).toHaveAttribute('data-count',/\d+/);
  expect(seen.filter(f=>f==='index.json')).toEqual(['index.json']);
 });

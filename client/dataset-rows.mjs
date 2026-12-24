@@ -215,6 +215,7 @@ export function toPlace(r, { publicURL = '' } = {}) {
     latitude: located ? lat : null, longitude: located ? lng : null,
     coordinate_review_status: located && precise ? 'source' : null, coordinate_source: located ? 'dataset' : null, coordinate_source_url: located ? coordURL : null, location_precision: located ? precision : 'unknown',
     year_installed: year(r.year ?? r.year_installed), year_completed: year(r.year_completed),
+    year_exact: year(r.year) === null, year_basis: ['installed', 'completed', 'since'].includes(r.year_basis) ? r.year_basis : null,
     review_status: 'unreviewed', record_origin: 'auto_collected', field_status: {}, credits: [], sources: [], assessments: [], technologies: [], content_types: [], spatial_context: [],
     curated_place_id: cur, wikidata: wd, website: '', official_url: null, source_url: wd ? 'https://www.wikidata.org/wiki/' + wd : '',
     // Without a stated tier an index thumbnail counts as context (tier 4): it never reaches the home page.
@@ -273,6 +274,8 @@ export function fromIndex(json, o = {}) {
   const template = typeof json.thumb_template === 'string' && TEMPLATE.test(json.thumb_template) ? json.thumb_template : null
   // Index metadata (pipeline/lib/output.mjs buildIndex): rows whose thumbnail is an installation photo, ids whose
   // thumbnail allows no derivatives, the location precision by id, and whether every thumbnail is a work photo.
+  const basisRows = json.year_basis_rows && typeof json.year_basis_rows === 'object' ? json.year_basis_rows : null
+  const inBasis = (/** @type {string} */ k, /** @type {number} */ n) => Array.isArray(basisRows?.[k]) && basisRows[k].includes(n)
   const installation = new Set(Array.isArray(json.thumb_installation_rows) ? json.thumb_installation_rows : [])
   const noDerivatives = new Set(Array.isArray(json.thumb_no_derivatives) ? json.thumb_no_derivatives.filter((/** @type {any} */ x) => datasetId(x)) : [])
   const precision = json.location_precision && typeof json.location_precision === 'object' && !Array.isArray(json.location_precision) ? json.location_precision : null
@@ -282,6 +285,7 @@ export function fromIndex(json, o = {}) {
     for (let i = 0; i < fields.length; i++) r[fields[i]] = row[i]
     if (precision && Object.hasOwn(precision, r.id)) r.location_precision = precision[r.id]
     if (noDerivatives.has(r.id)) r.thumb_no_derivatives = true
+    if (basisRows && r.year) r.year_basis = inBasis('completed', n) ? 'completed' : inBasis('since', n) ? 'since' : 'installed'
     if (template) r.thumb = expandThumb(r.thumb, template)
     if (json.representative_policy === 'artwork_only') r.card_kind = installation.has(n) ? 'project_installation' : json.thumb_kind_default || 'project_media'
     const p = toPlace(r, o)
@@ -352,7 +356,7 @@ function visit(v) {
  * @param {any} r @param {{publicURL?: string}} [o]
  */
 export function fromRecord(r, o = {}) {
-  const base = toPlace({ ...r, year: r?.year_installed ?? r?.year, lat: r?.lat ?? r?.latitude, lng: r?.lng ?? r?.longitude }, o)
+  const base = toPlace({ ...r, year: r?.year_installed ?? r?.year, year_basis: r?.year_installed ? 'installed' : null, lat: r?.lat ?? r?.latitude, lng: r?.lng ?? r?.longitude }, o)
   if (!base) return null
   const imgs = (Array.isArray(r.images) ? r.images : []).slice(0, 24).map(image).filter(Boolean)
   // Media active first (by tier), the pipeline's own order within a tier; at most 12 (docs/STATIC_ARCHIVE.md).
@@ -408,7 +412,8 @@ export function fromHome(json, o = {}) {
   const take = (/** @type {any} */ x) => {
     const raw = typeof x === 'string' || typeof x === 'number' ? (known[x] ? { id: x, ...known[x] } : null) : x && typeof x === 'object' ? (x.id !== undefined ? x : null) : null
     if (!raw) return null
-    const p = toPlace(raw, o)
+    // home.json does not say how exact a position is: it is never taken for an exact one (the index says).
+    const p = toPlace(raw.location_precision === undefined ? { ...raw, location_precision: 'unknown' } : raw, o)
     if (!p) return null
     if (!places.has(p.place_id)) {
       places.set(p.place_id, p)

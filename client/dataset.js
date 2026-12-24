@@ -67,7 +67,8 @@ function publish(status) {
 function addCompact(list, mediaRows = []) {
   for (const p of list) {
     const old = compact.get(p.place_id)
-    compact.set(p.place_id, old ? { ...old, ...p, thumb: p.thumb || old.thumb, card_tier: p.card_tier ?? old.card_tier, shard: p.shard || old.shard } : p)
+    // Once the index is in, a home card read later adds to a row and never replaces its facts (position precision).
+    compact.set(p.place_id, old ? { ...(indexState === 'ok' ? { ...p, ...old } : { ...old, ...p }), thumb: p.thumb || old.thumb, card_tier: p.card_tier ?? old.card_tier, shard: p.shard || old.shard } : p)
   }
   for (const m of mediaRows) if (!cards.has(m.place_code) || (cards.get(m.place_code).credit_pending && !m.credit_pending)) cards.set(m.place_code, m)
 }
@@ -175,12 +176,12 @@ function need() {
   let page = 'home', id = ''
   // A search address carries its filters after "?" (site-public-cleared/search-state.js): "#explore?q=…".
   try { [page = 'home', id = ''] = decodeURIComponent((location.hash.slice(1) || 'home').split('?')[0]).split('/') } catch {}
-  if (['home','calendar','place','curation','route','explore','korea','world','programs','saved'].includes(page)) ensureEvents()
+  if (['home','calendar','place','curation','route','explore','korea','world','programs','saved','cities','city'].includes(page)) ensureEvents()
   if (page === 'home' && home && homeStatusFile) ensureRunStatus()
   // The data page shows the collection status (v1.0.1): the same file, asked for only when home.json names it.
   if (page === 'data') (home ? Promise.resolve() : loadHome().then(() => publish(status))).then(() => { if (homeStatusFile) ensureRunStatus() }, () => {})
   if (page === 'home' && !home) loadHome().then(() => { publish(status); if (homeStatusFile) ensureRunStatus() }, () => {})
-  else if (['explore', 'map', 'data', 'korea', 'programs', 'world'].includes(page)) ensureIndex()
+  else if (['explore', 'map', 'data', 'korea', 'programs', 'world', 'cities', 'city'].includes(page)) ensureIndex()
   else if (page === 'place' && id) ensureRecord(id)
 }
 

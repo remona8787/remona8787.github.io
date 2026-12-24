@@ -26,6 +26,9 @@ export const shardOf = (id, count) => String(fnv1a(id) % count).padStart(3, '0')
 
 const coord = (v) => (typeof v === 'number' && Number.isFinite(v) ? round(v, 5) : null)
 const yearOf = (r) => r.year_installed ?? r.year_completed ?? r.year_operating_since ?? null
+// What yearOf's year means, so a card can say 설치 or 시작 instead of a bare number (index.json year_basis_rows: the rows
+// whose year is a completion or an operating-since year; the others with a year were installed then).
+const yearBasisOf = (r) => r.year_installed != null ? 'installed' : r.year_completed != null ? 'completed' : r.year_operating_since != null ? 'since' : null
 
 /**
  * The public image object (docs/STATIC_ARCHIVE.md v0.18 "Data fields"; what the records, the home picks and the index
@@ -267,8 +270,10 @@ const withArt = (records) => records.filter((r) => artCardOf(r)).length
  * moved maps ids merged into another project to that project's id.
  */
 export function buildIndex(records, { compactAboveBytes = 512 * 1024, buildId = null, moved = {} } = {}) {
-  const installation = [], precision = {}
+  const installation = [], precision = {}, basis = { completed: [], since: [] }
   const rows = records.map((r, n) => {
+    const yb = yearBasisOf(r)
+    if (yb === 'completed' || yb === 'since') basis[yb].push(n)
     const card = artCardOf(r)
     if (card?.kind === 'project_installation') installation.push(n)
     if (r.location_precision && r.location_precision !== 'exact') precision[r.id] = r.location_precision
@@ -279,7 +284,7 @@ export function buildIndex(records, { compactAboveBytes = 512 * 1024, buildId = 
   })
   // moved: ids that merged into a published project (old id → its id), so old links keep working.
   const movedOk = Object.fromEntries(Object.entries(moved || {}).filter(([a, b]) => typeof a === 'string' && typeof b === 'string' && a !== b).sort(([a], [b]) => a.localeCompare(b)))
-  const meta = { ...(buildId ? { build_id: buildId } : {}), ...(Object.keys(movedOk).length ? { moved: movedOk } : {}), representative_policy: 'artwork_only', thumb_kind_default: 'project_media', ...(installation.length ? { thumb_installation_rows: installation } : {}), ...(Object.keys(precision).length ? { location_precision: precision } : {}) }
+  const meta = { ...(buildId ? { build_id: buildId } : {}), ...(Object.keys(movedOk).length ? { moved: movedOk } : {}), representative_policy: 'artwork_only', thumb_kind_default: 'project_media', ...(installation.length ? { thumb_installation_rows: installation } : {}), ...(Object.keys(precision).length ? { location_precision: precision } : {}), year_basis_rows: basis }
   const full = { schema: DATA_SCHEMA, ...meta, fields: INDEX_FIELDS, rows }
   if (Buffer.byteLength(JSON.stringify(full)) <= compactAboveBytes) return full
   const t = INDEX_FIELDS.indexOf('thumb')

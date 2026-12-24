@@ -63,7 +63,7 @@ test('a curated course lists its stops and copies into my courses',async({page})
  await expect(page.locator('.timeline .stop-row')).toHaveCount(stops);
 });
 test('search with no match shows an empty state',async({page})=>{
- await page.goto('/#home');await page.locator('#homeSearch input').fill('zzzz존재하지않음');await page.locator('#homeSearch button').click();
+ await page.goto('/#home');await page.locator('#quickSearch').click();await page.locator('#placeSearch').fill('zzzz존재하지않음');
  await expect(page.locator('#view')).toContainText(/없습니다|찾지 못|결과가 없/);
 });
 test.describe('offline',()=>{
@@ -74,7 +74,7 @@ test.describe('offline',()=>{
   await page.reload();await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
   await context.setOffline(true);
   await page.reload();
-  await expect(page.getByRole('heading',{name:'오늘 볼 빛의 공간, 세계의 건축 사례'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'오늘 밤, 어떤 빛을 만나러 갈까요?'})).toBeVisible();
   await page.goto('/#place/SEOUL001');await expect(page.locator('#view h1')).toBeVisible();
  });
 });
@@ -102,7 +102,7 @@ test.describe('updates',()=>{
   deploy='C';
   await page.reload();
   expect(await page.evaluate(()=>window.__aolDeploy)).toBe('C');
-  await expect(page.getByRole('heading',{name:'오늘 볼 빛의 공간, 세계의 건축 사례'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'오늘 밤, 어떤 빛을 만나러 갈까요?'})).toBeVisible();
  });
 });
 test('self-hosted map library loads under the production CSP',async({page})=>{

@@ -42,8 +42,9 @@ test(`explore, its count, the map list and the map points agree on ${N} projects
  const lightArt=await page.evaluate(()=>allPlaces().filter(p=>AOLCatalog.typeOf(p)==='light_art').length),lightArtMapped=RECORDS.filter(r=>r.project_type==='light_art'&&Number.isFinite(r.lat)).length;
  expect(lightArt).toBeGreaterThanOrEqual(400);
  await expect(meta(page)).toHaveAttribute('data-count',String(lightArt));
- await page.locator('#navigation a[href="#map"]').click();
- // The map opens on Korea (v0.18): its list is the Korean part; the world view has every one.
+ await page.locator('#navigation a[href="#map/world"]').click();
+ // The menu opens the world map (first revision); the Korean view lists the Korean part.
+ await page.locator('[data-map-scope="korea"]').click();
  const lightArtKr=RECORDS.filter(r=>r.project_type==='light_art'&&r.country_iso2==='KR'&&Number.isFinite(r.lat)).length;
  await expect(page.locator('#mapResults .result-meta')).toHaveAttribute('data-count',String(lightArtKr));
  await page.locator('[data-map-scope="world"]').click();
@@ -84,7 +85,7 @@ test(`the index of ${N} projects is read once and paged 12 at a time on a phone`
  await expect(page.locator('#placeResults .place-card')).toHaveCount(12);
  await page.getByRole('button',{name:/더 보기/}).click();
  await expect(page.locator('#placeResults .place-card')).toHaveCount(24);
- await page.locator('#navigation a[href="#map"]').click();
+ await page.locator('#navigation a[href="#map/world"]').click();
  await page.locator('[data-map-scope="world"]').click();
  await expect(page.locator('#mapResults .result-meta')).toHaveAttribute('data-count',String(MAPPABLE));
  // On a phone the archive search is the top bar's search button (v0.18: five tabs).

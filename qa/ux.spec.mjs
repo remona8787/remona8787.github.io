@@ -3,16 +3,16 @@ import {test,expect} from './fixtures.mjs';
 const base='';  // relative to baseURL in playwright.config.mjs (AOL_TEST_URL or the local server)
 for(const viewport of [{width:360,height:800},{width:390,height:844},{width:412,height:915},{width:430,height:932},{width:768,height:1024},{width:1440,height:900}]){
  test(`discover, save and plan ${viewport.width}`,async({page})=>{
-  await page.setViewportSize(viewport);await page.goto(base+'/');await expect(page.getByRole('heading',{name:'오늘 볼 빛의 공간, 세계의 건축 사례'})).toBeVisible();
-  await page.locator('#homeSearch input').fill('동대문');await page.locator('#homeSearch button').click();await expect(page.locator('#placeResults')).toContainText('동대문');
-  await page.locator('.save-button').first().click();await page.locator('#navigation a[href="#saved"]').click();await expect(page.locator('.place-card')).toHaveCount(1);
+  await page.setViewportSize(viewport);await page.goto(base+'/');await expect(page.getByRole('heading',{name:'오늘 밤, 어떤 빛을 만나러 갈까요?'})).toBeVisible();
+  await page.locator('#quickSearch').click();await page.locator('#placeSearch').fill('동대문');await expect(page.locator('#placeResults')).toContainText('동대문');
+  await page.locator('.save-button').first().click();await page.locator('#topSaved').click();await expect(page.locator('.place-card')).toHaveCount(1);
   await page.getByRole('button',{name:'저장 장소로 코스 만들기'}).click();await expect(page.locator('dialog')).toBeVisible();
   await page.screenshot({path:`qa/artifacts/discovery-${viewport.width}.png`,fullPage:true});
  });
 }
 // Without the dataset the curated places have no sourced coordinates: none is drawn at a guessed spot, and the list says
 // how many stay off the map.
-test('the map draws only places with sourced coordinates',async({page})=>{await page.goto(base+'/#map');await expect(page.locator('#mapResults .result-meta')).toContainText('0곳');await expect(page.locator('#mapResults .map-off')).toContainText(/위치 정보가 없는 \d+곳은 목록에서만 보여요/);});
+test('the map draws only places with sourced coordinates',async({page})=>{await page.goto(base+'/#map');await expect(page.locator('#mapResults .result-meta')).toContainText('0곳');await expect(page.locator('#mapResults .map-off')).toContainText(/정확한 위치가 없는 \d+곳은 목록에서만 보여요/);});
 // Only against a deployment (AOL_TEST_URL): the local dist/ has no published dataset, so its home page shows no project
 // photos, and the test failed whenever upload.wikimedia.org happened to be reachable (2026-11-11). pipeline/verify-live.mjs
 // checks the live site's images after every deploy.

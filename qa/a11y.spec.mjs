@@ -23,7 +23,7 @@ for(const width of [390,1440])test(`a11y #saved with saved places @${width}`,asy
  await page.setViewportSize({width,height:900});await page.goto('/#explore');
  for(const i of [0,1])await page.locator('#placeResults .save-button').nth(i).click();
  await page.goto('/#saved');await expect(page.locator('.place-card')).toHaveCount(2);await page.waitForLoadState('networkidle');
- if(width>1000)await expect(page.locator('#navigation .nav-count')).toHaveText('2곳');
+ await expect(page.locator('#topSavedCount')).toHaveText('2');
  const {violations}=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();
  expect(violations.map(v=>`${v.id} (${v.impact}): ${v.nodes.slice(0,3).map(n=>n.target.join(' ')).join(' | ')}`)).toEqual([]);
 });

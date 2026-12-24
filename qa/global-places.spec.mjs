@@ -64,11 +64,10 @@ test('home without the dataset: the LED graphic, counts from curated and synced 
  // Every place counted once by region: synced items that are curated places (by QID) are not counted twice.
  const curated=await page.evaluate(()=>AOLApp.places().length);
  expect(await page.evaluate(()=>allPlaces().filter(p=>p.origin!=='wikidata').length)).toBe(curated+KOREA_SHOWN+WORLD_SHOWN);
- // v0.18 Korea first: the home page counts the Korean regions (curated and synced Korean places); the world regions
- // are counted on the world page.
+ // The Korean regions are counted on their own pages (the home page leads to cities and types).
  const byKr=await page.evaluate(()=>{const c={};for(const p of allPlaces().filter(p=>p.origin!=='wikidata'&&AOLCatalog.isKR(p))){const k=AOLCatalog.krRegionOf(p);if(k)c[k]=(c[k]||0)+1}return c});
  expect(byKr.busan_ulsan_gyeongnam).toBeGreaterThan(0);
- for(const [key,n] of Object.entries(byKr))await expect(page.locator(`.home-kr-regions a[href="#korea/${key}"] .region-count`)).toHaveText(`${n}개 프로젝트`);
+ await expect(page.locator('.home-cities .city-tile')).toHaveCount(6);
  const byRegion=await page.evaluate(()=>{const c={};for(const p of allPlaces().filter(p=>p.origin!=='wikidata'&&!AOLCatalog.isKR(p))){const k=AOLCatalog.regionKey(p);if(k)c[k]=(c[k]||0)+1}return c});
  expect(byRegion.oceania).toBeGreaterThan(0);
  await expect(page.locator('#view img[data-place-photo]')).toHaveCount(0);
@@ -120,8 +119,7 @@ test('explore: country and city filters from all places, 12 results per page, se
  // A Korean region tile on the home page opens that region; a world region on the world page lists its places.
  const byKr=await page.evaluate(()=>{const c={};for(const p of allPlaces().filter(p=>p.origin!=='wikidata'&&AOLCatalog.isKR(p))){const k=AOLCatalog.krRegionOf(p);if(k)c[k]=(c[k]||0)+1}return c});
  const byRegion=await page.evaluate(()=>{const c={};for(const p of allPlaces().filter(p=>p.origin!=='wikidata'&&!AOLCatalog.isKR(p))){const k=AOLCatalog.regionKey(p);if(k)c[k]=(c[k]||0)+1}return c});
- await page.goto('/#home');
- await page.locator('.home-kr-regions a[href="#korea/busan_ulsan_gyeongnam"]').click();
+ await page.goto('/#korea/busan_ulsan_gyeongnam');
  await expect(page).toHaveURL(/#korea\/busan_ulsan_gyeongnam$/);
  await expect(page.locator('#krList .result-meta')).toHaveAttribute('data-count',String(byKr.busan_ulsan_gyeongnam));
  await page.goto('/#world');

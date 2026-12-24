@@ -53,8 +53,8 @@ const typeLabel = p => p.project_type ? T.label('project_type', p.project_type, 
 const yearOf = p => p.year_installed || p.year_completed || p.year_operating_since || null
 /** @param {any} p */
 function sectionOf(p) {
-  if (p.country_iso2 !== 'KR') return { key: 'world', label: '세계 미디어파사드', route: 'world' }
-  return FACADE_TYPES.has(p.project_type) ? { key: 'korea', label: '국내 미디어파사드', route: 'korea' } : { key: 'programs', label: '국내 미디어아트·전시', route: 'programs' }
+  if (p.country_iso2 !== 'KR') return { key: 'world', label: '세계', route: 'world' }
+  return FACADE_TYPES.has(p.project_type) ? { key: 'korea', label: '한국', route: 'korea' } : { key: 'programs', label: '한국', route: 'programs' }
 }
 /** @param {any} p */
 function groupOf(p) {

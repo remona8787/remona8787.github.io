@@ -7,26 +7,29 @@ import {readFileSync} from 'node:fs';
 import {serveDataset,serveImages,filesOf,FIXTURE} from './fixtures/site-data-routes.mjs';
 import {siteData,RECORDS} from './fixtures/site-data-projects.mjs';
 
-const HOME=FIXTURE['home.json'];
+const HOME=FIXTURE['home.json'],FACADES=['media_facade','projection_mapping','urban_screen','media_wall'];
 const tiles=page=>page.route(/^https:\/\/([abc]\.)?tile\.openstreetmap\.org\//,r=>r.fulfill({status:204,body:''}));
 const rec=id=>RECORDS.find(r=>r.id===id);
 // The largest width in an <img>'s srcset (or its src's px width): what the browser may load at most.
 const widest=loc=>loc.evaluateAll(xs=>xs.map(x=>{const s=x.getAttribute('srcset');if(s)return Math.max(...s.split(',').map(p=>Number(p.trim().split(/\s+/)[1]?.replace('w',''))||0));const m=/\/(\d+)px-/.exec(x.getAttribute('src')||'');return m?Number(m[1]):-1}));
-// v2.0 menu (5321dc4, 2ae5065): search, events, map and the collection follow home; Korea, the world and the programmes after.
-const SECTIONS=['home','explore','calendar','map','saved','korea','world','programs'];
+// First revision: the same five entries on every width; Korea and the world are filters.
+const SECTIONS=['cities','explore','map/world','calendar','data'];
 
 test.describe('menu',()=>{
- test('wide screens list every section: search, events and map first, then Korea, the world and the programmes',async({page})=>{
+ test('wide screens list the five entries; home is the logo, the collection an icon',async({page})=>{
   await serveDataset(page);await serveImages(page);
   await page.setViewportSize({width:1440,height:900});
   await page.goto('/#home');
-  await expect(page.locator('#navigation .nav-link')).toHaveCount(8);
+  await expect(page.locator('#navigation .nav-link')).toHaveCount(5);
   expect(await page.locator('#navigation .nav-link').evaluateAll(xs=>xs.map(x=>x.getAttribute('href')))).toEqual(SECTIONS.map(s=>'#'+s));
-  await expect(page.locator('#navigation .nav-link .nav-label')).toHaveText(['홈','공간 검색','전시·축제','지도','내 컬렉션','국내 미디어파사드','세계 사례','국내 미디어아트·전시']);
-  await expect(page.locator('#navigation a[href="#home"]')).toHaveAttribute('aria-current','page');
-  await page.locator('#navigation a[href="#korea"]').click();
+  await expect(page.locator('#navigation .nav-link .nav-label')).toHaveText(['도시 여행','작품','지도','축제·일정','비교·연구']);
+  await page.locator('#navigation a[href="#data"]').click();
+  await expect(page.locator('#navigation a[href="#data"]')).toHaveAttribute('aria-current','page');
+  // The old section addresses still open, under 작품.
+  await page.goto('/#korea');
   await expect(page.locator('#view h1')).toHaveText('국내 미디어파사드');
-  await expect(page.locator('#navigation a[href="#korea"]')).toHaveAttribute('aria-current','page');
+  await expect(page.locator('#navigation a[href="#explore"]')).toHaveAttribute('aria-current','page');
+  await expect(page.locator('#topSaved')).toBeVisible();
   await expect(page.locator('.top-more')).toBeHidden();
  });
  test('a phone keeps five tabs; the top bar has the search and a menu of every section',async({page})=>{
@@ -35,19 +38,19 @@ test.describe('menu',()=>{
   await page.goto('/#home');
   const tabs=page.locator('#navigation .nav-link:visible');
   await expect(tabs).toHaveCount(5);
-  await expect(tabs.locator('.nav-short')).toHaveText(['홈','검색','일정','지도','컬렉션']);
+  await expect(tabs.locator('.nav-short')).toHaveText(['도시','작품','지도','일정','비교·연구']);
   // Every tab is a 44 px target at least.
   for(const b of await tabs.evaluateAll(xs=>xs.map(x=>{const r=x.getBoundingClientRect();return [r.width,r.height]})))expect(Math.min(...b)).toBeGreaterThanOrEqual(44);
   await page.locator('#quickSearch').click();
   await expect(page).toHaveURL(/#explore(\?.*)?$/);
-  await expect(page.locator('#view h1')).toHaveText('공간 통합 검색');
+  await expect(page.locator('#view h1')).toHaveText('작품 찾기');
   await page.locator('.top-more summary').click();
   const items=page.locator('#moreMenu .menu-item');
-  expect(await items.evaluateAll(xs=>xs.map(x=>x.getAttribute('href')))).toEqual([...SECTIONS.map(s=>'#'+s),'#my','#data','#settings','./about.html','./support.html']);
-  await items.filter({hasText:'국내 미디어아트·전시'}).click();
-  await expect(page).toHaveURL(/#programs$/);
+  expect(await items.evaluateAll(xs=>xs.map(x=>x.getAttribute('href')))).toEqual(['#cities','#explore','#map','#calendar','#data','#saved','#routes','#my','#settings','./about.html','./support.html']);
+  await items.filter({hasText:'나의 답사 코스'}).click();
+  await expect(page).toHaveURL(/#routes$/);
   await expect(page.locator('#moreMenu')).toBeHidden();
-  // The programmes have no phone tab of their own (국내 is in the menu since 2ae5065): no visible tab claims the page.
+  // The visitor's own courses have no tab: no visible tab claims the page.
   await expect(page.locator('#navigation .nav-link:visible[aria-current="page"]')).toHaveCount(0);
  });
 });
@@ -55,7 +58,7 @@ test.describe('menu',()=>{
 test.describe('home',()=>{
  // v0.22 layout (merged in v0.23): a lead photo and two beside it, work photos of different types (art-photo-policy.js),
  // Korean projects only whenever there is one (the owner's request); quick topics; the world strip before Korea's sections.
- test('Korean hero photos: up to three of different types, eight Korean regions with counts, Korea featured, the world strip',async({page})=>{
+ test('Korean hero photos: up to three of different types; then cities, courses, types, research; no project twice',async({page})=>{
   const seen=await serveDataset(page);await serveImages(page);
   await page.setViewportSize({width:1440,height:900});
   await page.goto('/#home');
@@ -88,35 +91,19 @@ test.describe('home',()=>{
   await page.locator('[data-hero-go]').nth(1).click();
   await expect(slides.nth(1).locator('img')).toHaveAttribute('loading','eager');
   await expect(slides.nth(1).locator('template[data-hero-image]')).toHaveCount(0);
-  await expect(page.locator('.hero-intro .hero-stats')).toHaveText(`${HOME.counts.countries}개국 · ${HOME.counts.projects}개 사례`);
-  // Quick topics with their counts; each opens the archive search with that type in the address.
-  const topics=page.locator('.home-discovery .topic-link');
-  await expect(topics.last()).toHaveAttribute('href','#explore?');
-  for(const a of await topics.evaluateAll(xs=>xs.slice(0,-1).map(x=>x.getAttribute('href'))))expect(a).toMatch(/^#explore\?project_type=[a-z_]+$/);
-  // Eight Korean regions in order, with the counts of home.json; a region without a large photo gets its tile design.
-  const tilesLoc=page.locator('.home-kr-regions .kr-tile');
-  await expect(tilesLoc).toHaveCount(8);
-  await expect(tilesLoc.locator('.region-name')).toHaveText(['서울','경기·인천','강원','대전·세종·충청','광주·전라','대구·경북','부산·울산·경남','제주']);
-  await expect(tilesLoc.locator('.region-count')).toHaveText(HOME.kr_regions.map(r=>`${r.count}개 프로젝트`));
-  await expect(page.locator('.home-kr-regions a[href="#korea/gyeonggi_incheon"] .ph-region')).toHaveCount(1);
-  // Korean featured and programmes (each with a work photo, none twice on the page), and the world strip.
-  const featured=page.locator('.home-featured .place-card'),programs=page.locator('.home-programs .place-card');
-  expect(await featured.count()).toBeGreaterThan(0);expect(await featured.count()).toBeLessThanOrEqual(5);
-  expect(await programs.count()).toBeLessThanOrEqual(8);
-  for(const cards of [featured,programs])expect(await cards.evaluateAll(xs=>xs.every(x=>x.querySelector('img[data-place-photo]')))).toBe(true);
-  const ids=await page.locator('.home-featured .place-card, .home-programs .place-card').evaluateAll(xs=>xs.map(x=>x.querySelector('a[href^="#place/"]')?.getAttribute('href')));
-  expect(new Set(ids).size).toBe(ids.length);
-  for(const id of shown)expect(ids,'a hero project is not repeated among the programmes').not.toContain('#place/AR-'+id);
-  await expect(page.locator('.home-world .place-card')).toHaveCount(6);
-  for(const sel of ['.home-featured','.home-programs'])expect(await page.locator(sel+' .place-card').evaluateAll(xs=>xs.every(x=>x.dataset.country==='KR'))).toBe(true);
-  expect(await page.locator('.home-world .place-card').evaluateAll(xs=>xs.every(x=>x.dataset.country&&x.dataset.country!=='KR'))).toBe(true);
-  // Section order (v0.25): Korea first — featured media facades, media art and exhibitions, the regions — then the world.
-  const order=(await page.locator('#view .home-section').evaluateAll(xs=>xs.map(x=>x.className.split(' ')[1]))).filter(c=>['home-featured','home-programs','home-kr-regions','home-world'].includes(c));
-  expect(order).toEqual(['home-featured',...(await programs.count()?['home-programs']:[]),'home-kr-regions','home-world']);
+  await expect(page.locator('.hero-intro .hero-stats')).toHaveText(`${HOME.counts.countries}개국의 기록 ${HOME.counts.projects}건`);
+  // Cities, courses, types, the research side; each type opens the works list with that type in the address.
+  const order=(await page.locator('#view .home-section').evaluateAll(xs=>xs.map(x=>x.className.split(' ')[1]))).filter(c=>c!=='home-now'&&c!=='home-reading');
+  expect(order).toEqual(['home-cities','home-courses','home-types','home-research']);
+  await expect(page.locator('.home-cities .city-tile')).toHaveCount(6);
+  for(const a of await page.locator('.type-tile>a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href'))))expect(a).toMatch(/^#explore\?project_type=[a-z_]+$/);
+  expect(await page.locator('.type-tile>a[href*="festival_program"]').count(),'festivals are dates, not a type').toBe(0);
+  // No photo is shown twice among the hero, the cities and the types.
+  const srcs=await page.locator('.hero-slide img, .city-tile img, .type-tile img').evaluateAll(xs=>xs.map(x=>x.getAttribute('src')));
+  expect(new Set(srcs).size).toBe(srcs.length);
   await page.waitForLoadState('networkidle');
   expect([...seen].sort(),'the home page reads home.json and the manifest (event registry, 70be36f) only').toEqual(['home.json','manifest.json']);
-  // A region tile opens that region.
-  await page.locator('.home-kr-regions a[href="#korea/jeju"]').click();
+  await page.goto('/#korea/jeju');
   await expect(page.locator('#view h1')).toHaveText('제주');
  });
 
@@ -128,9 +115,10 @@ test.describe('home',()=>{
    // Show every slide once so the deferred photos are in the page (c7963fe).
    for(const dot of await page.locator('[data-hero-go]').all())await dot.click();
    await page.locator('[data-hero-go]').first().click();
-   for(const [sel,min] of [['.hero-lead img',1600],['.hero-slide:not(.hero-lead) img',960],['.feature-lead .card-art img',960],['.kr-tile .region-art img',480]]){
+   for(const [sel,min] of [['.hero-lead img',1600],['.hero-slide:not(.hero-lead) img',960],['.city-tile img, .type-tile img',480]]){
     const ws=await widest(page.locator(sel));
-    expect(ws.length,sel).toBeGreaterThan(0);
+    // The small fixture may have used all its photos in the hero.
+    if(!sel.startsWith('.city'))expect(ws.length,sel).toBeGreaterThan(0);
     for(const x of ws)expect(x,sel).toBeGreaterThanOrEqual(min);
    }
    // On a phone never more than 1920 px: a 3840 px rendition of a large Korean hero made the live phone home page
@@ -198,8 +186,7 @@ test.describe('home',()=>{
   // Its images carry no kind or evidence (art-photo-policy.js): the LED graphic banner, no photo cards; regions Korea first.
   await expect(page.locator('.hero-generative canvas.led-canvas')).toHaveCount(1);
   await expect(page.locator('.hero-slide')).toHaveCount(0);
-  await expect(page.locator('.home-kr-regions .kr-tile')).toHaveCount(8);
-  await expect(page.locator('.home-kr-regions .region-count')).toHaveCount(0);
+  await expect(page.locator('.home-cities .city-tile')).toHaveCount(6);
   await expect(page.locator('#view img[data-place-photo]')).toHaveCount(0);
   await page.waitForLoadState('networkidle');
   // The sections come from home.json alone; the manifest is read for the event registry (70be36f).
@@ -216,22 +203,24 @@ test.describe('Korean and world sections',()=>{
   await expect(tilesLoc).toHaveCount(8);
   const counts=(await tilesLoc.locator('.region-count').allTextContents()).map(t=>Number(t.replace(/\D/g,'')));
   // Every region of the fixture has its projects; Seoul adds the curated Seoul places.
-  for(const [i,key] of ['seoul','gyeonggi_incheon','gangwon','daejeon_sejong_chungcheong','gwangju_jeolla','daegu_gyeongbuk','busan_ulsan_gyeongnam','jeju'].entries())expect(counts[i],key).toBeGreaterThanOrEqual(RECORDS.filter(r=>r.kr_region===key).length);
+  for(const [i,key] of ['seoul','gyeonggi_incheon','gangwon','daejeon_sejong_chungcheong','gwangju_jeolla','daegu_gyeongbuk','busan_ulsan_gyeongnam','jeju'].entries())expect(counts[i],key).toBeGreaterThanOrEqual(RECORDS.filter(r=>r.kr_region===key&&FACADES.includes(r.project_type)).length);
   // The facades of Korea: only Korean projects of the facade types.
-  const list=page.locator('#krList .place-card');
+  const list=page.locator('#krList .place-card');let seoul=0;
   expect(await list.evaluateAll(xs=>xs.every(x=>x.dataset.country==='KR'))).toBe(true);
   for(const key of ['busan_ulsan_gyeongnam','gangwon','seoul']){
    await page.locator(`.kr-regions a[href="#korea/${key}"]`).click();
    await expect(page).toHaveURL(new RegExp(`#korea/${key}$`));
+   // The tile's number is the façades group of the region's page.
    const n=counts[['seoul','gyeonggi_incheon','gangwon','daejeon_sejong_chungcheong','gwangju_jeolla','daegu_gyeongbuk','busan_ulsan_gyeongnam','jeju'].indexOf(key)];
-   await expect(page.locator('#krList .result-meta')).toHaveAttribute('data-count',String(n));
-   await expect(page.locator('#krList .place-card')).toHaveCount(n);
+   if(n)await expect(page.locator('#krList .group-title').first()).toHaveText('국내 미디어파사드 '+n);
+   const total=Number(await page.locator('#krList .result-meta').getAttribute('data-count'));expect(total).toBeGreaterThanOrEqual(n);
+   await expect(page.locator('#krList .place-card')).toHaveCount(total);if(key==='seoul')seoul=total;
    await expect(page.locator(`.kr-regions a[href="#korea/${key}"]`)).toHaveAttribute('aria-current','page');
   }
   // To the archive search, filtered to the region.
   await page.locator('[data-explore-kr="seoul"]').click();
   await expect(page).toHaveURL(/#explore(\?.*)?$/);
-  await expect(page.locator('#placeResults .result-meta')).toHaveAttribute('data-count',String(counts[0]));
+  await expect(page.locator('#placeResults .result-meta')).toHaveAttribute('data-count',String(seoul));
  });
  test('국내 미디어아트·전시: Korean programmes by type and region; the count is the list',async({page})=>{
   await page.goto('/#programs');
@@ -418,7 +407,7 @@ test.describe('search scope and forgiving search',()=>{
   await expect(meta(page)).toHaveAttribute('data-count',String(kr));
   await expect(page.locator('#placeResults .place-card[data-country]:not([data-country="KR"])')).toHaveCount(0);
   // The world page.
-  await page.locator('#navigation a[href="#world"]').click();await page.locator('#navigation a[href="#explore"]').click();
+  await page.goto('/#world');await expect(page.locator('#view h1')).toHaveText('세계 사례');await page.locator('#navigation a[href="#explore"]').click();
   await expect(radio(page,'world')).toHaveAttribute('aria-checked','true');
   await expect(meta(page)).toHaveAttribute('data-count',String(world));
   // Chosen: 전체, and it stays while typing a Korean query.
@@ -516,7 +505,7 @@ test.describe('Korean region drill-down',()=>{
   await expect(page.locator('#krList .area-chips')).toHaveCount(0);
   await expect(page.locator('#krList .empty')).toContainText('강원에는 아직 수록된 프로젝트가 없어요');
   await expect(page.locator('#krList .empty a[href="#explore"]')).toHaveText('아카이브 검색에서 찾기');
-  await expect(page.locator('a.region-link[href="#korea/gangwon"] .region-count')).toHaveText('0개 프로젝트');
+  await expect(page.locator('a.region-link[href="#korea/gangwon"] .region-count')).toHaveText('미디어파사드 0곳');
  });
 });
 
@@ -663,14 +652,14 @@ test.describe('place page (SEOUL006 regression)',()=>{
   await page.locator('.dp-actions [data-dp-tab="visit"]').click();
   await expect(page.locator('#detailMap')).toBeInViewport();
  });
- test('fields: only sourced facts; missing ones grouped as 자료 없음; the editors\' note is marked with its source',async({page})=>{
+ test('fields: only sourced facts; missing ones said once as still being researched; the editors\' note is marked with its source',async({page})=>{
   await page.goto('/#place/SEOUL006');
   await expect(page.locator('#dp-panel-overview .kv',{hasText:'공식명'})).toContainText('동대문디자인플라자');
   await expect(page.locator('#dp-panel-overview .dp-editorial')).toContainText('편집 해설');
   await expect(page.locator('#dp-panel-overview .dp-editorial-src a').first()).toHaveAttribute('href',/^https:\/\//);
   const missing=page.locator('#dp-panel-architecture .dp-missing');
-  await expect(missing.first()).toContainText('자료 없음');
-  await expect(missing.first()).toContainText('미디어 설치 위치');
+  await expect(missing.first()).toContainText('추가 조사 중');
+  await expect(missing.first()).not.toContainText('미디어 설치 위치');
   // One line per group, not a row per empty field.
   expect(await page.locator('#dp-panel-architecture .kv dd').evaluateAll(xs=>xs.filter(x=>/자료 없음/.test(x.textContent)).length)).toBe(0);
   await expect(page.locator('#dp-panel-architecture .kv',{hasText:'운영기관'})).toContainText('서울디자인재단');

@@ -220,7 +220,7 @@ for(const viewport of [{width:390,height:844},{width:1440,height:900}])test(`map
  await page.locator('#typeChips [data-facet="project_type"][data-value="urban_screen"]').click();
  await expect.poll(async()=>(await mapState(page)).pins).toBe(mappable.filter(p=>p.project_type==='urban_screen').length);
  s=await mapState(page);expect(s.list).toEqual(s.ids);expect(s.count).toBe(s.inView);
- await expect(page.locator('#mapResults .map-off')).toContainText(`위치 정보가 없는 ${s.results-s.mappable}곳은 목록에서만 보여요.`);
+ await expect(page.locator('#mapResults .map-off')).toContainText(`정확한 위치가 없는 ${s.results-s.mappable}곳은 목록에서만 보여요.`);
  // Typing filters the map after a short pause; list, count and pins follow.
  await page.locator('#typeChips [data-type-all]').click();
  await page.locator('#placeSearch').fill('Times');
@@ -327,7 +327,7 @@ test('research data page: statistics of the filtered set; CSV and JSON exports c
  await expect.poll(()=>count(page)).toBe(europe.length);
  await page.getByRole('link',{name:'이 결과의 통계와 내보내기'}).click();
  await expect(page).toHaveURL(/#data\?region=europe$/);
- await expect(page.locator('#view h1')).toHaveText('연구 데이터');
+ await expect(page.locator('#view h1')).toHaveText('비교·연구');
  await expect(page.locator('.data-scope-line')).toContainText(`${europe.length}곳`);
  await expect(page.locator('.data-scope .chip')).toHaveText(['유럽']);
  // Statistics: the same set, counted per value, every bar labelled with its number.
@@ -337,7 +337,7 @@ test('research data page: statistics of the filtered set; CSV and JSON exports c
  await expect(page.locator('#chartType .bar-value')).toHaveText(st.project_type.rows.map(r=>String(r[1])));
  await expect(page.locator('#chartTech .bar-value')).toHaveText(st.technology.rows.map(r=>String(r[1])));
  await expect(page.locator('#chartCountry .bar-label')).toHaveText(st.country.rows.map(r=>({AT:'오스트리아',DE:'독일',ES:'스페인',GB:'영국',FR:'프랑스'})[r[0]]));
- await expect(page.locator('#chartDecade small')).toContainText(`값 없음 ${st.decade.unknown}곳`);
+ if(st.decade.unknown)await expect(page.locator('#chartDecade small')).toContainText(`값 없음 ${st.decade.unknown}곳`);
  for(const id of ['chartRegion','chartCountry','chartDecade','chartType','chartMethod','chartTech'])await expect(page.locator('#'+id+' figcaption h3')).toBeVisible();
  // CSV: BOM, the warning line, the header from the data dictionary, one row per place with provenance.
  const [csvDownload]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'CSV 내려받기 (Excel)'}).click()]);
@@ -394,8 +394,8 @@ test('KO/EN: the top-bar switch and the settings choice change the interface, <h
  // The switch names the other language, in that language.
  await expect(toggle).toHaveText('KO');await expect(toggle).toHaveAttribute('aria-label','KO — 한국어로 보기');await expect(toggle).toHaveAttribute('lang','ko');
  // Explore: title, navigation, search, count, filters, the link to the data page; the results are unchanged.
- await expect(page.locator('#view h1')).toHaveText('Space search');
- await expect(page).toHaveTitle('Space search · Architecture of Light');
+ await expect(page.locator('#view h1')).toHaveText('Find works');
+ await expect(page).toHaveTitle('Find works · Architecture of Light');
  await expect(page.getByRole('link',{name:'Map',exact:true}).first()).toBeVisible();
  await expect(page.locator('#placeSearch')).toHaveAttribute('placeholder','Search names, cities, artists, buildings');
  await expect(page.locator('#placeResults .result-meta')).toContainText(`${total} places`);
@@ -414,10 +414,10 @@ test('KO/EN: the top-bar switch and the settings choice change the interface, <h
  await expect(page.locator('#citationText')).toHaveText(/^Architecture of Light archive, “Ars Electronica Center,” .+ \(accessed \d{4}-\d{2}-\d{2}\)\.$/);
  await page.getByRole('tab',{name:'Material and sources'}).click();
  await expect(page.getByRole('button',{name:'Copy citation'})).toBeVisible();
- await expect(page.locator('#detailRelated h2')).toHaveText('Similar projects');
+ await expect(page.locator('#detailRelated h2')).toHaveText('Similar works');
  // The data page and its export in English: the warning and the dictionary follow the language.
  await page.goto('/#data');
- await expect(page.locator('#view h1')).toHaveText('Research data');
+ await expect(page.locator('#view h1')).toHaveText('Compare and research');
  const [csvDownload]=await Promise.all([page.waitForEvent('download'),page.getByRole('button',{name:'Download CSV (Excel)'}).click()]);
  expect(csvDownload.suggestedFilename()).toMatch(/^architecture-of-light-archive_\d{4}-\d{2}-\d{2}\.csv$/);
  const [warning,header]=parseCSV(readFileSync(await csvDownload.path(),'utf8'));
