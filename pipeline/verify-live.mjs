@@ -220,9 +220,12 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
     }
     if (screen.name === 'data') {
       await page.locator('[data-compare-pick]').first().waitFor({timeout:15000})
-      const contrast = await page.locator('[data-compare-jump]').evaluate(el=>{
+      // The page's main filled button (the comparison now opens the page and has no jump button).
+      // Late data redraws the page, so the button is read when it is attached and styled.
+      const contrast = await (await page.waitForFunction(()=>{
+        const el=document.querySelector('[data-export="csv"]');if(!el||!getComputedStyle(el).color)return null
         const style=getComputedStyle(el),rgb=s=>s.match(/\d+(?:\.\d+)?/g).slice(0,3).map(Number),lum=c=>rgb(c).map(x=>{x/=255;return x<=0.04045?x/12.92:((x+0.055)/1.055)**2.4}).reduce((n,x,i)=>n+x*[.2126,.7152,.0722][i],0),a=lum(style.color),b=lum(style.backgroundColor);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)
-      })
+      },null,{timeout:10000})).jsonValue()
       await page.locator('[data-compare-pick]').first().click({timeout:5000})
       await page.locator('#compareSearch').fill('DDP')
       await page.locator('[data-compare-choice]:not([disabled])').first().click({timeout:10000})

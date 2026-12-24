@@ -155,7 +155,7 @@ const S={
  'mode.label':['보기 방식','View'],'mode.list':['목록','List'],'mode.map':['지도','Map'],
  'map.title':['지도에서 만나는 빛','Light on the map'],'map.titleKorea':['국내 지도','Map of Korea'],'map.titleWorld':['세계 지도','World map'],'map.scope':['지도 범위','Map area'],'map.scope_korea':['국내','Korea'],'map.scope_world':['세계','World'],'map.search':['지도에서 장소 검색','Search the map'],
  'map.consentTitle':['세계의 빛을 지도에서 보세요','See the world\'s light on the map'],
- 'map.consentBody':['지도를 열면 OpenStreetMap 타일 서버에 연결해요. 출처가 위치를 밝힌 프로젝트만 지도에 표시해요.','Opening the map connects to the OpenStreetMap tile servers. Only projects whose sources state a location are placed on the map.'],
+ 'map.consentBody':['지도를 열면 OpenStreetMap 타일 서버에 연결해요. 출처로 확인된 위치를 표시하고, 대략적인 위치는 따로 구분해요.','Opening the map connects to the OpenStreetMap tile servers. Places appear at locations stated by their sources; approximate ones are marked separately.'],
  'map.load':['지도 불러오기','Load the map'],'map.nearby':['내 주변 찾기','Find near me'],'map.nearbyAria':['내 위치 주변 보기','Show places near me'],
  'map.sheetHandle':['장소 목록 높이 조절, 위아래 방향키 사용','Resize the list with the arrow keys'],'map.listAria':['지도 장소 목록','Places on the map'],
  'map.here':['이 지역','This area'],
