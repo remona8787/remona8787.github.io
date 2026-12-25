@@ -128,9 +128,10 @@ test.describe('place pages',()=>{
   await expect(page.locator('#miniMap .leaflet-container')).toHaveCount(0);
   await page.locator('[data-mini-map]').click();
   await expect(page.locator('#miniMap.map-loaded')).toBeVisible();
-  // A project with only a daytime photo: the type's placeholder leads; the photo is under 추가 자료, labelled.
+  // A project with only a daytime photo: no picture stands for the work; the photo is shown under 추가 자료, labelled.
   await page.goto('/#place/AR-piccadilly-lights');
-  await expect(page.locator('.detail-hero.no-photo .ph')).toBeVisible();
+  await expect(page.locator('.detail-hero.no-photo .ph')).toHaveCount(1);
+  await expect(page.locator('#detailPhotos .dp-extra figure').first()).toBeVisible();
   await expect(page.locator('#detailPhotos .dp-extra > summary')).toHaveText('추가 자료 보기 (1)');
   await expect(page.locator('#detailPhotos .dp-extra .role-tag')).toHaveText('건축 맥락 사진');
   await expect(page.locator('#detailVisit')).toHaveCount(0);

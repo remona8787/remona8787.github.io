@@ -322,7 +322,7 @@ test.describe('place pages',()=>{
   await page.setViewportSize({width:1440,height:900});
   await page.goto('/#place/AR-suwon-hwaseong-media-art');
   await expect(page.locator('.detail-hero.no-photo')).toHaveCount(1);
-  await page.locator('#detailPhotos .dp-extra summary').click();
+  // Without a photo of the work, 추가 자료 is open from the start.
   const img=page.locator('#detailPhotos .dp-extra figure img').first();
   await expect(img).toBeVisible();
   for(const x of await widest(img))expect(x).toBeLessThanOrEqual(500);
