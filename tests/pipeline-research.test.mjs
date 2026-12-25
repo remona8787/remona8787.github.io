@@ -36,6 +36,9 @@ test('facts, credits and sources reach the public record and the app; known cred
   assert.match(x.place.facade_composition, /2,012/)
   const [row] = fromIndex(buildIndex([r]))
   assert.equal(row.representative, true)
+  // The index alone gives the coded facts, so the statistics do not depend on which records were opened.
+  for (const k of ['installation_method', 'envelope_type', 'technologies', 'content_types', 'spatial_context']) assert.deepEqual(row[k] ?? null, x.place[k] ?? null, k)
+  assert.equal(row.envelope_type, 'perforated_metal')
 })
 
 test('a work outside the file is unchanged', () => {
@@ -44,4 +47,5 @@ test('a work outside the file is unchanged', () => {
   assert.equal('representative' in r, false)
   assert.equal(r.envelope_type, null)
   assert.equal('representative_rows' in buildIndex([r]), false)
+  assert.equal('technical_rows' in buildIndex([r]), false)
 })

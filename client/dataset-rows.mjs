@@ -267,6 +267,9 @@ export function expandThumb(thumb, template) {
   return template.replace('{path}', thumb).replace('{file}', thumb.slice(thumb.lastIndexOf('/') + 1))
 }
 
+/** The coded technical facts of an index row (technical_rows), in the shape the full record gives them. @param {any} r */
+const technicalFacts = r => ({ installation_method: vocab('installation_method', r.installation_method), envelope_type: vocab('envelope_type', r.envelope_type), technologies: vocabList('technology', r.technologies), content_types: vocabList('content_type', r.content_types), spatial_context: vocabList('spatial_context', r.spatial_context) })
+
 /** index.json → places (one per id, first row wins). @param {any} json @param {{publicURL?: string}} [o] */
 export function fromIndex(json, o = {}) {
   if (!json || !Array.isArray(json.fields) || !Array.isArray(json.rows)) throw Error('invalid_index')
@@ -276,6 +279,7 @@ export function fromIndex(json, o = {}) {
   // thumbnail allows no derivatives, the location precision by id, and whether every thumbnail is a work photo.
   const basisRows = json.year_basis_rows && typeof json.year_basis_rows === 'object' ? json.year_basis_rows : null
   const representative = new Set(Array.isArray(json.representative_rows) ? json.representative_rows : [])
+  const technical = json.technical_rows && typeof json.technical_rows === 'object' && !Array.isArray(json.technical_rows) ? json.technical_rows : null
   const inBasis = (/** @type {string} */ k, /** @type {number} */ n) => Array.isArray(basisRows?.[k]) && basisRows[k].includes(n)
   const installation = new Set(Array.isArray(json.thumb_installation_rows) ? json.thumb_installation_rows : [])
   const noDerivatives = new Set(Array.isArray(json.thumb_no_derivatives) ? json.thumb_no_derivatives.filter((/** @type {any} */ x) => datasetId(x)) : [])
@@ -292,6 +296,8 @@ export function fromIndex(json, o = {}) {
     const p = toPlace(r, o)
     if (!p || seen.has(p.place_id)) continue
     if (representative.has(n)) p.representative = true
+    const facts = technical?.[n]
+    if (facts && typeof facts === 'object') Object.assign(p, technicalFacts(facts))
     seen.add(p.place_id); out.push(p)
   }
   return out
