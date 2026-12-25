@@ -2650,7 +2650,6 @@ a.group-row:hover .row-chev{transform:translateX(3px)}
  .dp-stage.no-photo:not([aria-busy]) .ph-icon .icon{width:44px}
  .detail-art,.dp-stage.no-photo{border-radius:var(--r-img);overflow:hidden}
  @media(min-width:768px){.dp-gallery:has(.dp-extra[open]) .dp-stage.no-photo{display:none}}
- .dp-gallery:has(.dp-stage.no-photo) .dp-extra-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(78%,420px);gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding-bottom:8px}
+ .dp-gallery:has(.dp-stage.no-photo) .dp-extra-grid{display:grid;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:min(78%,280px);gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding-bottom:8px}
  .dp-gallery:has(.dp-stage.no-photo) .dp-extra-grid>*{scroll-snap-align:start;min-width:0}
- .dp-gallery:has(.dp-stage.no-photo) .dp-extra-grid img{aspect-ratio:4/3;object-fit:cover}
 }

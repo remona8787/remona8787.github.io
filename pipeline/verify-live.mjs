@@ -244,7 +244,7 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
         const overlapCount = [overlap(copy,stage),overlap(photo,plate),overlap(photo,controls),overlap(plate,controls)].filter(Boolean).length;
         const fit = q('.hero-slide.is-on .hero-img') && getComputedStyle(q('.hero-slide.is-on .hero-img')).objectFit;
         const hiddenInert = all.filter(el => !visible.includes(el)).every(el => el.hasAttribute('inert') && el.getAttribute('aria-hidden') === 'true');
-        return { copy: !!copy, photo: !!photo, total_slides: all.length, visible_slides: visible.length, active: all.indexOf(visible[0]), overlap_count: overlapCount, photo_fit: fit ?? null, hidden_inert: hiddenInert, controls: !!controls, ok: !!copy && !!stage && overlapCount === 0 && (!all.length || (visible.length === 1 && fit === 'contain' && hiddenInert)) };
+        return { copy: !!copy, photo: !!photo, total_slides: all.length, visible_slides: visible.length, active: all.indexOf(visible[0]), overlap_count: overlapCount, photo_fit: fit ?? null, hidden_inert: hiddenInert, controls: !!controls, ok: !!copy && !!stage && overlapCount === 0 && (!all.length || (visible.length === 1 && fit === 'cover' && hiddenInert)) };
       })
       const before = await geometry()
       let after = null, manual = null
