@@ -369,3 +369,28 @@ test('review sheets (v2.0) have their own fetch budget and leave out tiles witho
   assert.equal(rv.grey_tiles, 0)
   assert.equal(asked.filter((u) => /live\.example/.test(u)).length, 3)
 })
+
+// An editor's photo (set_image) from Commons was let through on the licence the editor read once: a deletion request
+// filed later (DDP2369.jpg on SEOUL006, 2026-12-24) was published as the work's card. The file's current record decides.
+test('an editorial photo from Commons is held back by the file\'s deletion request or pending permission', async () => {
+  const { commonsFileOfPage, editorialCommonsReasons } = await import('../pipeline/lib/images.mjs')
+  const page = 'https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_-_DDP2369.jpg'
+  assert.equal(commonsFileOfPage(page), 'Dongdaemun Design Plaza - DDP2369.jpg')
+  assert.equal(commonsFileOfPage('https://commons.wikimedia.org/wiki/File:LG%EC%A0%84%EC%9E%90_1.jpg'), 'LG전자 1.jpg')
+  assert.equal(commonsFileOfPage('https://official.example/media'), null, 'an official page is not a Commons file')
+  const clean = { file: 'Dongdaemun Design Plaza - DDP2369.jpg', license: 'CC0', mime: 'image/jpeg', templates: [], templatesComplete: true, categories: ['Dongdaemun Design Plaza', 'CC-Zero'] }
+  assert.deepEqual(editorialCommonsReasons(page, clean), [], 'a settled file stays')
+  assert.deepEqual(editorialCommonsReasons(page, { ...clean, templates: ['Template:Delete'], categories: [...clean.categories, 'Deletion requests December 2026'] }), ['rights:commons_deletion_or_permission_issue'])
+  assert.deepEqual(editorialCommonsReasons(page, { ...clean, categories: [...clean.categories, 'Permission received as of 14 October 2026'] }), ['rights:commons_permission_pending'])
+  assert.deepEqual(editorialCommonsReasons(page, { ...clean, missing: true }), ['rights:commons_file_missing'], 'a file Commons deleted is refused')
+  assert.deepEqual(editorialCommonsReasons(page, undefined), [], 'a record not read this run keeps the editor\'s licence')
+  assert.deepEqual(editorialCommonsReasons('https://official.example/media', { ...clean, templates: ['Template:Delete'] }), [], 'an official image has no Commons record')
+  // The same check as a Commons file the pipeline found itself.
+  assert.deepEqual(assessCandidate({ file: clean.file, source: 'category' }, { ...clean, templates: ['Template:Delete'] }, { project_type: 'media_facade' }).reasons.filter((r) => r.startsWith('rights:')), ['rights:commons_deletion_or_permission_issue'])
+})
+
+test('the image stage reads the Commons record of an editorial photo and applies its rights', () => {
+  const src = readFileSync(path.join(import.meta.dirname, '../pipeline/lib/image-stage.mjs'), 'utf8')
+  assert.match(src, /editorialFiles = group\.flatMap\(\(p\) => \(editorialImages\.get\(p\.id\) \|\| \[\]\)\.map\(\(d\) => commonsFileOfPage\(d\.page\)\)/, 'the group lookup includes the editorial files')
+  assert.match(src, /if \(c\.editorial\) reasons\.push\(\.\.\.editorialCommonsReasons\(c\.page, info\.get\(commonsFileOfPage\(c\.page\)\)/, 'scoreProject applies the record')
+})

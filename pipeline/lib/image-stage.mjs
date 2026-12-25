@@ -13,7 +13,7 @@
 import { fileInfo, categoryMembers, categoryFiles, depictsFiles, fileDepictsStatements, isNightCategory, isEventCategory } from './commons.mjs'
 import { fetchAux } from './wikidata.mjs'
 import { pageImages } from './wikipedia.mjs'
-import { assessCandidate, assessText, tierOf, chooseImages, imageObject, nameEvidence, commonsCandidate, otherSubject, PERSON_STRONG, namesCreator, BAD_NAME, stableImageId, cleanMediaUrl } from './images.mjs'
+import { assessCandidate, assessText, tierOf, chooseImages, imageObject, nameEvidence, commonsCandidate, otherSubject, PERSON_STRONG, namesCreator, BAD_NAME, stableImageId, cleanMediaUrl, commonsFileOfPage, editorialCommonsReasons } from './images.mjs'
 import { measureImage } from './visual.mjs'
 import { measureQuality, qualityScore } from './quality.mjs'
 import { identityOf, projectNames, queryNames, nameIn, workNames } from './identity.mjs'
@@ -278,6 +278,8 @@ export async function imageStage(ctx) {
       const identity = identityOf(c, p, { placeIds, regionNames: ctx.krRegionNames })
       const a = assessText(c, { project_type: p.project_type, names: ownNames, creators })
       const reasons = [...(c.rights?.ok ? [] : (c.rights?.reasons || ['rights']).map((r) => 'rights:' + r)), ...(identity.ok ? [] : ['identity_unproven']), ...a.reasons]
+      // An editor's photo from Commons: the file's current record (deletion request, pending permission) decides too.
+      if (c.editorial) reasons.push(...editorialCommonsReasons(c.page, info.get(commonsFileOfPage(c.page)), IC.rights_policy))
       if (!c.src || !c.page) reasons.push('no_https_url')
       const ok = reasons.length === 0
       if (!identity.ok) stats.identity_rejected++
@@ -467,7 +469,9 @@ export async function imageStage(ctx) {
     try {
       const cands = new Map()
       for (const p of group) cands.set(p.id, await commonsFiles(p))
-      const files = uniq([...cands.values()].flat().map((c) => c.file))
+      // The Commons files of the group's editorial photos (set_image) are read too, for their rights (scoreProject).
+      const editorialFiles = group.flatMap((p) => (editorialImages.get(p.id) || []).map((d) => commonsFileOfPage(d.page)).filter(Boolean))
+      const files = uniq([...[...cands.values()].flat().map((c) => c.file), ...editorialFiles])
       const info = files.length ? await fileInfo(client, files, { cache, ttlHours: ttl.commons_files ?? 336, thumbWidth: IC.thumb_width ?? 330 }) : new Map()
       // What the files depict (structured data): a file that depicts a human is a photo of a person.
       const depicts = new Map(), humans = new Set()

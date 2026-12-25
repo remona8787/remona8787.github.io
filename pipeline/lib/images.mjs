@@ -179,6 +179,30 @@ const NIGHT_SHOWS_WORK = new Set(['media_facade', 'media_wall', 'urban_screen', 
 const OWN_CATEGORY_SOURCES = new Set(['category', 'part_category', 'event_category'])
 const IMAGE_MIME = new Set(['image/jpeg', 'image/png', 'image/webp'])
 
+/** The rights check of a Commons file record (licence allowlist, deletion and permission notices, NoFoP): the same
+ * for a file the pipeline found and a file an editor set (set_image with a Commons page). */
+export function commonsRights(info, rightsPolicy) {
+  return assessRights({ license: info.license, mime: info.mime, templates: info.templates || [], templatesComplete: info.templatesComplete !== false, categories: info.categories || [] }, { ...DEFAULT_POLICY, ...(rightsPolicy || {}) })
+}
+
+/** The Commons file an image's source page names ("https://commons.wikimedia.org/wiki/File:A_b.jpg" → "A b.jpg"), else null. */
+export function commonsFileOfPage(page) {
+  const m = /^https?:\/\/commons\.wikimedia\.org\/wiki\/(?:File|Image):([^?#]+)/i.exec(String(page || ''))
+  if (!m) return null
+  try { return decodeURIComponent(m[1]).replace(/_/g, ' ').trim() || null } catch { return null }
+}
+
+/** Rights reasons of an editorial image (set_image) whose source page is a Commons file. The editor's licence was
+ * read once; the file's current record decides, as for every Commons photo, so a later deletion request or a
+ * permission still pending at the VRT holds the photo back. A file Commons no longer has is refused; a file whose
+ * record could not be read this run (undefined) keeps the editor's reading. */
+export function editorialCommonsReasons(page, info, rightsPolicy) {
+  if (!commonsFileOfPage(page) || info == null) return []
+  if (info.missing) return ['rights:commons_file_missing']
+  const r = commonsRights(info, rightsPolicy)
+  return r.ok ? [] : r.reasons.map((x) => 'rights:' + x)
+}
+
 /**
  * Evidence and relevance of one candidate (before visual scoring).
  * @param {{file: string, source: string, category?: string|null}} cand @param {any} info fileRecord @param {{project_type: string, rightsPolicy?: any, minWidth?: number, minHeight?: number}} ctx
@@ -186,7 +210,7 @@ const IMAGE_MIME = new Set(['image/jpeg', 'image/png', 'image/webp'])
 export function assessCandidate(cand, info, ctx) {
   const reasons = []
   if (!info || info.missing) return { ok: false, reasons: ['missing_file'] }
-  const rights = assessRights({ license: info.license, mime: info.mime, templates: info.templates || [], templatesComplete: info.templatesComplete !== false, categories: info.categories || [] }, { ...DEFAULT_POLICY, ...(ctx.rightsPolicy || {}) })
+  const rights = commonsRights(info, ctx.rightsPolicy)
   if (!rights.ok) reasons.push(...rights.reasons.map((r) => 'rights:' + r))
   if (!IMAGE_MIME.has(info.mime)) reasons.push('format:' + (info.mime || 'unknown'))
   if (BAD_NAME.test(cand.file.replace(/\.[a-z0-9]+$/i, ''))) reasons.push('name:map_plan_logo_diagram_portrait_signature')
