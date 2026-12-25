@@ -863,3 +863,11 @@ These additions to `docs/STATIC_ARCHIVE.md` change nothing that a v0.17 reader r
   `by_kr_region`; image objects keep `thumb` and `attribution` for the v0.17 app and add `no_derivatives` (KOGL Type 3),
   `permission_note` (editorial images), `identity` (non-Commons) and `below_target` (a hero or card under its width
   target); records carry `kr_region` (null outside Korea); TourAPI projects have ids `KTO-<content id>`.
+
+## Korean texts and what the app shows first
+
+`editorial/korean/*.json` holds Korean names and introductions for records that have a photo but no Korean text
+(`pipeline/lib/korean.mjs`). index.json's `complete_rows` lists the records with a photo of the work, a Korean name and a
+Korean introduction. The works list, the map and the city pages open with those and the representative works; every other
+record is one press away (`all=1`), in any search by words, and on the research page. `technical_rows` carries the coded
+technical facts, so the statistics do not depend on which records were opened.

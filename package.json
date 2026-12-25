@@ -6,6 +6,7 @@
     "test": "node --test tests/*.test.cjs tests/*.test.mjs",
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
+    "before-push": "node scripts/before-push.mjs",
     "native:sync": "npm run build && npx cap sync",
     "android:apk": "cd android && ./gradlew assembleDebug",
     "android:aab": "cd android && ./gradlew bundleRelease",

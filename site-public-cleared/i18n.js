@@ -212,6 +212,7 @@ const S={
  'home.researchGo':['비교·연구로 가기','Compare and research'],
  'cities.sub':['도시를 고르면 그곳의 작품과 일정, 걷기 좋은 코스를 한 번에 볼 수 있어요.','Pick a city to see its works, dates and walks in one place.'],
  'cities.line':['작품·행사 {n}건 · 사진 {m}건','{n} works and events · {m} with photos'],
+ 'shelf.ready':['사진과 한국어 소개를 갖춘 작품과 대표작을 보여 드려요.','Showing works with a photo and an introduction, and the representative works.'],'shelf.toWhole':['전체 기록 {n}곳 보기','See all {n} records'],'shelf.whole':['사진이나 소개가 아직 없는 기록까지 모두 보여 드려요.','Showing every record, also those still without a photo or an introduction.'],'shelf.toReady':['갖춰진 작품 {n}곳만 보기','Only the {n} that are ready'],
  'cities.more':['다른 도시','More cities'],
  'cities.moreSub':['사진이나 자료를 더 모으는 중이에요. 지금은 작품 목록으로 연결해요.','Still gathering photos and facts. For now these open the list of works.'],
  'city.intro':['기록 {n}건을 모았어요. {types} 순으로 많아요.','{n} records, most of them {types}.'],

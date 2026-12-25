@@ -1214,6 +1214,8 @@ html:has(.advanced-filters[open]:not(.inline)){overflow:hidden}
 .search-scope .chip-count{color:inherit;opacity:1;font-weight:700}
 @media (max-width:1023px){.search-scope{display:grid;width:100%}.search-scope button{min-height:44px;padding:0 var(--s-2)}}
 .search-note{margin:var(--s-2) 0 var(--s-3);padding:var(--s-3) var(--s-4);border-radius:var(--r-md);background:var(--panel);color:var(--text);font-size:var(--fs-label);line-height:1.6}
+.shelf-note{padding:0;background:none;color:var(--muted)}
+.shelf-note .text-link{min-height:0;padding:0}
 .result-bar{display:flex;align-items:center;justify-content:space-between;gap:var(--s-2);min-height:44px;margin:var(--s-3) 0;padding-bottom:var(--s-3);border-bottom:1px solid var(--line)}
 .result-meta{margin:0;min-width:0;color:var(--text-muted);font-size:var(--fs-label);line-height:var(--lh-label);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .result-meta b{color:var(--text)}

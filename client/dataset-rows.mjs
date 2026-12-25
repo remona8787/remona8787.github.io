@@ -279,6 +279,7 @@ export function fromIndex(json, o = {}) {
   // thumbnail allows no derivatives, the location precision by id, and whether every thumbnail is a work photo.
   const basisRows = json.year_basis_rows && typeof json.year_basis_rows === 'object' ? json.year_basis_rows : null
   const representative = new Set(Array.isArray(json.representative_rows) ? json.representative_rows : [])
+  const complete = new Set(Array.isArray(json.complete_rows) ? json.complete_rows : [])
   const technical = json.technical_rows && typeof json.technical_rows === 'object' && !Array.isArray(json.technical_rows) ? json.technical_rows : null
   const inBasis = (/** @type {string} */ k, /** @type {number} */ n) => Array.isArray(basisRows?.[k]) && basisRows[k].includes(n)
   const installation = new Set(Array.isArray(json.thumb_installation_rows) ? json.thumb_installation_rows : [])
@@ -296,6 +297,7 @@ export function fromIndex(json, o = {}) {
     const p = toPlace(r, o)
     if (!p || seen.has(p.place_id)) continue
     if (representative.has(n)) p.representative = true
+    if (complete.has(n)) p.complete = true
     const facts = technical?.[n]
     if (facts && typeof facts === 'object') Object.assign(p, technicalFacts(facts))
     seen.add(p.place_id); out.push(p)

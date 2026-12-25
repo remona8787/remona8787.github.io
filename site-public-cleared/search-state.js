@@ -17,12 +17,13 @@ function read(hash){
  if(!pages.has(path.split('/')[0]))return null;
  const p=new URLSearchParams(i<0?'':raw.slice(i+1,6000)),input={};
  for(const key of [...Object.keys(strings),...facets,'free','indoor','has_photo','year','year_from','year_to','sort'])if(p.has(key))input[key]=facets.includes(key)?p.getAll(key).flatMap(v=>v.split(',')):p.get(key);
- return {path,hasState:i>=0,filters:clean(input),scope:['korea','world','seoul'].includes(p.get('scope'))?p.get('scope'):'all',view:p.get('view')==='rows'?'rows':'cards'};
+ return {path,hasState:i>=0,filters:clean(input),scope:['korea','world','seoul'].includes(p.get('scope'))?p.get('scope'):'all',all:p.get('all')==='1',view:p.get('view')==='rows'?'rows':'cards'};
 }
-function write(path,{filters={},scope='all',view='cards'}={}){
+function write(path,{filters={},scope='all',view='cards',all=false}={}){
  if(!pages.has(String(path).split('/')[0]))return '#'+path;
  const p=new URLSearchParams();for(const [key,value] of Object.entries(clean(filters)))p.set(key,Array.isArray(value)?value.join(','):value===true?'1':value);
  if(['korea','world','seoul'].includes(scope))p.set('scope',scope);
+ if(all===true)p.set('all','1');
  if(view==='rows')p.set('view','rows');
  // A trailing ? marks an explicitly unfiltered route and makes a shared link independent of in-memory filters.
  return '#'+path+'?'+p.toString();

@@ -275,10 +275,10 @@ const technicalOf = (r) => { const e = TECHNICAL.filter((k) => Array.isArray(r[k
  * thumb_installation_rows give its kind); a project without one has none. location_precision names the projects whose
  * position is not exact (city, approximate); build_id lets the app see that the index belongs to the build it started;
  * moved maps ids merged into another project to that project's id; technical_rows holds the coded technical facts by row
- * number, so the statistics and the exports of the research page count every record, not only those opened so far.
+ * number (complete_rows: a photo of the work, a Korean name and a Korean introduction, what the app shows first), so the statistics and the exports of the research page count every record, not only those opened so far.
  */
 export function buildIndex(records, { compactAboveBytes = 512 * 1024, buildId = null, moved = {} } = {}) {
-  const installation = [], precision = {}, basis = { completed: [], since: [] }, representative = [], technical = {}
+  const installation = [], precision = {}, basis = { completed: [], since: [] }, representative = [], complete = [], technical = {}
   const rows = records.map((r, n) => {
     const yb = yearBasisOf(r)
     if (yb === 'completed' || yb === 'since') basis[yb].push(n)
@@ -286,6 +286,7 @@ export function buildIndex(records, { compactAboveBytes = 512 * 1024, buildId = 
     const facts = technicalOf(r)
     if (facts) technical[n] = facts
     const card = artCardOf(r)
+    if (card && r.summary_ko && (r.name_ko || r.country_iso2 === 'KR')) complete.push(n)
     if (card?.kind === 'project_installation') installation.push(n)
     if (r.location_precision && r.location_precision !== 'exact') precision[r.id] = r.location_precision
     const [tw, th] = thumbSize(card)
@@ -295,7 +296,7 @@ export function buildIndex(records, { compactAboveBytes = 512 * 1024, buildId = 
   })
   // moved: ids that merged into a published project (old id → its id), so old links keep working.
   const movedOk = Object.fromEntries(Object.entries(moved || {}).filter(([a, b]) => typeof a === 'string' && typeof b === 'string' && a !== b).sort(([a], [b]) => a.localeCompare(b)))
-  const meta = { ...(buildId ? { build_id: buildId } : {}), ...(Object.keys(movedOk).length ? { moved: movedOk } : {}), representative_policy: 'artwork_only', ...(representative.length ? { representative_rows: representative } : {}), ...(Object.keys(technical).length ? { technical_rows: technical } : {}), thumb_kind_default: 'project_media', ...(installation.length ? { thumb_installation_rows: installation } : {}), ...(Object.keys(precision).length ? { location_precision: precision } : {}), year_basis_rows: basis }
+  const meta = { ...(buildId ? { build_id: buildId } : {}), ...(Object.keys(movedOk).length ? { moved: movedOk } : {}), representative_policy: 'artwork_only', ...(representative.length ? { representative_rows: representative } : {}), ...(complete.length ? { complete_rows: complete } : {}), ...(Object.keys(technical).length ? { technical_rows: technical } : {}), thumb_kind_default: 'project_media', ...(installation.length ? { thumb_installation_rows: installation } : {}), ...(Object.keys(precision).length ? { location_precision: precision } : {}), year_basis_rows: basis }
   const full = { schema: DATA_SCHEMA, ...meta, fields: INDEX_FIELDS, rows }
   if (Buffer.byteLength(JSON.stringify(full)) <= compactAboveBytes) return full
   const t = INDEX_FIELDS.indexOf('thumb')
