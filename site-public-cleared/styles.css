@@ -2660,3 +2660,58 @@ a.group-row:hover .row-chev{transform:translateX(3px)}
 .landing .project-gallery h3{margin:var(--s-2) 0 2px;font-size:var(--fs-body1)}
 .landing .project-gallery p{margin:0;color:var(--text-muted);font-size:var(--fs-label)}
 .landing .project-events li{margin-bottom:6px}
+
+/* ============================================================================================================
+   Design review (2026-12-26). One left edge for the logo, the sections and the text at every width; pictures where
+   lists were text only; dark cards stay dark while a photo is on its way.
+   ============================================================================================================ */
+@media screen {
+ @media(min-width:1024px){
+  .topbar,.sidebar{padding-left:max(var(--gutter),calc((100% - var(--content-max)) / 2 + var(--gutter)));padding-right:max(var(--gutter),calc((100% - var(--content-max)) / 2 + var(--gutter)))}
+  #navigation{margin-left:-12px}
+  .topbar-lead .topbar-back{margin-left:-12px}
+  .hero.hero-gallery,.hero.hero-generative{padding-left:max(var(--gutter),calc((var(--page-w,100vw) - var(--content-max)) / 2 + var(--gutter)))}
+  /* The list has its own search field and row of types: one of each is enough */
+  :root[data-page=explore] .top-search{visibility:hidden}
+  .advanced-filters.inline .filter-types{display:none}
+  :root[data-page=calendar] #view{max-width:var(--content-max)}
+ }
+
+ /* A photo that did not come: the dark cards keep their dark ground */
+ .city-tile.has-photo .photo-failed,.curation-card .photo-failed,.city-hero-art .photo-failed{background:radial-gradient(110% 70% at 100% 0%,#7B61FF4D 0%,#7B61FF00 60%),var(--box);border:0;box-shadow:none;outline:0;color:#D7D4E6}
+ .city-tile.has-photo .photo-failed>*,.curation-card .photo-failed>*{display:none}
+
+ /* Courses without a photo: a route on paper, so that the photo cards stand out */
+ .curation-card.is-text{background:var(--surface);background-image:none;color:var(--text);border:1px solid var(--line)}
+ .curation-card.is-text .curation-link,.curation-card.is-text .curation-body h3{color:var(--text)}
+ .curation-card.is-text .curation-sub,.curation-card.is-text .curation-area{color:var(--text-muted)}
+ .curation-card.is-text .curation-meta{background:var(--panel);color:var(--text)}
+ .curation-card.is-text .curation-link:focus-visible{outline-color:var(--accent)}
+ .curation-stops{position:relative;padding:0;border:0;gap:12px;color:var(--text);font-weight:600}
+ .curation-stops::before{content:'';position:absolute;left:4px;top:9px;bottom:9px;width:2px;background:var(--accent-soft)}
+ .curation-stops li{padding-left:22px}
+ .curation-stops li::before{content:'';position:absolute;left:0;top:5px;width:10px;height:10px;box-sizing:border-box;border:2px solid var(--accent);border-radius:50%;background:var(--surface)}
+ .curation-stops li.more{color:var(--text-muted)}
+ .curation-stops li.more::before{border-color:var(--line-strong)}
+
+ /* A city opens with its light */
+ .city-hero .section-page-head{margin:0}
+ .city-hero-art{aspect-ratio:3/2;margin-top:var(--s-5)}
+ @media(min-width:1024px){
+  .city-hero.has-photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s-10);align-items:center;padding-top:var(--s-6)}
+  .city-hero-art{margin:0;aspect-ratio:16/10}
+ }
+ .now-more>summary{display:flex;align-items:center;min-height:52px;color:var(--accent-strong);font-weight:700;font-size:var(--fs-label);cursor:pointer}
+ .now-more>.now-grid{border-top:0}
+
+ /* Schedule and similar works with a small picture */
+ .event-thumb{width:96px;height:64px}
+ .event-row .calendar-text{flex:1 1 0}
+ @media(min-width:768px){.event-thumb{width:144px;height:92px}.event-row .calendar-text h3{font-size:1.12rem}.event-row .calendar-text p{font-size:.88rem}}
+ .similar-row{display:flex;align-items:center;gap:var(--s-3);border-top:1px solid var(--line);min-width:0}
+ .similar-row .row-art{width:96px;height:72px}
+ .similar-row .similar-item{flex:1;min-width:0;border-top:0}
+ .row-art .image-credit.mini{z-index:2}
+
+ .comparison-panel{margin-top:0;padding-top:0}
+}

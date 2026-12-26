@@ -220,7 +220,7 @@ const S={
  'city.intro':['기록 {n}건을 모았어요. {types} 순으로 많아요.','{n} records, most of them {types}.'],
  'city.map':['지도에서 {n}곳 보기','See {n} on the map'],
  'city.filter':['조건으로 골라 보기','Filter these'],
- 'city.now':['지금과 곧 볼 수 있는 일정','On now and coming up'],
+ 'city.now':['지금과 곧 볼 수 있는 일정','On now and coming up'],'city.nowMore':['일정 {n}건 더 보기','{n} more events'],
  'city.courses':['추천 코스','Suggested courses'],
  'city.works':['작품과 행사','Works and events'],
  'year.installed':['{y}년 설치','Installed {y}'],
