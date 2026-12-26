@@ -193,6 +193,9 @@ const S={
  'home.quickTopics':['어떤 빛을 찾고 있나요?','What kind of light are you looking for?'],'home.browseAll':['작품 모두 보기','All works'],'search.share':['검색 링크 복사','Copy search link'],'search.linkCopied':['검색 조건이 담긴 링크를 복사했어요','Search link copied with your filters'],'search.shareNote':['이 링크를 열면 같은 검색 조건으로 볼 수 있어요.','Open this link to see the same search and filters.'],'data.asOf':['자료 변경','Data changed'],'data.checkedAt':['마지막 수집 확인','Last checked'],'data.asOfHelp':['자료 기준과 수집 방법 알아보기','About the data date and collection methods'],'cs.title':['자료 갱신 현황','Archive updates'],'cs.ok':['정상','On schedule'],'cs.late':['수집 지연','Collection late'],'cs.stalled':['수집 중단 의심','Collection may have stopped'],'cs.kept':['이전 자료 유지 중 — 확인 필요','Previous data kept — needs a check'],'cs.unknown':['상태 확인 불가','Status unavailable'],'cs.since':['마지막 확인 {h}시간 전','last checked {h} h ago'],'cs.lastCheck':['마지막 수집 확인','Last collection check'],'cs.lastChange':['마지막 자료 변경','Last data change'],'cs.version':['공개 데이터 버전','Published data version'],'cs.total':['전체 프로젝트','Projects'],'cs.note':['자동 수집은 6시간 간격을 목표로 해요. 마지막 확인이 7시간을 넘기면 지연, 13시간을 넘기면 중단 의심으로 표시하고, 수집이 실패하면 마지막으로 검증된 자료를 그대로 보여 드려요.','Automatic collection aims to run every six hours. After 7 hours without a check this shows as late, after 13 hours as possibly stopped; when a run fails, the last verified data stays published.'],
  'empty.keepQuery':['검색어와 다른 조건은 그대로 유지해요.','Your search and other filters stay in place.'],'empty.withoutPhotos':['사진 조건 없이 보기 · {n}곳','Without the photo filter · {n} projects'],'empty.widenPlace':['지역을 넓혀 찾기 · {n}곳','Search a wider area · {n} projects'],
  // first revision, 2026-12-24
+ 'home.hot':['추천 검색어','Try'],'home.krBy':['국내 지역','In Korea'],'cities.kr':['국내','Korea'],'cities.world':['해외','Abroad'],
+ 'q.label':['바로 가기','Shortcuts'],'q.now':['진행 중 축제','On now'],'q.free':['무료로 보기','Free to see'],'q.courses':['추천 코스','Walks'],'q.cities':['도시 여행','Cities'],'q.map':['빛 지도','Map'],'q.works':['작품 사진','Works'],'q.saved':['담아 둔 곳','Saved'],'q.data':['비교·연구','Research'],
+ 'ev.blankUntil':['까지','last day'],'ev.blankFrom':['부터','opens'],'ev.blankEnd':['행사','event'],
  'nav.cities':['도시 여행','Cities'],
  'navShort.cities':['도시','Cities'],
  'navShort.data':['비교·연구','Compare'],
@@ -206,7 +209,7 @@ const S={
  'ev.left':['{n}일 남음','{n} days left'],'ev.lastDay':['오늘까지','Last day'],'ev.monthUntil':['{m}월까지','until {m}'],
  'home.citiesAll':['도시 모두 보기','All cities'],
  'home.now':['지금 볼 수 있는 빛','On now'],
- 'home.nowSub':['진행 중인 전시와 축제 {n}건이에요. 곧 끝나는 순서로 보여 드려요.','{n} exhibitions and festivals are running. The ones that end soonest come first.'],
+ 'home.nowSub':['오늘 {n}곳에서 빛 축제와 전시가 열리고 있어요.','{n} festivals and exhibitions are running today.'],
  'home.nowAll':['일정 모두 보기','All dates'],
  'home.nowNone':['지금 진행 중인 일정이 없어요.','Nothing is running right now.'],
  'home.research':['더 깊이 비교하고 싶다면','Look closer'],
