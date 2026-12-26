@@ -181,7 +181,7 @@ function need() {
   // The data page shows the collection status (v1.0.1): the same file, asked for only when home.json names it.
   if (page === 'data') (home ? Promise.resolve() : loadHome().then(() => publish(status))).then(() => { if (homeStatusFile) ensureRunStatus() }, () => {})
   if (page === 'home' && !home) loadHome().then(() => { publish(status); if (homeStatusFile) ensureRunStatus() }, () => {})
-  else if (['explore', 'map', 'data', 'korea', 'programs', 'world', 'cities', 'city'].includes(page)) ensureIndex()
+  else if (['explore', 'map', 'data', 'korea', 'programs', 'world', 'cities', 'city', 'curation'].includes(page)) ensureIndex()
   else if (page === 'place' && id) ensureRecord(id)
 }
 

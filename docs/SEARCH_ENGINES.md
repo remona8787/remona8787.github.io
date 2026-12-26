@@ -11,6 +11,7 @@
 | robots.txt | 전체 허용, `/admin/`·`/data/admin/`만 제외, `Sitemap: https://remona8787.github.io/sitemap.xml` |
 | sitemap.xml | 정적 페이지 12개 + 프로젝트 목록 `/p/` + 프로젝트마다 `/p/<id>/` (배포 때마다 공개 데이터로 다시 만듦) |
 | 프로젝트 페이지 | `/p/<id>/` — 스크립트 없이 읽히는 HTML: 제목, 설명, canonical, OG, JSON-LD(작가가 밝혀진 작품은 `VisualArtwork`, 그 밖은 `CreativeWork` + 장소 + 사진 `ImageObject` + 이동 경로) |
+| 도시·일정 안내 페이지 | `/city/<이름>/`(국내 17개 시·도와 기록이 많은 해외 도시), `/city/`, `/events/`(진행·예정 행사, `Event` JSON-LD) — `scripts/landing-pages.mjs`가 배포 때마다 공개 데이터로 다시 만든다. 스크립트 없이 읽히고 sitemap에 들어간다 |
 | 첫 화면 | canonical, 설명, OG, `WebSite` JSON-LD, 바닥글의 일반 링크(프로젝트 목록 `/p/`, 서비스 소개) |
 | 앱 화면 주소 | `#place/<id>` 같은 `#` 주소는 검색엔진이 따로 색인하지 않는다. 검색용 주소는 `/p/<id>/` 하나뿐이라 중복 제출이 없다 |
 

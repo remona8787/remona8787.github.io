@@ -1,7 +1,7 @@
 const {test}=require('node:test');const assert=require('node:assert/strict');const fs=require('node:fs');const vm=require('node:vm');const C=require('../site-public-cleared/core.js');
 const seedContext={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/../site-public-cleared/assets/seed.js','utf8'),seedContext);const D=seedContext.window.AOL_SEED,ids=D.places.map(p=>p.place_id);
 const mem=(values={})=>({getItem:k=>values[k]??null,setItem:(k,v)=>values[k]=v,values});
-test('actual seed counts and unique place IDs',()=>{assert.equal(D.places.length,49);assert.equal(new Set(ids).size,49);assert.equal(D.curations.length,7);assert.equal(D.places.filter(C.coords).length,0)});
+test('actual seed counts and unique place IDs',()=>{assert.equal(D.places.length,49);assert.equal(new Set(ids).size,49);assert.equal(D.curations.length,8);assert.equal(D.places.filter(C.coords).length,0)});
 test('Seoul date crosses midnight in UTC',()=>assert.equal(C.today(new Date('2026-10-10T15:01:00Z')),'2026-10-11'));
 test('date validation rejects impossible dates',()=>{assert.equal(C.validDate('2026-02-30'),false);assert.equal(C.validDate('2024-02-29'),true);assert.equal(C.validDate('x'),false)});
 test('refresh threshold is inclusive',()=>{const p={verified_at:'2026-10-01',refresh_days:7};assert.equal(C.freshness(p,'2026-10-07').key,'recorded');assert.equal(C.freshness(p,'2026-10-08').key,'stale')});

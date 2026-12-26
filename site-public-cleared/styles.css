@@ -2653,3 +2653,10 @@ a.group-row:hover .row-chev{transform:translateX(3px)}
  .dp-gallery:has(.dp-stage.no-photo) .dp-extra-grid{display:grid;grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:min(78%,280px);gap:12px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding-bottom:8px}
  .dp-gallery:has(.dp-stage.no-photo) .dp-extra-grid>*{scroll-snap-align:start;min-width:0}
 }
+
+/* Launch pass (2026-12-26): the research page keeps its tools in view and folds the reference parts */
+.rd-fold>summary,.method-fold>summary{min-height:44px;font-weight:700}
+.comparison-panel{padding-bottom:var(--s-4)}
+.landing .project-gallery h3{margin:var(--s-2) 0 2px;font-size:var(--fs-body1)}
+.landing .project-gallery p{margin:0;color:var(--text-muted);font-size:var(--fs-label)}
+.landing .project-events li{margin-bottom:6px}

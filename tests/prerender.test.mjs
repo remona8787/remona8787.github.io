@@ -163,3 +163,24 @@ test('the static page mirrors the place page: its sections, the gallery rules, f
   const ev = ld(html)['@graph'].find(x => x['@type'] === 'Event')
   assert.deepEqual([ev.name, ev.startDate, ev.endDate], ['서울라이트 DDP 2026', '2026-09-03', '2026-09-13'])
 })
+
+test('guide pages: a page per Korean division and larger city, the current events as of the data\'s day in Korea, all in the sitemap', () => {
+  const data = siteData(RECORDS), kr = RECORDS.filter(r => r.country_iso2 === 'KR' && r.kr_division)
+  data.manifest = { ...data.manifest, generated_at: '2026-12-25T23:43:00Z' }
+  const ed = (/** @type {any} */ e) => ({ id: 'x', start: '2026-12-01', end: '2026-12-31', status: 'ongoing', state: null, source: 'https://example.org/a', admission: 'free', ...e })
+  data.events = { series: [
+    { project_id: RECORDS[0].id, name_ko: '겨울 <빛>', country_iso2: 'KR', kr_division: 'seoul', city: 'Seoul', city_ko: '서울', kind: 'festival', editions: [ed({})] },
+    { project_id: null, name_ko: '어제 끝난 축제', country_iso2: 'KR', kr_division: 'busan', city: 'Busan', editions: [ed({ end: '2026-12-25' })] },
+    { project_id: null, name_ko: '취소된 축제', country_iso2: 'KR', kr_division: 'busan', city: 'Busan', editions: [ed({ state: 'cancelled' })] },
+  ] }
+  const { files, landing } = prerender(data, { siteURL: SITE })
+  const events = files.get('events/index.html')
+  assert.match(events, /2026년 12월 26일 기준으로 진행 중 1건/, 'the day is the one in Korea')
+  assert.ok(events.includes('겨울 &lt;빛&gt;') && !events.includes('어제 끝난') && !events.includes('취소된'))
+  for (const d of new Set(kr.map(r => r.kr_division))) assert.ok(files.has(`city/${d}/index.html`), d)
+  assert.equal(landing.length, [...files.keys()].filter(k => /^(city|events)\//.test(k)).length)
+  for (const [k, v] of files) if (/^(city|events)\//.test(k)) {
+    assert.doesNotMatch(v, /<script(?! type="application\/ld\+json")/, k); ld(v)
+    for (const m of v.matchAll(/href="(?:\.\.\/)+p\/([^"/]+)\/"/g)) assert.ok(files.has(`p/${decodeURIComponent(m[1])}/index.html`), `${k} → ${m[1]}`)
+  }
+})

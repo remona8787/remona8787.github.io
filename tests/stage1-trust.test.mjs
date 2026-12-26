@@ -49,7 +49,8 @@ test('course texts carry no dates or running claims, every stop exists and every
   const a = app(), D = a.context.AOL_SEED, ids = new Set(D.places.map((p) => p.place_id))
   for (const c of D.curations) for (const s of [c.title, c.subtitle, c.description, c.tip]) assert.doesNotMatch(s, /\d+월|\d+일|운영 중|새 전시|현재/)
   for (const x of D.curation_places) {
-    assert.ok(ids.has(x.place_id)); assert.doesNotMatch(x.editor_comment, /\d+월|\d+일|운영 중|새 전시|현재/); assert.ok(x.view > 0)
+    // A stop abroad is an archive record (AR-…), loaded with the index.
+    assert.ok(ids.has(x.place_id) || /^AR-[A-Za-z0-9-]+$/.test(x.place_id)); assert.doesNotMatch(x.editor_comment, /\d+월|\d+일|운영 중|새 전시|현재/); assert.ok(x.view > 0)
     const last = !D.curation_places.some((y) => y.curation_id === x.curation_id && y.order > x.order)
     assert.equal(!!x.leg, !last); if (x.leg) assert.ok(x.leg.min % 5 === 0 && ['osm', 'estimate'].includes(x.leg.basis))
   }

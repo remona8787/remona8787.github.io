@@ -29,6 +29,7 @@ import { fileURLToPath } from 'node:url'
 import T from '../site-public-cleared/archive-taxonomy.js'
 import I18N from '../site-public-cleared/i18n.js'
 import { fromIndex, fromShard } from '../client/dataset-rows.mjs'
+import { landingPages } from './landing-pages.mjs'
 
 const SITE_NAME = '빛의 건축'
 const E = (/** @type {any} */ v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c] || c)
@@ -100,7 +101,7 @@ function figcaption(m, label = '') {
 
 const HEAD = (/** @type {string} */ up) => `<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#1C1F4A" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0D0F26" media="(prefers-color-scheme: dark)"><link rel="icon" href="${up}assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="${up}assets/favicon.png" sizes="48x48" type="image/png"><link rel="apple-touch-icon" href="${up}assets/apple-touch-icon.png"><link rel="stylesheet" href="${up}assets/fonts/pretendard/pretendardvariable-dynamic-subset.css"><link rel="stylesheet" href="${up}styles.css">`
 const BAR = (/** @type {string} */ up, /** @type {string} */ back, /** @type {string} */ backLabel) => `<a class="skip" href="#content">본문으로</a><header class="static-bar"><div class="static-bar-inner"><a class="static-brand" href="${up}" aria-label="빛의 건축 홈"><img class="logo-light" src="${up}assets/logo-ko-light-compact.svg" alt="" width="118" height="32"><img class="logo-dark" src="${up}assets/logo-ko-dark-compact.svg" alt="" width="118" height="32"></a><a class="static-back" href="${E(back)}"><svg viewBox="0 0 256 256" aria-hidden="true" focusable="false"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg><span>${E(backLabel)}</span></a></div></header>`
-const FOOT = (/** @type {string} */ up) => `<footer class="static-footer"><nav aria-label="안내"><a href="${up}p/">프로젝트 목록</a><a href="${up}about.html">서비스 소개</a><a href="${up}privacy.html">개인정보 처리방침</a><a href="${up}terms.html">이용 안내</a><a href="${up}support.html">지원 및 문의</a><a href="${up}partner.html">파트너·후원</a></nav><p>사진마다 저작자와 라이선스를 밝혀요. 운영 정보는 방문 전 공식 안내를 확인하세요.</p><p>© 빛의 건축 · Architecture of Light</p></footer>`
+const FOOT = (/** @type {string} */ up) => `<footer class="static-footer"><nav aria-label="안내"><a href="${up}p/">프로젝트 목록</a><a href="${up}city/">도시별로 보기</a><a href="${up}about.html">서비스 소개</a><a href="${up}privacy.html">개인정보 처리방침</a><a href="${up}terms.html">이용 안내</a><a href="${up}support.html">지원 및 문의</a><a href="${up}partner.html">협력 문의</a></nav><p>사진마다 저작자와 라이선스를 밝혀요. 운영 정보는 방문 전 공식 안내를 확인하세요.</p><p>© 빛의 건축 · Architecture of Light</p></footer>`
 
 /** @param {any} p @param {any[]} media @param {any[]} related @param {string} site */
 // The app's place page, as static sections (the same labels and fields; every tab's content visible).
@@ -255,7 +256,7 @@ function listPage(places, site) {
 }
 
 /**
- * @param {{manifest?: any, index: any, shards: Record<string, any>}} dataset
+ * @param {{manifest?: any, index: any, shards: Record<string, any>, events?: any}} dataset
  * @param {{siteURL: string}} o
  */
 export function prerender(dataset, { siteURL }) {
@@ -279,6 +280,17 @@ export function prerender(dataset, { siteURL }) {
     files.set(`p/${place.dataset_id}/index.html`, projectPage(place, media, related, site, names))
   }
   files.set('p/index.html', listPage(all.map(x => x.place), site))
+  // The guide pages (scripts/landing-pages.mjs): cities and current events, from the same records.
+  const lead = new Map(all.map(x => [x.place.dataset_id, x.media.find(m => MAIN_KINDS.has(kindOf(m)) && (m.maxw || m.width || 0) >= 640) || null]))
+  // The day the data was read, in Korea.
+  const at = Date.parse(String(dataset.manifest?.generated_at || '')), built = Number.isFinite(at) ? new Date(at + 9 * 3600e3).toISOString().slice(0, 10) : null
+  const landing = landingPages({ places: all.map(x => x.place), events: dataset.events, day: built, site, k: { E, J, HEAD, BAR, FOOT, img, figcaption, near, media: (/** @type {any} */ p) => lead.get(p.dataset_id) } })
+  for (const [k, v] of landing.files) files.set(k, v)
+  // Each project page leads to its city's page.
+  for (const [id, area] of landing.areas) {
+    const f = `p/${id}/index.html`, html = files.get(f)
+    if (html) files.set(f, html.replace('</a></p>', `</a></p><p class="project-city"><a href="../../city/${area.slug}/">${E(area.label)}의 다른 작품과 일정</a></p>`))
+  }
   // Ids merged into another project (index.json moved): their old page sends the reader (and search engines, through the
   // canonical link) to the project's page. Not in the sitemap.
   const pageIds = new Set(all.map(x => x.place.dataset_id))
@@ -290,12 +302,12 @@ export function prerender(dataset, { siteURL }) {
   }
   const day = (/** @type {any} */ t) => typeof t === 'string' && /^\d{4}-\d{2}-\d{2}/.test(t) ? t.slice(0, 10) : null
   const entries = [{ loc: site + '/p/', lastmod: day(dataset.manifest?.generated_at) }, ...all.map(x => ({ loc: `${site}/p/${encodeURIComponent(x.place.dataset_id)}/`, lastmod: day(x.place.created_at) }))]
-  return { files, entries, count: all.length }
+  return { files, entries, landing: landing.entries, count: all.length }
 }
 
 /** sitemap.xml: the given one's <url> entries (the site's own pages) plus the project pages. @param {string} existing @param {{loc: string, lastmod: string|null}[]} entries */
 export function sitemapWith(existing, entries) {
-  const own = [...String(existing || '').matchAll(/<url>[\s\S]*?<\/url>/g)].map(m => m[0]).filter(u => !/<loc>[^<]*\/p\//.test(u))
+  const own = [...String(existing || '').matchAll(/<url>[\s\S]*?<\/url>/g)].map(m => m[0]).filter(u => !/<loc>[^<]*\/(p|city|events)\//.test(u))
   const add = entries.map(e => `<url><loc>${E(e.loc)}</loc>${e.lastmod ? `<lastmod>${e.lastmod}</lastmod>` : ''}</url>`)
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...own, ...add].join('\n')}\n</urlset>\n`
 }
@@ -304,7 +316,7 @@ export const MARKER = '<meta name="aol-static-pages" content="p/">'
 /** index.html with the marker that lets the app link to p/<id>/. @param {string} html */
 // With the pages deployed, the shell's footer also links the project list in plain HTML, so a crawler that does not
 // run the app reaches every project page from the home page (the app's own links are #fragments).
-export const LIST_LINK = '<a href="./p/" data-i18n="footer.projects">프로젝트 목록</a>'
+export const LIST_LINK = '<a href="./p/" data-i18n="footer.projects">프로젝트 목록</a><a href="./city/" data-i18n="footer.cities">도시별로 보기</a>'
 export const withMarker = html => {
   let out = html.includes(MARKER) ? html : html.replace('</head>', MARKER + '</head>')
   if (!out.includes(LIST_LINK)) out = out.replace(/(<nav class="footer-links"[^>]*>)/, '$1' + LIST_LINK)
@@ -332,8 +344,10 @@ export function prerenderSite(datasetFiles, distTree, { siteURL } = {}) {
   const indexHTML = str(distTree.get('index.html'))
   const site = siteURL || canonicalSite(indexHTML)
   if (!site) throw Error('no site URL: pass siteURL or give index.html a canonical link')
-  const { files, entries } = prerender({ manifest, index, shards }, { siteURL: site })
-  files.set('sitemap.xml', sitemapWith(str(distTree.get('sitemap.xml')), entries))
+  let events = null
+  try { events = datasetFiles.has('events.json') ? json('events.json') : null } catch { /* no events: no events page */ }
+  const { files, entries, landing } = prerender({ manifest, index, shards, events }, { siteURL: site })
+  files.set('sitemap.xml', sitemapWith(str(distTree.get('sitemap.xml')), [...landing, ...entries]))
   if (indexHTML) files.set('index.html', withMarker(indexHTML))
   return files
 }
@@ -346,7 +360,7 @@ async function main() {
   let files
   try {
     const datasetFiles = new Map()
-    for (const f of ['manifest.json', 'index.json']) if (existsSync(path.join(data, f))) datasetFiles.set(f, await readFile(path.join(data, f), 'utf8'))
+    for (const f of ['manifest.json', 'index.json', 'events.json']) if (existsSync(path.join(data, f))) datasetFiles.set(f, await readFile(path.join(data, f), 'utf8'))
     const shards = datasetFiles.has('manifest.json') ? JSON.parse(datasetFiles.get('manifest.json'))?.files?.shards : []
     for (const f of Array.isArray(shards) ? shards : []) if (typeof f === 'string' && SHARD.test(f) && existsSync(path.join(data, f))) datasetFiles.set(f, await readFile(path.join(data, f), 'utf8'))
     files = prerenderSite(datasetFiles, tree, { siteURL: arg('site-url') || process.env.SITE_URL || undefined })
@@ -354,7 +368,7 @@ async function main() {
     console.warn(`::warning title=No project pages::the dataset in ${data} could not be used (${/** @type {Error} */ (e).message}); the site deploys without p/.`)
     return
   }
-  await rm(path.join(dist, 'p'), { recursive: true, force: true })
+  for (const d of ['p', 'city', 'events']) await rm(path.join(dist, d), { recursive: true, force: true })
   for (const [rel, text] of files) { const file = path.join(dist, rel); await mkdir(path.dirname(file), { recursive: true }); await writeFile(file, text) }
   console.log(`Project pages: ${[...files.keys()].filter(k => /^p\/[^/]+\/index\.html$/.test(k)).length} in ${path.join(dist, 'p')}/, sitemap.xml and index.html updated`)
 }
