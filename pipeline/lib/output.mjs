@@ -330,7 +330,7 @@ const VISIT_FIRST = { operating: 0, seasonal: 1, event_based: 2 }
  * when the original allows it, 2560/3840).
  * @param {any[]} records @param {Map<string, {hero: any|null, featured?: any|null, home: any|null, score: number}>} picks
  */
-export function buildHome(records, picks, { buildId, generatedAt, heroMax = 6, featuredMax = 12, recentMax = 8, krShare = 0.7, regionTop = 6, programsMax = 12, worldMax = 8 }) {
+export function buildHome(records, picks, { buildId, generatedAt, heroMax = 6, featuredMax = 12, recentMax = 8, krShare = 0.7, regionTop = 6, programsMax = 12, worldMax = 8, eventProjects = [] }) {
   const named = new Map()
   const name = (r, image) => { if (!named.has(r.id) || (image && !named.get(r.id).image)) named.set(r.id, compact(r, image)); return r.id }
   const homeImage = (r) => picks.get(r.id)?.home || null
@@ -405,6 +405,10 @@ export function buildHome(records, picks, { buildId, generatedAt, heroMax = 6, f
   }
   const regions = group((r) => r.region, 'region')
   const types = group((r) => r.project_type, 'project_type')
+  // The projects of the events that run now or open next: the home page shows their cards. A photo appears there only
+  // when a person approved it (editorial/home-photos.json); the client checks that again.
+  const onNow = new Set(eventProjects)
+  for (const r of records) if (onNow.has(r.id)) name(r, homeImage(r))
   const recent = [...records].sort((a, b) => (kr(b) ? 1 : 0) - (kr(a) ? 1 : 0) || compareStrings(b.added_at || '', a.added_at || '') || compareStrings(a.id, b.id)).slice(0, recentMax).map((r) => name(r, homeImage(r)))
   const countries = new Set(records.map((r) => r.country_iso2).filter(Boolean))
   const korea = records.filter(kr)

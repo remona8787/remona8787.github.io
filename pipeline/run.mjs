@@ -840,7 +840,7 @@ export async function runPipeline(o) {
     manifest: buildManifest({ buildId, generatedAt, records, shards, sources: unchanged ? prev.manifest.sources : sourcesManifest, events }),
     events: { ...events, build_id: buildId, generated_at: generatedAt },
     index: buildIndex(records, { buildId, moved }),
-    home: buildHome(records, picks, { buildId, generatedAt, heroMax: P.output?.home_hero_max ?? 6, featuredMax: P.output?.home_featured ?? 12 }),
+    home: buildHome(records, picks, { buildId, generatedAt, heroMax: P.output?.home_hero_max ?? 6, featuredMax: P.output?.home_featured ?? 12, eventProjects: events.series.filter((x) => x.project_id && x.editions.some((e) => ['ongoing', 'upcoming'].includes(e.status))).map((x) => x.project_id) }),
     stats: buildStats(records, { buildId, generatedAt }),
     shards: Object.fromEntries(shards.map((s) => [s, { schema: 1, shard: s, build_id: buildId, projects: records.filter((r) => r.shard === s) }])),
   }

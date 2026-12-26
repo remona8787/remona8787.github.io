@@ -85,21 +85,20 @@ test.describe('home',()=>{
   await expect(first).not.toHaveAttribute('loading','lazy');
   await expect(first).toHaveAttribute('decoding','async');
   expect(await first.getAttribute('srcset')).toMatch(/ 1920w$/);
-  // The other photos wait in a template until their slide is shown (c7963fe), then load at once.
-  await expect(slides.nth(1).locator('img')).toHaveCount(0);
-  expect(await slides.nth(1).locator('template[data-hero-image]').evaluate(t=>t.content.querySelector('img')?.getAttribute('loading'))).toBe('lazy');
+  // The photos beside the lead are part of the screen since 2026-12-26: they load right after it.
+  await expect(slides.nth(1).locator('img')).toHaveCount(1);
   await page.locator('[data-hero-go]').nth(1).click();
   await expect(slides.nth(1).locator('img')).toHaveAttribute('loading','eager');
   await expect(slides.nth(1).locator('template[data-hero-image]')).toHaveCount(0);
-  await expect(page.locator('.hero-intro .hero-stats')).toHaveText(`${HOME.counts.countries}개국의 기록 ${HOME.counts.projects}건`);
+  await expect(page.locator('.hero .hero-stats')).toHaveText(`${HOME.counts.countries}개국의 기록 ${HOME.counts.projects}건`);
   // Cities, courses, types, the research side; each type opens the works list with that type in the address.
   const order=(await page.locator('#view .home-section').evaluateAll(xs=>xs.map(x=>x.className.split(' ')[1]))).filter(c=>c!=='home-now'&&c!=='home-reading');
   expect(order).toEqual(['home-cities','home-courses','home-types','home-research']);
   await expect(page.locator('.home-cities .city-tile')).toHaveCount(6);
-  for(const a of await page.locator('.type-tile>a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href'))))expect(a).toMatch(/^#explore\?project_type=[a-z_]+$/);
-  expect(await page.locator('.type-tile>a[href*="festival_program"]').count(),'festivals are dates, not a type').toBe(0);
+  for(const a of await page.locator('.theme-tile>a').evaluateAll(xs=>xs.map(x=>x.getAttribute('href'))))expect(a).toMatch(/^#explore\?project_type=[a-z_]+$/);
+  expect(await page.locator('.theme-tile>a[href*="festival_program"]').count(),'festivals are dates, not a type').toBe(0);
   // No photo is shown twice among the hero, the cities and the types.
-  const srcs=await page.locator('.hero-slide img, .city-tile img, .type-tile img').evaluateAll(xs=>xs.map(x=>x.getAttribute('src')));
+  const srcs=await page.locator('.hero-slide img, .city-tile img, .theme-tile img').evaluateAll(xs=>xs.map(x=>x.getAttribute('src')));
   expect(new Set(srcs).size).toBe(srcs.length);
   await page.waitForLoadState('networkidle');
   expect([...seen].sort(),'the home page reads home.json and the manifest (event registry, 70be36f) only').toEqual(['home.json','manifest.json']);
@@ -113,9 +112,8 @@ test.describe('home',()=>{
    await page.setViewportSize({width:w,height:h});
    await page.goto('/#home');await expect(page.locator('.hero-slide').first()).toBeVisible();
    // Show every slide once so the deferred photos are in the page (c7963fe).
-   for(const dot of await page.locator('[data-hero-go]').all())await dot.click();
-   await page.locator('[data-hero-go]').first().click();
-   for(const [sel,min] of [['.hero-lead img',1600],['.hero-slide:not(.hero-lead) img',960],['.city-tile img, .type-tile img',480]]){
+   for(const s of await page.locator('.hero-slide').all()){void s;await page.locator('.hero-arrow').last().click()}
+   for(const [sel,min] of [['.hero-lead img',1600],['.hero-slide:not(.hero-lead) img',960],['.city-tile img, .theme-tile img',480]]){
     const ws=await widest(page.locator(sel));
     // The small fixture may have used all its photos in the hero.
     if(!sel.startsWith('.city'))expect(ws.length,sel).toBeGreaterThan(0);

@@ -96,7 +96,7 @@ test('filters: facets with counts, country and city, year range, photos; chips r
  await archiveMode(page);
  await page.goto('/#explore');
  await expect.poll(()=>status(page)).toBe('ok');
- const panel=page.locator('.filter-aside');
+ const panel=page.locator('#filterPanel');await page.locator('.advanced-filters summary').click();
  await expect(panel).toBeVisible();
  // Region: the chip shows how many places it adds.
  const europe=panel.locator('[data-facet="region"][data-value="europe"]');
@@ -114,11 +114,13 @@ test('filters: facets with counts, country and city, year range, photos; chips r
  await panel.locator('select[data-search-filter="country"]').selectOption('오스트리아');
  await expect(page.locator('#placeResults .result-meta')).toHaveText(`오스트리아 · ${listed.filter(p=>p.country_iso2==='AT'&&p.technologies.includes('led_rgb')).length}곳`);
  await expect(page.locator('.active-filters .chip')).toHaveText(['오스트리아','유럽','RGB LED']);
+ await page.keyboard.press('Escape');await expect(page.locator('#filterPanel')).toBeHidden();
  await page.locator('.active-filters [data-clear-filter="facet:technology:led_rgb"]').click();
  await page.locator('.active-filters [data-clear-filter="country"]').click();
  await expect.poll(()=>count(page)).toBe(inEurope);
  await page.locator('.active-filters [data-clear-filter="facet:region:europe"]').click();
  // Year range: by year installed, else completed (places without a year drop out).
+ await page.locator('.advanced-filters summary').click();
  await panel.locator('[data-search-filter="year_from"]').fill('2010');await panel.locator('[data-search-filter="year_from"]').press('Enter');
  await panel.locator('[data-search-filter="year_to"]').fill('2014');await panel.locator('[data-search-filter="year_to"]').press('Enter');
  const all=await page.evaluate(()=>allPlaces().length);
@@ -126,17 +128,20 @@ test('filters: facets with counts, country and city, year range, photos; chips r
  expect(inYears).toBeGreaterThan(3);
  await expect.poll(()=>count(page)).toBe(inYears);
  await expect(page.locator('.active-filters')).toContainText('2010–2014년');
+ await page.keyboard.press('Escape');await expect(page.locator('#filterPanel')).toBeHidden();
  await page.locator('.active-filters [data-clear-filter="years"]').click();
  await expect.poll(()=>count(page)).toBe(all);
  // The record origin and review group is research data (exports), not a public filter (v0.17).
  await expect(panel.locator('[data-facet="origin"]')).toHaveCount(0);
  // Photos: only places with a cleared photo of the work itself (art-photo-policy.js); a building's context photo
  // does not count.
+ await page.locator('.advanced-filters summary').click();
  await panel.locator('[data-filter-toggle="has_photo"]').click();
  await expect.poll(()=>count(page)).toBe(await page.evaluate(()=>allPlaces().filter(p=>photoFor(p)).length));
  await expect(page.locator('#placeResults')).toContainText('아르스 일렉트로니카 센터');
  await panel.getByRole('button',{name:'모두 지우기'}).click();
  await expect.poll(()=>count(page)).toBe(all);
+ await page.keyboard.press('Escape');await expect(page.locator('#filterPanel')).toBeHidden();
  // Sorts: year (unknown years last), name in the current language.
  await page.locator('select[data-search-filter="sort"]').selectOption('year_asc');
  const years=await page.locator('#placeResults .place-card h3').evaluateAll(hs=>hs.map(h=>h.textContent));
@@ -322,9 +327,10 @@ test('research data page: statistics of the filtered set; CSV and JSON exports c
  await archiveMode(page);
  await page.goto('/#explore');
  await expect.poll(()=>status(page)).toBe('ok');
- await page.locator('.filter-aside [data-facet="region"][data-value="europe"]').click();
+ await page.locator('.advanced-filters summary').click();await page.locator('#filterPanel [data-facet="region"][data-value="europe"]').click();
  const europe=listed.filter(p=>p.region==='europe');
  await expect.poll(()=>count(page)).toBe(europe.length);
+ await page.keyboard.press('Escape');await expect(page.locator('#filterPanel')).toBeHidden();
  await page.getByRole('link',{name:'이 결과의 통계와 내보내기'}).click();
  await expect(page).toHaveURL(/#data\?region=europe$/);
  await expect(page.locator('#view h1')).toHaveText('비교·연구');
@@ -400,7 +406,7 @@ test('KO/EN: the top-bar switch and the settings choice change the interface, <h
  await expect(page.locator('#placeSearch')).toHaveAttribute('placeholder','Search names, cities, artists, buildings');
  await expect(page.locator('#placeResults .result-meta')).toContainText(`${total} places`);
  await expect(page.locator('#filterPanel')).toContainText('Filters');
- await page.locator('.filter-aside [data-facet="region"][data-value="europe"]').click();
+ await page.locator('.advanced-filters summary').click();await page.locator('#filterPanel [data-facet="region"][data-value="europe"]').click();
  const europe=listed.filter(p=>p.region==='europe');
  await expect(page.locator('#placeResults .result-meta')).toContainText(`${europe.length} places`);
  await expect(page.locator('.active-filters .chip')).toHaveText(['Europe']);
@@ -464,7 +470,7 @@ for(const colorScheme of ['light','dark'])test.describe(colorScheme,()=>{
    for(const r of SCREENS){
     await page.goto('/#'+r);await expect(page.locator('#view h1').first()).toBeVisible();
     if(r==='explore'&&width<1360){await page.locator('.advanced-filters summary').click();await expect(page.locator('#filterPanel')).toBeVisible();await page.locator('#filterPanel').evaluate(e=>Promise.all(e.getAnimations().map(a=>a.finished)))}
-    const over=await page.evaluate(()=>({x:document.documentElement.scrollWidth-document.documentElement.clientWidth,wide:[...document.querySelectorAll('#view *')].filter(e=>{const b=e.getBoundingClientRect();return b.width>0&&e.checkVisibility()&&b.right>document.documentElement.clientWidth+1&&!e.closest('[class*=scroll],.chips,.rail,.carousel,.section-tabs,.leaflet-container')}).slice(0,3).map(e=>e.tagName+'.'+e.className)}));
+    const over=await page.evaluate(()=>({x:document.documentElement.scrollWidth-document.documentElement.clientWidth,wide:[...document.querySelectorAll('#view *')].filter(e=>{const b=e.getBoundingClientRect();return b.width>0&&e.checkVisibility()&&b.right>document.documentElement.clientWidth+1&&!e.closest('[class*=scroll],.chips,.hot-words,.hero-track,.now-rail,.rail,.carousel,.section-tabs,.leaflet-container')}).slice(0,3).map(e=>e.tagName+'.'+e.className)}));
     expect(over,`${r} @${width}`).toEqual({x:0,wide:[]});
    }
   }
