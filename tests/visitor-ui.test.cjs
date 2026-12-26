@@ -19,3 +19,6 @@ test('the home data names the projects of running events, with the photo a perso
 test('moving slides stop for people who ask for less motion',()=>{
  assert.match(css,/prefers-reduced-motion:reduce\)\{\.hero-slide\{transition:none\}/);
 });
+test('each slide is written at its own place, so the photos do not fly apart when the page renders',()=>{
+ assert.match(app,/style="--o:\$\{i>n\/2\?i-n:i\}"/);
+});
