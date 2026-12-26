@@ -242,8 +242,10 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
       const geometry = () => page.evaluate(() => {
         const q = sel => document.querySelector(sel), box = el => el?.getBoundingClientRect(), overlap = (a,b) => !!(a && b && Math.min(a.right,b.right)-Math.max(a.left,b.left)>1 && Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top)>1);
         const copy = box(q('.hero-copy')), stage = box(q('.hero-stage')), photo = box(q('.hero-slide.is-on .hero-photo-link')), plate = box(q('.hero-slide.is-on .hero-plate')), controls = box(q('.hero-controls'));
-        const all = [...document.querySelectorAll('.hero-slide')], visible = all.filter(el => el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden' && Number(getComputedStyle(el).opacity) > 0);
-        const overlapCount = [overlap(copy,stage),overlap(photo,plate),overlap(photo,controls),overlap(plate,controls)].filter(Boolean).length;
+        // Since 2026-12-26 the neighbours of the middle photo show at its sides and the title lies on the photo: one slide
+        // is on, only that one can be used, its title stays on its photo, and no text meets the buttons or the search.
+        const all = [...document.querySelectorAll('.hero-slide')], visible = all.filter(el => el.classList.contains('is-on'));
+        const overlapCount = [overlap(copy,stage),overlap(plate,controls),!!(photo && plate) && (plate.left < photo.left-1 || plate.right > photo.right+1 || plate.top < photo.top-1 || plate.bottom > photo.bottom+1)].filter(Boolean).length;
         const fit = q('.hero-slide.is-on .hero-img') && getComputedStyle(q('.hero-slide.is-on .hero-img')).objectFit;
         const hiddenInert = all.filter(el => !visible.includes(el)).every(el => el.hasAttribute('inert') && el.getAttribute('aria-hidden') === 'true');
         return { copy: !!copy, photo: !!photo, total_slides: all.length, visible_slides: visible.length, active: all.indexOf(visible[0]), overlap_count: overlapCount, photo_fit: fit ?? null, hidden_inert: hiddenInert, controls: !!controls, ok: !!copy && !!stage && overlapCount === 0 && (!all.length || (visible.length === 1 && fit === 'cover' && hiddenInert)) };
@@ -252,6 +254,7 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
       let after = null, manual = null
       if (before.total_slides > 1 && await page.locator('[data-hero-next]').count()) {
         await page.locator('[data-hero-next]').click({timeout:5000})
+        await page.waitForTimeout(900) // the slide takes 0.7 s
         after = await geometry()
         manual = after.active === (before.active + 1) % before.total_slides && after.ok && await page.locator('[data-hero-pause]').getAttribute('aria-pressed') === 'true'
         await page.locator('[data-hero-prev]').click({timeout:5000})

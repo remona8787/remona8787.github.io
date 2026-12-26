@@ -830,7 +830,8 @@ export async function runPipeline(o) {
     for (let i = 0; i < 5 && !publishedIdSet.has(to) && idAliases.has(to); i++) to = idAliases.get(to)
     if (!publishedIdSet.has(from) && publishedIdSet.has(to) && from !== to) moved[from] = to
   }
-  const hashParts = { records, events: events.series, ...(homeApproved.size ? { home_photos: [...homeApproved] } : {}), ...(Object.keys(moved).length ? { moved } : {}) }
+  // home_shape: raise it when buildHome writes other data from the same records, so the next run publishes it.
+  const hashParts = { home_shape: 2, records, events: events.series, ...(homeApproved.size ? { home_photos: [...homeApproved] } : {}), ...(Object.keys(moved).length ? { moved } : {}) }
   const hash = contentHash(hashParts)
   const unchanged = state.runs.last_good?.content_hash === hash && prev.manifest
   const buildId = unchanged ? prev.manifest.build_id : `${compactTime(startedAt).slice(0, 15)}Z-${hash.slice(0, 8)}`
