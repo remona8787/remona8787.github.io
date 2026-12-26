@@ -11,7 +11,8 @@
   const L = (ko, e) => (en() ? e : ko)
   const I = (n) => `<svg class="icon" aria-hidden="true" focusable="false"><use href="#i-${n}"/></svg>`
   const api = () => window.AOLPlatformAPI || null
-  const enabled = () => !!api()?.configured
+  // Closed to new members (config.js MEMBERS: false): only someone already signed in still sees the member screens.
+  const enabled = () => !!api()?.configured && (window.AOL_CONFIG?.MEMBERS !== false || !!api()?.user?.())
   const cfg = () => window.AOL_CONFIG || {}
   const ID = /^[A-Za-z0-9_-]{2,40}$/
   const STATUS = {
@@ -27,7 +28,7 @@
   const placeName = (id) => { const p = window.AOLApp?.lookup?.(id) || window.AOLApp?.lookup?.('AR-' + id); return p ? (en() ? p.name_en || p.name_ko : p.name_ko || p.name_en) || id : id }
   const when = (iso) => { const d = new Date(iso); return isNaN(d) ? '' : d.toLocaleDateString(en() ? 'en-GB' : 'ko-KR', { year: 'numeric', month: 'short', day: 'numeric' }) }
   const head = (title, sub) => `<header class="page-head"><h1 class="large-title">${E(title)}</h1>${sub ? `<p class="page-sub">${E(sub)}</p>` : ''}</header>`
-  const notReady = (title) => `${head(title)}<section class="panel pf-notready" data-platform="not-configured"><p>${E(L('회원 기능은 준비 중이에요. 서버와 보안 점검이 끝나면 이곳에서 후기와 사진을 나누고 새 사례를 제보할 수 있어요. 지금은 로그인 없이 아카이브를 그대로 이용할 수 있어요.', 'Member features are not open yet. Once the server and its security review are done you can share reviews and photos and submit new cases here. The archive itself needs no account.'))}</p><p><a class="button subtle" href="./support.html">${I('lifebuoy')}${E(L('지원 · 문의', 'Support'))}</a></p></section>`
+  const notReady = (title) => `${head(title)}<section class="panel pf-notready" data-platform="not-configured"><p>${E(L('회원 기능은 준비 중이에요. 둘러보기, 저장, 코스, 자료 내려받기는 로그인 없이 쓸 수 있어요. 새 사례나 고칠 정보가 있으면 이메일로 알려 주세요.', 'Member features are not open yet. Browsing, saving, routes and downloads need no account. Please send new cases or corrections by e-mail.'))}</p><p><a class="button subtle" href="./support.html">${I('lifebuoy')}${E(L('지원 · 문의', 'Support'))}</a></p></section>`
   const signInFirst = () => `<section class="panel pf-signin"><p>${E(L('로그인한 회원만 쓸 수 있어요. 둘러보기는 로그인 없이 할 수 있어요.', 'Sign in to write. Reading needs no account.'))}</p><a class="button" href="#account">${I('sign-in')}${E(L('로그인 · 회원가입', 'Sign in or create an account'))}</a></section>`
   const msg = (id = 'pfMessage') => `<p id="${id}" class="form-message" role="alert"></p>`
   const say = (text, id = 'pfMessage') => { const m = document.getElementById(id); if (m) m.textContent = text }

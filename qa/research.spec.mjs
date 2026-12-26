@@ -32,14 +32,14 @@ test('without the package or a server: an honest note, the current export, and n
  await page.goto('/#data');
  await expect(page.locator('#researchPublic')).toContainText('공개 데이터 패키지를 준비 중이에요');
  await expect(page.locator('#dataExport [data-export="csv"]')).toBeVisible();
- await expect(page.locator('#researchMember')).toContainText('연구자 승인 데이터는 준비 중이에요');
- await expect(page.locator('#researchMember button, #researchMember form')).toHaveCount(0);
+ // Closed to new members: the section for approved researchers is not shown at all.
+ await expect(page.locator('#researchMember')).toHaveCount(0);
 });
 
 // A configured server: the catalogue is public; downloading needs sign-in and the consents.
 async function server(page,{signedIn=false}={}){
  const st={profile:null,upserts:[],calls:[]};
- await page.route('**/config.js',async r=>{const res=await r.fetch();await r.fulfill({contentType:'text/javascript',body:(await res.text())+`\nwindow.AOL_CONFIG.SUPABASE_URL='${SUPABASE}';window.AOL_CONFIG.SUPABASE_PUBLISHABLE_KEY='${KEY}';`})});
+ await page.route('**/config.js',async r=>{const res=await r.fetch();await r.fulfill({contentType:'text/javascript',body:(await res.text())+`\nwindow.AOL_CONFIG.SUPABASE_URL='${SUPABASE}';window.AOL_CONFIG.SUPABASE_PUBLISHABLE_KEY='${KEY}';window.AOL_CONFIG.MEMBERS=true;`})});
  await page.routeWebSocket(/supabase\.co/,ws=>ws.close());
  await page.route(SUPABASE+'/**',async r=>{const u=new URL(r.request().url()),m=r.request().method();st.calls.push(m+' '+u.pathname);
   if(m==='OPTIONS')return r.fulfill({status:204,headers:cors});

@@ -7,6 +7,8 @@ import {test,expect} from './fixtures.mjs';
 import {serveDataset,serveImages} from './fixtures/site-data-routes.mjs';
 
 const FAKE=({signedIn=true,application=null,terms='2026-11',returned=false}={})=>{
+ // Member features open, whatever config.js says today.
+ let cfg;Object.defineProperty(window,'AOL_CONFIG',{configurable:true,get:()=>cfg,set:v=>{cfg=Object.assign(v,{MEMBERS:true})}});
  const calls=[];window.__calls=calls;let nextId=100;
  const posts=[{id:1,kind:'review',project_id:'piccadilly-lights',author_name:'밤의 산책자',title:'피카딜리 후기 <img src=x onerror="window.__xss=1">',body:'광고판이 정말 밝았어요. <script>window.__xss=2</script>',visited_on:null,published_at:'2026-11-01T00:00:00Z',like_count:2,comment_count:0}];
  window.AOLPlatformAPI={configured:true,user:()=>signedIn?{id:'u1'}:null,

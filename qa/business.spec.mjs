@@ -38,11 +38,10 @@ test('a place page with a non-commercial photo (CC BY-NC, KOGL type 2) never get
  for(const id of ['acc-media-wall','hanbit-tower-facade']){await page.goto('/#place/'+id);await expect(page.locator('#view h1')).toBeVisible();await page.waitForLoadState('networkidle');await expect(page.locator('.sponsor-slot'),id).toHaveCount(0)}
  await page.goto('/#place/SEOUL006');await expect(page.locator('.sponsor-slot')).toHaveCount(1);
 });
-test('the partner page: the principles, e-mail contact, no payment; accessible',async({page})=>{
+test('the partner page: ways to work together, e-mail contact, no sponsorship for now; accessible',async({page})=>{
  await page.goto('/partner.html');
- await expect(page.locator('h1')).toHaveText('파트너·후원 문의');
- await expect(page.locator('main')).toContainText('결제 기능이 없어요');
- await expect(page.locator('main')).toContainText('“후원” 또는 “광고”');
+ await expect(page.locator('h1')).toHaveText('협력 문의');
+ await expect(page.locator('main')).toContainText('후원이나 광고를 받지 않아요');
  await expect(page.locator('[data-config="SUPPORT_EMAIL"]')).not.toBeEmpty();
  await expect(page.locator('main form, main input, main button')).toHaveCount(0);
  const {violations}=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa']).analyze();

@@ -11,6 +11,9 @@ window.AOL_CONFIG = {
  GOOGLE_SITE_VERIFICATION: '',
  NAVER_SITE_VERIFICATION: '',
  BING_SITE_VERIFICATION: '',
+ // 회원 기능(가입, 커뮤니티, 후기, 연구자 신청). false면 새 가입을 받지 않고 메뉴와 화면에서 숨긴다. 이미 로그인한 회원은 그대로 쓴다.
+ // 가입 확인 메일을 보낼 SMTP를 연결한 뒤 true로 켠다(docs/PLATFORM.md 6절).
+ MEMBERS: false,
  MEDIA_MODE: 'hybrid',
  // 장소 사진·정보 6시간 자동 동기화(Wikidata/Commons). false로 끄기.
  MEDIA_LIVE_SYNC: true,

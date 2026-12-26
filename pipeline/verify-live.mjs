@@ -194,6 +194,8 @@ async function measure(browser, base, screen, vp, outDir, { settleMs = 1500 } = 
     }
     if (screen.member) r.member = await page.evaluate((name) => {
       const view = document.querySelector('#view'), text = view?.innerText || ''
+      // Closed to new members (config.js MEMBERS: false): the screens must offer no way to sign up.
+      if (window.AOL_CONFIG?.MEMBERS === false) return { closed: true, way_in: !!view?.querySelector('input[name=consent], button[value=signUp]') || !!document.querySelector('#navigation a[href="#community"], #moreMenu a[href="#community"]') }
       const backend = !view?.querySelector('[data-platform="not-configured"]')
       if (name === 'account') return { backend, sign_up_form: !!view?.querySelector('#authForm'), consent: !!view?.querySelector('#authForm input[name=consent]') }
       const error = [...(view?.querySelectorAll('.form-message') || [])].map((e) => e.textContent.trim()).filter(Boolean)[0] || null
@@ -298,7 +300,7 @@ export function summarize(pages) {
     internal_terms: [...new Set(pages.flatMap((p) => p.internal_terms))],
     // The member screens: the community list came from the server (posts or the empty notice, no error) and the sign-up
     // form carries the confirmation, on every viewport that ran them.
-    member: (() => { const m = pages.filter((p) => p.member); if (!m.length) return null; const bad = m.filter((p) => p.page === 'community' ? !(p.member.backend && p.member.menu && !p.member.error && (p.member.posts > 0 || p.member.empty)) : !(p.member.backend && p.member.sign_up_form && p.member.consent)); return { ok: bad.length === 0, failed: bad.map((p) => `${p.viewport}-${p.page}`), community_posts: Math.max(0, ...m.filter((p) => p.page === 'community').map((p) => p.member.posts || 0)) } })(),
+    member: (() => { const m = pages.filter((p) => p.member); if (!m.length) return null; const bad = m.filter((p) => p.member.closed ? p.member.way_in : p.page === 'community' ? !(p.member.backend && p.member.menu && !p.member.error && (p.member.posts > 0 || p.member.empty)) : !(p.member.backend && p.member.sign_up_form && p.member.consent)); return { ok: bad.length === 0, failed: bad.map((p) => `${p.viewport}-${p.page}`), community_posts: Math.max(0, ...m.filter((p) => p.page === 'community').map((p) => p.member.posts || 0)) } })(),
     max_lcp_ms: lcps.length ? Math.max(...lcps.map((p) => p.lcp.ms)) : null,
     lcp_ms: Object.fromEntries(lcps.map((p) => [`${p.viewport}-${p.page}`, p.lcp.ms])),
     transfer_bytes: Object.fromEntries(pages.map((p) => [`${p.viewport}-${p.page}`, p.transfer.total_bytes])),
