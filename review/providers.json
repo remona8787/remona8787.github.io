@@ -1,48 +1,12 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2026-12-26T21:54:28.887Z",
+ "at": "2026-12-26T23:17:17.859Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
    "message": "HTTP 403",
    "provider": "openverse",
    "status": "error"
-  },
-  {
-   "key": "merikosken m3s",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "maritime",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "radiance",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "perfect timing",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "valokaivo",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
-  },
-  {
-   "key": "heimat",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
   },
   {
    "key": "plan of the path of light",
@@ -160,6 +124,12 @@
   },
   {
    "key": "roden crater",
+   "message": "Openverse rate limit reached: last answer used",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
+   "key": "solar collector",
    "message": "Openverse rate limit reached: last answer used",
    "provider": "openverse",
    "status": "stale"
@@ -447,6 +417,12 @@
    "status": "stale"
   },
   {
+   "key": "day and night brainwave",
+   "message": "Openverse rate limit reached: last answer used",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
    "key": "flowers for marl",
    "message": "Openverse rate limit reached: last answer used",
    "provider": "openverse",
@@ -582,17 +558,17 @@
   },
   "rejected": {
    "editor:rights": 1,
-   "openverse:identity_unproven": 4528,
+   "openverse:identity_unproven": 4527,
    "openverse:interior_unrelated_to_work": 34,
    "openverse:name": 49,
    "openverse:rights": 37,
    "openverse:subject": 691
   },
   "requests": {
-   "openverse": 601
+   "openverse": 646
   },
   "stale": {
-   "openverse": 93
+   "openverse": 89
   }
  }
 }
