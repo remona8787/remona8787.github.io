@@ -267,6 +267,7 @@ const S={
  'ev.check':['방문 전 주최 측 안내를 확인하세요','Check with the organiser before you go'],
  'ev.until':['{d}까지','Until {d}'],'ev.from':['{d}부터','From {d}'],
  'ev.month':['{m}월','M{m}'],
+ 'ev.noHours':['시간 미확인 · 공식 안내를 확인하세요','Hours not confirmed · check the official notice'],
  'ev.tbd':['미정','TBC'],
  'ev.noStart':['시작일 미확인','start unknown'],
  'ev.noEnd':['종료일 미확인','end unknown'],

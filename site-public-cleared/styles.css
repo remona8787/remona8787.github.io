@@ -2691,4 +2691,7 @@ a.group-row:hover .row-chev{transform:translateX(3px)}
  .city-tile .image-credit::before,.curation-card .image-credit::before{content:'©';font-size:13px;line-height:1;font-weight:700}
  .city-tile .image-credit::after,.curation-card .image-credit::after{content:'';position:absolute;inset:-8px;background:none;width:auto;height:auto}
  .city-tile .credit-text,.curation-card .credit-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+ .event-lines{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:var(--fs-label);line-height:1.5;color:var(--text-muted)}
+ .event-lines b{color:var(--text);font-weight:600;overflow-wrap:anywhere}
+ .event-hours.is-open{color:var(--text-muted)}
 }
