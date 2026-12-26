@@ -7,11 +7,13 @@ const ORIGIN = 'https://remona8787.github.io'
 const KEY = 'd3ed913824b986c083f80fb189e269cb'
 const ENDPOINT = 'https://api.indexnow.org/indexnow'
 const STATIC_PATHS = ['/', '/about.html', '/updates.html', '/discover.html', '/events-guide.html', '/research-guide.html', '/share.html']
+// City and event guides (scripts/landing-pages.mjs), listed in the sitemap by the deploy.
+const GUIDE = /^\/(?:events|city(?:\/[a-z0-9-]+)?)\/$/
 const sha = value => createHash('sha256').update(value).digest('hex').slice(0, 24)
 function canonicalPath(value) {
   try {
     const u = new URL(value)
-    return u.origin === ORIGIN && !u.search && !u.hash && (STATIC_PATHS.includes(u.pathname) || /^\/p\/(?:[A-Za-z0-9_-]+\/)?$/.test(u.pathname)) ? u.href : null
+    return u.origin === ORIGIN && !u.search && !u.hash && (STATIC_PATHS.includes(u.pathname) || /^\/p\/(?:[A-Za-z0-9_-]+\/)?$/.test(u.pathname) || GUIDE.test(u.pathname)) ? u.href : null
   } catch { return null }
 }
 export function changedUrls(previous, current, initial) {
@@ -50,6 +52,7 @@ export async function notifySearch({site, outDir, fetch = globalThis.fetch, now 
       if (!url) continue
       const p = new URL(url).pathname
       if (staticUrls.has(url)) continue
+      if (GUIDE.test(p)) { current[url] = sha(await get(p)); continue }
       if (p === '/p/') {
         current[url] = sha(JSON.stringify([...rows.keys()].sort()))
       } else {
@@ -58,7 +61,7 @@ export async function notifySearch({site, outDir, fetch = globalThis.fetch, now 
       }
     }
     // An inconsistent sitemap must never be interpreted as mass deletions.
-    if(Object.keys(current).length < rows.size || !current[ORIGIN+'/p/']) throw new Error('sitemap and project index disagree')
+    if(Object.keys(current).filter(u=>u.startsWith(ORIGIN+'/p/')).length < rows.size || !current[ORIGIN+'/p/']) throw new Error('sitemap and project index disagree')
     for(const p of STATIC_PATHS) {
       const url = ORIGIN+p
       if (!sitemap.includes('<loc>'+url+'</loc>')) throw new Error('guide missing from sitemap: '+p)

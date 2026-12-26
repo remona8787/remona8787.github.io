@@ -40,3 +40,23 @@ test('real protocol shape on onboarding, no duplicate notification, incremental 
     assert.equal((await notifySearch({site:'https://other.example/',outDir,fetch:mock})).status,'skipped_noncanonical')
   } finally{await rm(outDir,{recursive:true,force:true})}
 })
+
+test('new city and event guides in the sitemap are announced once, and again when their content changes',async()=>{
+  const outDir=await mkdtemp(path.join(tmpdir(),'aol-indexnow-')); let guides=[], body='a'; const posts=[]
+  const mock=async(url,options={})=>{
+    if(url==='https://api.indexnow.org/indexnow'){posts.push(JSON.parse(options.body).urlList);return new Response('',{status:200})}
+    const p=new URL(url).pathname
+    if(p==='/'+key+'.txt')return new Response(key)
+    if(p==='/data/index.json')return Response.json({fields:['id','name'],rows:[['A','First']]})
+    if(p==='/sitemap.xml')return new Response('<urlset>'+[...paths,...guides,'/p/','/p/A/'].map(x=>'<url><loc>'+origin+x+'</loc></url>').join('')+'</urlset>')
+    if(guides.includes(p))return new Response(body)
+    return new Response('<link rel="canonical" href="'+origin+p+'">')
+  }
+  try{
+    const go=()=>notifySearch({site:origin,outDir,fetch:mock})
+    await go(); guides=['/events/','/city/','/city/seoul/']
+    await go(); assert.deepEqual(posts[1],['/city/','/city/seoul/','/events/'].map(p=>origin+p))
+    assert.equal((await go()).status,'unchanged')
+    body='b'; await go(); assert.equal(posts[2].length,3)
+  } finally{await rm(outDir,{recursive:true,force:true})}
+})
