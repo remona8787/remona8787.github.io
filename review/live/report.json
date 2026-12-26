@@ -1,0 +1,1912 @@
+{
+ "schema": 1,
+ "site": "https://remona8787.github.io/",
+ "started_at": "2026-12-26T13:50:30.508Z",
+ "finished_at": "2026-12-26T13:52:29.151Z",
+ "expected": {
+  "build_id": "20261226T122104Z-3dd959c7",
+  "deploy_id": "6b59215b1525"
+ },
+ "wait": {
+  "ok": true,
+  "waited_ms": 15571,
+  "attempts": 2,
+  "live": {
+   "deploy_id": "6b59215b1525",
+   "deployed_at": "2026-12-26T13:49:47.949Z",
+   "source": "8c285e659492aa7cbee159ea4f6b9004c082c868",
+   "dataset": "data_branch",
+   "build_id": "20261226T122104Z-3dd959c7",
+   "generated_at": "2026-12-26T12:21:04.676Z",
+   "counts": {
+    "projects": 1046,
+    "with_images": 404,
+    "with_hero": 10
+   }
+  }
+ },
+ "detail_project": "CAT-0AEBIPR",
+ "viewports": [
+  {
+   "name": "compact",
+   "width": 320,
+   "height": 740,
+   "device_scale_factor": 2
+  },
+  {
+   "name": "mobile",
+   "width": 390,
+   "height": 844,
+   "device_scale_factor": 2
+  },
+  {
+   "name": "desktop",
+   "width": 1440,
+   "height": 900,
+   "device_scale_factor": 1
+  }
+ ],
+ "summary": {
+  "pages": 21,
+  "responsive_overflow": [],
+  "hero_layout": {
+   "compact": {
+    "before": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 0,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "after": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 1,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "manual": true,
+    "ok": true
+   },
+   "mobile": {
+    "before": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 0,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "after": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 1,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "manual": true,
+    "ok": true
+   },
+   "desktop": {
+    "before": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 0,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "after": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 1,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "manual": true,
+    "ok": true
+   }
+  },
+  "comparison_ux": {
+   "mobile": {
+    "contrast": 15.57,
+    "selected": true,
+    "cleared": true,
+    "ok": true
+   },
+   "desktop": {
+    "contrast": 15.57,
+    "selected": true,
+    "cleared": true,
+    "ok": true
+   }
+  },
+  "comparison_ux_failed": [],
+  "hero_layout_failed": [],
+  "loaded": 21,
+  "console_errors": 0,
+  "failed_requests": 0,
+  "http_errors": 0,
+  "broken_images": 0,
+  "internal_terms": [],
+  "member": {
+   "ok": true,
+   "failed": [],
+   "community_posts": 0
+  },
+  "max_lcp_ms": 3596,
+  "lcp_ms": {
+   "compact-home": 844,
+   "mobile-home": 2956,
+   "mobile-explore": 3596,
+   "mobile-calendar": 820,
+   "mobile-map": 2104,
+   "mobile-detail": 876,
+   "mobile-place-SEOUL006": 852,
+   "mobile-data": 2000,
+   "mobile-community": 396,
+   "mobile-account": 2328,
+   "mobile-admin": 336,
+   "desktop-home": 776,
+   "desktop-explore": 968,
+   "desktop-calendar": 1040,
+   "desktop-map": 428,
+   "desktop-detail": 788,
+   "desktop-place-SEOUL006": 880,
+   "desktop-data": 440,
+   "desktop-community": 260,
+   "desktop-account": 428,
+   "desktop-admin": 356
+  },
+  "transfer_bytes": {
+   "compact-home": 2804996,
+   "mobile-home": 3006298,
+   "mobile-explore": 6929903,
+   "mobile-calendar": 2110994,
+   "mobile-map": 2395903,
+   "mobile-detail": 2679845,
+   "mobile-place-SEOUL006": 1675338,
+   "mobile-data": 894456,
+   "mobile-community": 675643,
+   "mobile-account": 702530,
+   "mobile-admin": 340608,
+   "desktop-home": 2782912,
+   "desktop-explore": 6704446,
+   "desktop-calendar": 2046438,
+   "desktop-map": 2444831,
+   "desktop-detail": 3169019,
+   "desktop-place-SEOUL006": 1624421,
+   "desktop-data": 987333,
+   "desktop-community": 675645,
+   "desktop-account": 702454,
+   "desktop-admin": 340543
+  },
+  "home_loads_index": false,
+  "home_lcp_image_px": {
+   "compact": 960,
+   "mobile": 960,
+   "desktop": 960
+  },
+  "galleries": {
+   "mobile-detail": {
+    "project": "CAT-0AEBIPR",
+    "shown": 12,
+    "providers": {
+     "commons": 12
+    },
+    "kinds": {
+     "project_media": 12
+    },
+    "main_gallery": {
+     "shown": 12,
+     "matched": 12,
+     "kinds": {
+      "project_media": 12
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    }
+   },
+   "mobile-place-SEOUL006": {
+    "project": "SEOUL006",
+    "shown": 11,
+    "providers": {
+     "editor": 2,
+     "commons": 9
+    },
+    "kinds": {
+     "project_media": 2,
+     "architecture_context": 9
+    },
+    "main_gallery": {
+     "shown": 2,
+     "matched": 2,
+     "kinds": {
+      "project_media": 2
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    }
+   },
+   "desktop-detail": {
+    "project": "CAT-0AEBIPR",
+    "shown": 12,
+    "providers": {
+     "commons": 12
+    },
+    "kinds": {
+     "project_media": 12
+    },
+    "main_gallery": {
+     "shown": 12,
+     "matched": 12,
+     "kinds": {
+      "project_media": 12
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    }
+   },
+   "desktop-place-SEOUL006": {
+    "project": "SEOUL006",
+    "shown": 11,
+    "providers": {
+     "editor": 2,
+     "commons": 9
+    },
+    "kinds": {
+     "project_media": 2,
+     "architecture_context": 9
+    },
+    "main_gallery": {
+     "shown": 2,
+     "matched": 2,
+     "kinds": {
+      "project_media": 2
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    }
+   }
+  },
+  "gallery_forbidden": 0,
+  "cold_first_load": {
+   "page": "mobile-home",
+   "lcp_ms": 3356,
+   "ok": true
+  },
+  "admin_data_public": false,
+  "ok": true
+ },
+ "pages": [
+  {
+   "page": "home",
+   "viewport": "compact",
+   "url": "https://remona8787.github.io/",
+   "status": 200,
+   "ok": true,
+   "title": "오늘 밤, 어떤 빛을 만나러 갈까요? · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 844,
+    "size": 93160,
+    "element": "img.hero-img",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gabriel_Poirier-Galarneau_et_Vincent_Bilodeau%2C_9X-MTL-%2C_2015_%2818433093181%29.jpg/960px-Gabriel_Poirier-Galarneau_et_Vincent_Bilodeau%2C_9X-MTL-%2C_2015_%2818433093181%29.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 30,
+    "dom_content_loaded_ms": 532,
+    "load_ms": 532
+   },
+   "transfer": {
+    "total_bytes": 2804996,
+    "requests": 73,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52389,
+     "script": 336969,
+     "image": 1956848,
+     "font": 366641,
+     "fetch": 74527
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14611
+    },
+    {
+     "path": "data/home.json",
+     "bytes": 29576
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1389
+    },
+    {
+     "path": "data/status.json",
+     "bytes": 435
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "compact-home.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 320,
+    "document": 320,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   },
+   "hero_layout": {
+    "before": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 0,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "after": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 1,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "manual": true,
+    "ok": true
+   }
+  },
+  {
+   "page": "home",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/",
+   "status": 200,
+   "ok": true,
+   "title": "오늘 밤, 어떤 빛을 만나러 갈까요? · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 2956,
+    "size": 131447,
+    "element": "img.hero-img",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gabriel_Poirier-Galarneau_et_Vincent_Bilodeau%2C_9X-MTL-%2C_2015_%2818433093181%29.jpg/960px-Gabriel_Poirier-Galarneau_et_Vincent_Bilodeau%2C_9X-MTL-%2C_2015_%2818433093181%29.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 180,
+    "dom_content_loaded_ms": 2694,
+    "load_ms": 2695
+   },
+   "transfer": {
+    "total_bytes": 3006298,
+    "requests": 72,
+    "by_type": {
+     "document": 17625,
+     "image": 2157810,
+     "stylesheet": 52696,
+     "script": 337257,
+     "font": 366439,
+     "fetch": 74471
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14538
+    },
+    {
+     "path": "data/home.json",
+     "bytes": 29562
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1366
+    },
+    {
+     "path": "data/status.json",
+     "bytes": 488
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-home.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   },
+   "hero_layout": {
+    "before": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 0,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "after": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 1,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "manual": true,
+    "ok": true
+   }
+  },
+  {
+   "page": "explore",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#explore",
+   "status": 200,
+   "ok": true,
+   "title": "작품 찾기 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 3596,
+    "size": 21410,
+    "element": "img",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg/500px-Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 163,
+    "dom_content_loaded_ms": 3244,
+    "load_ms": 3247
+   },
+   "transfer": {
+    "total_bytes": 6929903,
+    "requests": 71,
+    "by_type": {
+     "document": 17617,
+     "image": 5796810,
+     "stylesheet": 52410,
+     "script": 337258,
+     "font": 611819,
+     "fetch": 113989
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14352
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69794
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1655
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-explore.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "calendar",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#calendar",
+   "status": 200,
+   "ok": true,
+   "title": "축제와 전시 일정 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 820,
+    "size": 12456,
+    "element": "img",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/-include_red%2C_75x16m_1%2C200%E3%8E%A1%282017%29_GRAYCODE%2C_jiiiiin.png/500px--include_red%2C_75x16m_1%2C200%E3%8E%A1%282017%29_GRAYCODE%2C_jiiiiin.png"
+   },
+   "timings": {
+    "ttfb_ms": 30,
+    "dom_content_loaded_ms": 387,
+    "load_ms": 389
+   },
+   "transfer": {
+    "total_bytes": 2110994,
+    "requests": 63,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52390,
+     "script": 336975,
+     "image": 1184975,
+     "font": 404992,
+     "fetch": 114040
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14375
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69793
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1660
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-calendar.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": true,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "map",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#map",
+   "status": 200,
+   "ok": true,
+   "title": "국내 지도 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 2104,
+    "size": 10868,
+    "element": "p",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 149,
+    "dom_content_loaded_ms": 2381,
+    "load_ms": 2382
+   },
+   "transfer": {
+    "total_bytes": 2395903,
+    "requests": 84,
+    "by_type": {
+     "document": 17624,
+     "stylesheet": 56212,
+     "image": 1229459,
+     "script": 380394,
+     "font": 612250,
+     "fetch": 99964
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/index.json",
+     "bytes": 69791
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1659
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-map.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "detail",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#place/CAT-0AEBIPR",
+   "status": 200,
+   "ok": true,
+   "title": "보성차밭 빛축제 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 876,
+    "size": 114075,
+    "element": "div.card-art.detail-art",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg/960px-%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 32,
+    "dom_content_loaded_ms": 376,
+    "load_ms": 379
+   },
+   "transfer": {
+    "total_bytes": 2679845,
+    "requests": 65,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52387,
+     "script": 336952,
+     "image": 1673426,
+     "font": 392122,
+     "fetch": 207336
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14373
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69821
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1659
+    },
+    {
+     "path": "data/projects/003.json",
+     "bytes": 93300
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-detail.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [],
+    "calendar_present": null,
+    "comparison_present": null
+   },
+   "gallery": {
+    "project": "CAT-0AEBIPR",
+    "record_images": 12,
+    "shown": 12,
+    "providers": {
+     "commons": 12
+    },
+    "kinds": {
+     "project_media": 12
+    },
+    "main_gallery": {
+     "shown": 12,
+     "matched": 12,
+     "kinds": {
+      "project_media": 12
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    },
+    "artist_portrait_visible": [],
+    "unverified_visible": [],
+    "not_in_record": [
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Buddhist_Monks%2C_Lotus_Lantern_Festival%2C_Seoul.jpg/330px-Buddhist_Monks%2C_Lotus_Lantern_Festival%2C_Seoul.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2020%E9%BE%8D%E5%B4%8E%E5%85%89%E7%AF%80%E7%A9%BA%E5%B1%B1%E7%A5%AD-%E4%B8%BB%E8%A6%96%E8%A6%BA.jpg/330px-2020%E9%BE%8D%E5%B4%8E%E5%85%89%E7%AF",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/GwongJing_%28Night_on_2016%29.jpg/330px-GwongJing_%28Night_on_2016%29.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20060101_CIMG0056_1600_-_panoramio.jpg/330px-20060101_CIMG0056_1600_-_panoramio.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2015_Jinju_Namgang_Yudeung_Festival_13.JPG/330px-2015_Jinju_Namgang_Yudeung_Festival_13.JPG",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_lantern_light_festival_4.jpg/330px-The_lantern_light_festival_4.jpg"
+    ]
+   }
+  },
+  {
+   "page": "place-SEOUL006",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#place/SEOUL006",
+   "status": 200,
+   "ok": true,
+   "title": "동대문디자인플라자(DDP) / 서울라이트 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 852,
+    "size": 114075,
+    "element": "div.card-art.detail-art",
+    "url": "https://remona8787.github.io/assets/official/seoul-ddp-light-a.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 547,
+    "load_ms": 559
+   },
+   "transfer": {
+    "total_bytes": 1675338,
+    "requests": 57,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52389,
+     "image": 716335,
+     "script": 337226,
+     "font": 344102,
+     "fetch": 207664
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14374
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69821
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1658
+    },
+    {
+     "path": "data/projects/003.json",
+     "bytes": 93296
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-place-SEOUL006.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [],
+    "calendar_present": null,
+    "comparison_present": null
+   },
+   "gallery": {
+    "project": "SEOUL006",
+    "record_images": 11,
+    "shown": 11,
+    "providers": {
+     "editor": 2,
+     "commons": 9
+    },
+    "kinds": {
+     "project_media": 2,
+     "architecture_context": 9
+    },
+    "main_gallery": {
+     "shown": 2,
+     "matched": 2,
+     "kinds": {
+      "project_media": 2
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    },
+    "artist_portrait_visible": [],
+    "unverified_visible": [],
+    "not_in_record": [
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg/500px-Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Night_View_in_Seoullo_7017_02.jpg/500px-Night_View_in_Seoullo_7017_02.jpg"
+    ]
+   }
+  },
+  {
+   "page": "data",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#data",
+   "status": 200,
+   "ok": true,
+   "title": "비교·연구 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 2000,
+    "size": 11685,
+    "element": "p.page-sub",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 145,
+    "dom_content_loaded_ms": 2402,
+    "load_ms": 2404
+   },
+   "transfer": {
+    "total_bytes": 894456,
+    "requests": 52,
+    "by_type": {
+     "document": 17623,
+     "image": 3464,
+     "stylesheet": 52393,
+     "script": 337069,
+     "font": 352377,
+     "fetch": 131530
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/home.json",
+     "bytes": 29305
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69843
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1645
+    },
+    {
+     "path": "data/research/latest.json",
+     "bytes": 1546
+    },
+    {
+     "path": "data/status.json",
+     "bytes": 671
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-data.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": true
+   },
+   "compare_ux": {
+    "contrast": 15.57,
+    "selected": true,
+    "cleared": true,
+    "ok": true
+   }
+  },
+  {
+   "page": "community",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#community",
+   "status": 200,
+   "ok": true,
+   "title": "커뮤니티 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 396,
+    "size": 21939,
+    "element": "p",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 33,
+    "dom_content_loaded_ms": 378,
+    "load_ms": 379
+   },
+   "transfer": {
+    "total_bytes": 675643,
+    "requests": 44,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52407,
+     "script": 337170,
+     "image": 3420,
+     "font": 235167,
+     "fetch": 29857
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/manifest.json",
+     "bytes": 1660
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-community.jpg",
+   "error": null,
+   "member": {
+    "closed": true,
+    "way_in": false
+   },
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "account",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/#account",
+   "status": 200,
+   "ok": true,
+   "title": "계정과 동기화 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 2328,
+    "size": 21210,
+    "element": "p.muted",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 142,
+    "dom_content_loaded_ms": 2172,
+    "load_ms": 2180
+   },
+   "transfer": {
+    "total_bytes": 702530,
+    "requests": 45,
+    "by_type": {
+     "document": 17618,
+     "image": 3440,
+     "stylesheet": 52421,
+     "script": 337206,
+     "font": 261674,
+     "fetch": 30171
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/manifest.json",
+     "bytes": 1654
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-account.jpg",
+   "error": null,
+   "member": {
+    "closed": true,
+    "way_in": false
+   },
+   "responsive": {
+    "viewport": 390,
+    "document": 390,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "admin",
+   "viewport": "mobile",
+   "url": "https://remona8787.github.io/admin/",
+   "status": 200,
+   "ok": true,
+   "title": "운영 콘솔 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 336,
+    "size": 20085,
+    "element": "p.muted",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 158,
+    "dom_content_loaded_ms": 691,
+    "load_ms": 691
+   },
+   "transfer": {
+    "total_bytes": 340608,
+    "requests": 18,
+    "by_type": {
+     "document": 6474,
+     "stylesheet": 20062,
+     "image": 2451,
+     "script": 103586,
+     "font": 208035
+    }
+   },
+   "data_files": [],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "mobile-admin.jpg",
+   "error": null
+  },
+  {
+   "page": "home",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/",
+   "status": 200,
+   "ok": true,
+   "title": "오늘 밤, 어떤 빛을 만나러 갈까요? · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 776,
+    "size": 417452,
+    "element": null,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Gabriel_Poirier-Galarneau_et_Vincent_Bilodeau%2C_9X-MTL-%2C_2015_%2818433093181%29.jpg/960px-Gabriel_Poirier-Galarneau_et_Vincent_Bilodeau%2C_9X-MTL-%2C_2015_%2818433093181%29.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 30,
+    "dom_content_loaded_ms": 509,
+    "load_ms": 783
+   },
+   "transfer": {
+    "total_bytes": 2782912,
+    "requests": 72,
+    "by_type": {
+     "document": 17623,
+     "stylesheet": 52427,
+     "image": 1934716,
+     "script": 337161,
+     "font": 366548,
+     "fetch": 74437
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14477
+    },
+    {
+     "path": "data/home.json",
+     "bytes": 29561
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1410
+    },
+    {
+     "path": "data/status.json",
+     "bytes": 452
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-home.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   },
+   "hero_layout": {
+    "before": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 0,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "after": {
+     "copy": true,
+     "photo": true,
+     "total_slides": 6,
+     "visible_slides": 1,
+     "active": 1,
+     "overlap_count": 0,
+     "photo_fit": "cover",
+     "hidden_inert": true,
+     "controls": true,
+     "ok": true
+    },
+    "manual": true,
+    "ok": true
+   }
+  },
+  {
+   "page": "explore",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#explore",
+   "status": 200,
+   "ok": true,
+   "title": "작품 찾기 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 968,
+    "size": 66880,
+    "element": "img",
+    "url": "https://remona8787.github.io/assets/official/seoul-cheonggye-soul-ocean.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 13,
+    "dom_content_loaded_ms": 411,
+    "load_ms": 670
+   },
+   "transfer": {
+    "total_bytes": 6704446,
+    "requests": 71,
+    "by_type": {
+     "document": 17617,
+     "stylesheet": 52407,
+     "image": 5571107,
+     "script": 337187,
+     "font": 611819,
+     "fetch": 114309
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14353
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69795
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1654
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-explore.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "calendar",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#calendar",
+   "status": 200,
+   "ok": true,
+   "title": "축제와 전시 일정 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 1040,
+    "size": 69222,
+    "element": "img",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2010_SENDAI_Pageant_of_Starlight_in_K%C5%8Dt%C5%8Ddai-k%C5%8Den_Park_01.jpg/330px-2010_SENDAI_Pageant_of_Starlight_in_K%C5%8Dt%C5%8Ddai-k%C5%8Den_Park_01.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 30,
+    "dom_content_loaded_ms": 358,
+    "load_ms": 360
+   },
+   "transfer": {
+    "total_bytes": 2046438,
+    "requests": 67,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52388,
+     "script": 337038,
+     "image": 1120530,
+     "font": 404812,
+     "fetch": 114048
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14375
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69790
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1659
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-calendar.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": true,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "map",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#map",
+   "status": 200,
+   "ok": true,
+   "title": "국내 지도 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 428,
+    "size": 10830,
+    "element": "p",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 32,
+    "dom_content_loaded_ms": 493,
+    "load_ms": 497
+   },
+   "transfer": {
+    "total_bytes": 2444831,
+    "requests": 92,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 56298,
+     "image": 1278489,
+     "script": 380572,
+     "font": 611878,
+     "fetch": 99972
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/index.json",
+     "bytes": 69793
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1660
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-map.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "detail",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#place/CAT-0AEBIPR",
+   "status": 200,
+   "ok": true,
+   "title": "보성차밭 빛축제 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 788,
+    "size": 332195,
+    "element": null,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg/960px-%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 360,
+    "load_ms": 362
+   },
+   "transfer": {
+    "total_bytes": 3169019,
+    "requests": 76,
+    "by_type": {
+     "document": 17623,
+     "stylesheet": 52393,
+     "script": 336957,
+     "image": 2161919,
+     "font": 392205,
+     "fetch": 207922
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14378
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 70029
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1659
+    },
+    {
+     "path": "data/projects/003.json",
+     "bytes": 93297
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-detail.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   },
+   "gallery": {
+    "project": "CAT-0AEBIPR",
+    "record_images": 12,
+    "shown": 12,
+    "providers": {
+     "commons": 12
+    },
+    "kinds": {
+     "project_media": 12
+    },
+    "main_gallery": {
+     "shown": 12,
+     "matched": 12,
+     "kinds": {
+      "project_media": 12
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    },
+    "artist_portrait_visible": [],
+    "unverified_visible": [],
+    "not_in_record": [
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Buddhist_Monks%2C_Lotus_Lantern_Festival%2C_Seoul.jpg/330px-Buddhist_Monks%2C_Lotus_Lantern_Festival%2C_Seoul.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2020%E9%BE%8D%E5%B4%8E%E5%85%89%E7%AF%80%E7%A9%BA%E5%B1%B1%E7%A5%AD-%E4%B8%BB%E8%A6%96%E8%A6%BA.jpg/330px-2020%E9%BE%8D%E5%B4%8E%E5%85%89%E7%AF",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/GwongJing_%28Night_on_2016%29.jpg/330px-GwongJing_%28Night_on_2016%29.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20060101_CIMG0056_1600_-_panoramio.jpg/330px-20060101_CIMG0056_1600_-_panoramio.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/2015_Jinju_Namgang_Yudeung_Festival_13.JPG/330px-2015_Jinju_Namgang_Yudeung_Festival_13.JPG",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_lantern_light_festival_4.jpg/330px-The_lantern_light_festival_4.jpg"
+    ]
+   }
+  },
+  {
+   "page": "place-SEOUL006",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#place/SEOUL006",
+   "status": 200,
+   "ok": true,
+   "title": "동대문디자인플라자(DDP) / 서울라이트 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 880,
+    "size": 312536,
+    "element": "img",
+    "url": "https://remona8787.github.io/assets/official/seoul-ddp-light-a.jpg"
+   },
+   "timings": {
+    "ttfb_ms": 30,
+    "dom_content_loaded_ms": 550,
+    "load_ms": 559
+   },
+   "transfer": {
+    "total_bytes": 1624421,
+    "requests": 57,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52427,
+     "image": 665362,
+     "script": 337167,
+     "font": 343964,
+     "fetch": 207879
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/events.json",
+     "bytes": 14369
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 70025
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1644
+    },
+    {
+     "path": "data/projects/003.json",
+     "bytes": 93324
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-place-SEOUL006.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   },
+   "gallery": {
+    "project": "SEOUL006",
+    "record_images": 11,
+    "shown": 11,
+    "providers": {
+     "editor": 2,
+     "commons": 9
+    },
+    "kinds": {
+     "project_media": 2,
+     "architecture_context": 9
+    },
+    "main_gallery": {
+     "shown": 2,
+     "matched": 2,
+     "kinds": {
+      "project_media": 2
+     }
+    },
+    "creator_portraits": {
+     "shown": 0,
+     "matched": 0
+    },
+    "artist_portrait_visible": [],
+    "unverified_visible": [],
+    "not_in_record": [
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg/330px-Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Night_View_in_Seoullo_7017_02.jpg/330px-Night_View_in_Seoullo_7017_02.jpg"
+    ]
+   }
+  },
+  {
+   "page": "data",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#data",
+   "status": 200,
+   "ok": true,
+   "title": "비교·연구 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 440,
+    "size": 13601,
+    "element": "h1.large-title",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 29,
+    "dom_content_loaded_ms": 483,
+    "load_ms": 625
+   },
+   "transfer": {
+    "total_bytes": 987333,
+    "requests": 53,
+    "by_type": {
+     "document": 17622,
+     "image": 3435,
+     "stylesheet": 52390,
+     "script": 337219,
+     "font": 352129,
+     "fetch": 224538
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/home.json",
+     "bytes": 29310
+    },
+    {
+     "path": "data/index.json",
+     "bytes": 69792
+    },
+    {
+     "path": "data/manifest.json",
+     "bytes": 1660
+    },
+    {
+     "path": "data/projects/003.json",
+     "bytes": 93361
+    },
+    {
+     "path": "data/research/latest.json",
+     "bytes": 1566
+    },
+    {
+     "path": "data/status.json",
+     "bytes": 650
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-data.jpg",
+   "error": null,
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": true
+   },
+   "compare_ux": {
+    "contrast": 15.57,
+    "selected": true,
+    "cleared": true,
+    "ok": true
+   }
+  },
+  {
+   "page": "community",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#community",
+   "status": 200,
+   "ok": true,
+   "title": "커뮤니티 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 260,
+    "size": 17233,
+    "element": "p",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 13,
+    "dom_content_loaded_ms": 230,
+    "load_ms": 231
+   },
+   "transfer": {
+    "total_bytes": 675645,
+    "requests": 44,
+    "by_type": {
+     "document": 17615,
+     "stylesheet": 52405,
+     "image": 3408,
+     "script": 337191,
+     "font": 235181,
+     "fetch": 29845
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/manifest.json",
+     "bytes": 1655
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-community.jpg",
+   "error": null,
+   "member": {
+    "closed": true,
+    "way_in": false
+   },
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "account",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/#account",
+   "status": 200,
+   "ok": true,
+   "title": "계정과 동기화 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 428,
+    "size": 25695,
+    "element": "p.muted",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 30,
+    "dom_content_loaded_ms": 330,
+    "load_ms": 339
+   },
+   "transfer": {
+    "total_bytes": 702454,
+    "requests": 45,
+    "by_type": {
+     "document": 17622,
+     "stylesheet": 52368,
+     "image": 3194,
+     "script": 337217,
+     "font": 261870,
+     "fetch": 30183
+    }
+   },
+   "data_files": [
+    {
+     "path": "data/manifest.json",
+     "bytes": 1658
+    }
+   ],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-account.jpg",
+   "error": null,
+   "member": {
+    "closed": true,
+    "way_in": false
+   },
+   "responsive": {
+    "viewport": 1440,
+    "document": 1440,
+    "overflow": false,
+    "navigation": [
+     "#cities",
+     "#explore",
+     "#map/world",
+     "#calendar",
+     "#data"
+    ],
+    "calendar_present": null,
+    "comparison_present": null
+   }
+  },
+  {
+   "page": "admin",
+   "viewport": "desktop",
+   "url": "https://remona8787.github.io/admin/",
+   "status": 200,
+   "ok": true,
+   "title": "운영 콘솔 · 빛의 건축",
+   "console_errors": [],
+   "page_errors": [],
+   "failed_requests": [],
+   "http_errors": [],
+   "lcp": {
+    "ms": 356,
+    "size": 15666,
+    "element": "p.muted",
+    "url": null
+   },
+   "timings": {
+    "ttfb_ms": 153,
+    "dom_content_loaded_ms": 686,
+    "load_ms": 686
+   },
+   "transfer": {
+    "total_bytes": 340543,
+    "requests": 18,
+    "by_type": {
+     "document": 6474,
+     "stylesheet": 20043,
+     "image": 2435,
+     "script": 103543,
+     "font": 208048
+    }
+   },
+   "data_files": [],
+   "broken_images": 0,
+   "internal_terms": [],
+   "screenshot": "desktop-admin.jpg",
+   "error": null
+  }
+ ],
+ "search_index": {
+  "schema": 1,
+  "checked_at": "2026-12-26T13:52:29.155Z",
+  "host": "remona8787.github.io",
+  "status": "unchanged",
+  "submitted": 0,
+  "http_status": null,
+  "urls": [],
+  "known_pages": 1104
+ }
+}
