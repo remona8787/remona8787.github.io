@@ -14,7 +14,7 @@ test('an event card without a photo shows its date, never another place’s phot
 test('the home data names the projects of running events, with the photo a person approved',async()=>{
  const {buildHome}=await import('../pipeline/lib/output.mjs');
  const src=buildHome.toString();
- assert.match(src,/eventProjects/);assert.match(read('pipeline/run.mjs'),/eventProjects: events\.series/);
+ assert.match(src,/eventProjects/);assert.match(read('pipeline/run.mjs'),/eventProjects: \[\.\.\.homeNow, \.\.\.events\.series/);
 });
 test('moving slides stop for people who ask for less motion',()=>{
  assert.match(css,/prefers-reduced-motion:reduce\)\{\.hero-slide\{transition:none\}/);

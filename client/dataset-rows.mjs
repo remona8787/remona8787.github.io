@@ -467,6 +467,8 @@ export function fromHome(json, o = {}) {
   const world = Array.isArray(w) ? { highlights: list(w, 12), regions: [], countries: [], count: null }
     : w && typeof w === 'object' ? { highlights: list(w.highlights ?? w.featured ?? w.projects, 12), regions: group(w.regions, voc('region')), countries: group(w.countries, iso, 40), count: count(w.count) } : null
   const v18 = ['kr_regions', 'kr_featured', 'kr_programs', 'world'].some(k => json[k] !== undefined)
+  // The projects no list names: those of the running events, for their cards (last, so the lists keep their order).
+  for (const id of Object.keys(known).slice(0, 300)) take(id)
   return {
     shape: v18 ? 'v18' : 'v17', build_id: text(json.build_id, 80), generated_at: time(json.generated_at),
     counts: { projects: count(c.projects), countries: count(c.countries), with_images: count(c.with_art_representative ?? c.with_images), kr: count(c.kr ?? c.korea), world: count(c.world ?? c.foreign) },

@@ -722,7 +722,7 @@ function mediaFor(p){
   for(const x of [...base,...live,...global,...archive,...dataset]){if(!x||x.review_required||(x.clearance_status&&x.clearance_status!=='cleared')||!mediaURL(x)||blocked.has(x.provider_asset_id)||blocked.has(x.place_code))continue;let rows=map.get(x.place_code);if(!rows)map.set(x.place_code,rows=[]);if(!rows.some(r=>r.provider_asset_id===x.provider_asset_id))rows.push(x)}
   mediaIndex={base,live,global,archive,dataset,list,n:base.length+live.length+global.length+archive.length+dataset.length+list.length,map};
  }
- const own=mediaIndex.map.get(p.place_id),linked=p.archive_place_id&&mediaIndex.map.get(p.archive_place_id);
+ const own=mediaIndex.map.get(p.place_id),linked=mediaIndex.map.get(p.archive_place_id||'AR-'+p.place_id); // the home page has a curated place's record before the index links the two
  return linked?[...(own||[]),...linked]:own||[];
 }
 // UI language: kept with the user's records (preferences.language, backed up and synced like the theme).

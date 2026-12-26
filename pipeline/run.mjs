@@ -151,7 +151,11 @@ export async function runPipeline(o) {
   const loadedEditorial = await loadEditorial(o.editorialDir ?? null)
   // The photos a person approved for the home page (editorial/home-photos.json): they come first in the home picks.
   const homePhotosFile = o.editorialDir ? path.join(o.editorialDir, 'home-photos.json') : null
-  const homeApproved = new Set(homePhotosFile && existsSync(homePhotosFile) ? approvedKeys(await readHomePhotos(homePhotosFile)) : [])
+  const homePhotoRows = homePhotosFile && existsSync(homePhotosFile) ? await readHomePhotos(homePhotosFile) : null
+  const homeApproved = new Set(homePhotoRows ? approvedKeys(homePhotoRows) : [])
+  // Photos approved for the cards of running events ("where": "now"). Some of those events come from the curated
+  // programme, not the registry, so their projects are named here.
+  const homeNow = (homePhotoRows?.photos ?? []).filter((x) => x.status === 'approved' && x.where?.includes('now')).map((x) => x.project)
   const ed = compileEditorial(loadedEditorial, { candidates: state.candidates })
   const heroAllow = heroAllowSet(ed)
   const seed = await loadSeed(o.seedFile ?? path.join(PROJECT_ROOT, 'site-public-cleared/assets/seed.js'))
@@ -831,7 +835,7 @@ export async function runPipeline(o) {
     if (!publishedIdSet.has(from) && publishedIdSet.has(to) && from !== to) moved[from] = to
   }
   // home_shape: raise it when buildHome writes other data from the same records, so the next run publishes it.
-  const hashParts = { home_shape: 2, records, events: events.series, ...(homeApproved.size ? { home_photos: [...homeApproved] } : {}), ...(Object.keys(moved).length ? { moved } : {}) }
+  const hashParts = { home_shape: 3, records, events: events.series, ...(homeApproved.size ? { home_photos: [...homeApproved] } : {}), ...(Object.keys(moved).length ? { moved } : {}) }
   const hash = contentHash(hashParts)
   const unchanged = state.runs.last_good?.content_hash === hash && prev.manifest
   const buildId = unchanged ? prev.manifest.build_id : `${compactTime(startedAt).slice(0, 15)}Z-${hash.slice(0, 8)}`
@@ -841,7 +845,7 @@ export async function runPipeline(o) {
     manifest: buildManifest({ buildId, generatedAt, records, shards, sources: unchanged ? prev.manifest.sources : sourcesManifest, events }),
     events: { ...events, build_id: buildId, generated_at: generatedAt },
     index: buildIndex(records, { buildId, moved }),
-    home: buildHome(records, picks, { buildId, generatedAt, heroMax: P.output?.home_hero_max ?? 6, featuredMax: P.output?.home_featured ?? 12, eventProjects: events.series.filter((x) => x.project_id && x.editions.some((e) => ['ongoing', 'upcoming'].includes(e.status))).map((x) => x.project_id) }),
+    home: buildHome(records, picks, { buildId, generatedAt, heroMax: P.output?.home_hero_max ?? 6, featuredMax: P.output?.home_featured ?? 12, eventProjects: [...homeNow, ...events.series.filter((x) => x.project_id && x.editions.some((e) => ['ongoing', 'upcoming'].includes(e.status))).map((x) => x.project_id)] }),
     stats: buildStats(records, { buildId, generatedAt }),
     shards: Object.fromEntries(shards.map((s) => [s, { schema: 1, shard: s, build_id: buildId, projects: records.filter((r) => r.shard === s) }])),
   }
