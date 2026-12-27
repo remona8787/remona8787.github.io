@@ -1,23 +1,23 @@
 {
  "cache": {
-  "hits": 20236,
-  "misses": 6,
+  "hits": 19866,
+  "misses": 7,
   "sizes": {
    "commons-category": 289,
-   "commons-category-item": 1229,
-   "commons-depicts": 555,
+   "commons-category-item": 1228,
+   "commons-depicts": 554,
    "commons-file-cats": 15,
-   "commons-file-depicts": 4245,
-   "commons-files": 3891,
+   "commons-file-depicts": 4240,
+   "commons-files": 3881,
    "commons-geotags": 394,
-   "commons-members": 801,
-   "commons-parents": 396,
+   "commons-members": 799,
+   "commons-parents": 394,
    "commons-search": 72,
    "entities": 1124,
-   "entities-aux": 3452,
+   "entities-aux": 3451,
    "labels": 91,
-   "links": 738,
-   "openverse": 839,
+   "links": 739,
+   "openverse": 841,
    "overpass": 393,
    "quality": 1457,
    "sparql": 326,
@@ -28,8 +28,8 @@
    "wikidata-articles": 1,
    "wikidata-search": 20
   },
-  "stale": 672,
-  "writes": 493
+  "stale": 168,
+  "writes": 245
  },
  "changes": {
   "carried_over": [],
@@ -44,30 +44,32 @@
     "rule": "editorial_merge"
    }
   ],
-  "new": [],
+  "new": [
+   "REG-KR-0920"
+  ],
   "removed": []
  },
  "counts": {
   "candidates_awaiting_review": 15,
   "carried_over": 0,
   "changed": 2,
-  "collected": 1680,
-  "eligible": 1046,
+  "collected": 1681,
+  "eligible": 1047,
   "excluded": 634,
   "foreign": 750,
   "hero_candidates_awaiting_review": 213,
-  "kr": 296,
-  "kr_with_region": 296,
+  "kr": 297,
+  "kr_with_region": 297,
   "merged": 1,
-  "new": 0,
-  "observations": 1748,
-  "observations_kept": 1734,
-  "projects_built": 1680,
-  "published": 1046,
+  "new": 1,
+  "observations": 1749,
+  "observations_kept": 1735,
+  "projects_built": 1681,
+  "published": 1047,
   "removed": 0,
   "stale": 0,
   "with_hero": 10,
-  "with_images": 402
+  "with_images": 404
  },
  "decisions": [
   {
@@ -6656,16 +6658,17 @@
  ],
  "http": {
   "api.openverse.org": {
-   "bytes": 193,
-   "cached": 692,
+   "bytes": 125705,
+   "cached": 363,
    "errors": 1,
-   "last_error": "HTTP 429",
-   "ms": 451,
+   "last_error": "HTTP 403",
+   "ms": 39916,
    "not_modified": 0,
-   "ok": 0,
-   "requests": 1,
+   "ok": 10,
+   "requests": 11,
    "statuses": {
-    "429": 1
+    "200": 10,
+    "403": 1
    }
   },
   "ar.wikipedia.org": {
@@ -6680,16 +6683,16 @@
    "statuses": {}
   },
   "commons.wikimedia.org": {
-   "bytes": 273728,
-   "cached": 823,
+   "bytes": 151018,
+   "cached": 834,
    "errors": 0,
    "last_error": null,
-   "ms": 93634,
+   "ms": 43949,
    "not_modified": 0,
-   "ok": 97,
-   "requests": 97,
+   "ok": 47,
+   "requests": 47,
    "statuses": {
-    "200": 97
+    "200": 47
    }
   },
   "de.wikipedia.org": {
@@ -6704,16 +6707,16 @@
    "statuses": {}
   },
   "en.wikipedia.org": {
-   "bytes": 1049,
+   "bytes": 155,
    "cached": 4,
    "errors": 0,
    "last_error": null,
-   "ms": 415,
+   "ms": 223,
    "not_modified": 0,
-   "ok": 2,
-   "requests": 2,
+   "ok": 1,
+   "requests": 1,
    "statuses": {
-    "200": 2
+    "200": 1
    }
   },
   "es.wikipedia.org": {
@@ -6761,24 +6764,24 @@
    "statuses": {}
   },
   "ko.wikipedia.org": {
-   "bytes": 3558,
-   "cached": 22,
+   "bytes": 1610,
+   "cached": 23,
    "errors": 0,
    "last_error": null,
-   "ms": 2103,
+   "ms": 1119,
    "not_modified": 0,
-   "ok": 3,
-   "requests": 3,
+   "ok": 2,
+   "requests": 2,
    "statuses": {
-    "200": 3
+    "200": 2
    }
   },
   "live.staticflickr.com": {
-   "bytes": 22445228,
+   "bytes": 22125826,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 1698,
+   "ms": 4119,
    "not_modified": 0,
    "ok": 122,
    "requests": 122,
@@ -6802,7 +6805,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 711,
+   "ms": 661,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6815,7 +6818,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 523,
+   "ms": 829,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6846,16 +6849,16 @@
    "statuses": {}
   },
   "query.wikidata.org": {
-   "bytes": 44204,
-   "cached": 109,
+   "bytes": 1859,
+   "cached": 124,
    "errors": 0,
    "last_error": null,
-   "ms": 127013,
+   "ms": 4440,
    "not_modified": 0,
-   "ok": 23,
-   "requests": 23,
+   "ok": 6,
+   "requests": 6,
    "statuses": {
-    "200": 23
+    "200": 6
    }
   },
   "remona8787.github.io": {
@@ -6863,7 +6866,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 827,
+   "ms": 913,
    "not_modified": 0,
    "ok": 4,
    "requests": 4,
@@ -6872,24 +6875,22 @@
    }
   },
   "ru.wikipedia.org": {
-   "bytes": 732,
+   "bytes": 0,
    "cached": 1,
    "errors": 0,
    "last_error": null,
-   "ms": 243,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
-   "statuses": {
-    "200": 1
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   },
   "thumb.wikimedia.org": {
    "bytes": 12713700,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 69188,
+   "ms": 51963,
    "not_modified": 0,
    "ok": 411,
    "requests": 411,
@@ -6898,11 +6899,11 @@
    }
   },
   "tr.wikipedia.org": {
-   "bytes": 2566,
+   "bytes": 1565,
    "cached": 3,
    "errors": 0,
    "last_error": null,
-   "ms": 255,
+   "ms": 406,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6915,7 +6916,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 751,
+   "ms": 1186,
    "not_modified": 0,
    "ok": 3,
    "requests": 3,
@@ -6924,89 +6925,87 @@
    }
   },
   "www.wikidata.org": {
-   "bytes": 1872880,
-   "cached": 18,
+   "bytes": 837959,
+   "cached": 20,
    "errors": 0,
    "last_error": null,
-   "ms": 15274,
+   "ms": 9167,
    "not_modified": 0,
-   "ok": 14,
-   "requests": 14,
+   "ok": 7,
+   "requests": 10,
    "statuses": {
-    "200": 14
+    "200": 10
    }
   },
   "zh.wikipedia.org": {
-   "bytes": 73,
-   "cached": 2,
+   "bytes": 0,
+   "cached": 3,
    "errors": 0,
    "last_error": null,
-   "ms": 251,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
-   "statuses": {
-    "200": 1
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   }
  },
  "image_audit": {
   "cards": {
    "all": {
-    "projects": 1046,
-    "rate_pct": 38.3,
-    "with_valid_card": 401
+    "projects": 1047,
+    "rate_pct": 38.5,
+    "with_valid_card": 403
    },
    "korea": {
-    "projects": 296,
+    "projects": 297,
     "rate_pct": 11.8,
     "with_valid_card": 35
    },
    "world": {
     "projects": 750,
-    "rate_pct": 48.8,
-    "with_valid_card": 366
+    "rate_pct": 49.1,
+    "with_valid_card": 368
    }
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 14,
-  "images": 2890,
+  "images": 2892,
   "low_res_rejected": 96,
-  "mislinked_rejected": 75,
+  "mislinked_rejected": 78,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
-  "person_rejected": 729,
+  "newly_added_valid": 2,
+  "person_rejected": 751,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2892,
+  "previous_images": 2890,
   "rechecked_kept": 0,
-  "relevance_verified": 2890,
-  "removed_total": 2
+  "relevance_verified": 2892,
+  "removed_total": 0
  },
  "image_inventory": {
   "all": {
    "by_category": {
-    "1_no_candidate": 313,
+    "1_no_candidate": 312,
     "2_identity_unverified": 6,
     "3_rights_review": 4,
     "4_quality_below": 8,
-    "5_b_usable": 43,
+    "5_b_usable": 45,
     "6_context_only": 31,
-    "7_permission_needed": 63,
-    "8_access_needed": 259,
+    "7_permission_needed": 62,
+    "8_access_needed": 260,
     "rep_a": 319
    },
    "by_next_action": {
-    "add_tourapi_key": 259,
+    "add_tourapi_key": 260,
     "approve_review": 2,
-    "request_permission": 74,
-    "search_commons": 349
+    "request_permission": 73,
+    "search_commons": 348
    },
    "by_reason": {
-    "api_key_missing": 259,
+    "api_key_missing": 260,
     "context_only": 31,
     "identity_unclear": 4,
-    "no_candidate": 299,
+    "no_candidate": 297,
     "no_source_link": 77,
     "pending_review": 2,
     "resolution_low": 8,
@@ -7014,27 +7013,30 @@
    },
    "by_status": {
     "context_only": 37,
-    "none": 644,
+    "none": 643,
     "other_only": 3,
-    "representative": 362
+    "representative": 364
    },
    "identity_review": 2,
    "images": {
     "A": 2045,
-    "B": 304,
+    "B": 306,
     "C": 541
    },
-   "permission_targets": 74,
-   "projects": 1046,
-   "rate_pct": 34.6,
+   "permission_targets": 73,
+   "projects": 1047,
+   "rate_pct": 34.8,
    "rep_grade_a": 319,
-   "rep_grade_b": 43,
-   "representative": 362,
+   "rep_grade_b": 45,
+   "representative": 364,
    "rights_review": 16,
-   "without_images": 644
+   "without_images": 643
   },
   "changes": {
-   "gained": [],
+   "gained": [
+    "Q127586928",
+    "Q6731738"
+   ],
    "image_decision_files": [
     "2026-10-25T14-30-000-block_image.json",
     "2026-10-25T14-30-001-block_image.json",
@@ -7514,15 +7516,12 @@
     "2026-12-26T16-11-1-approve-seoul-hwarangdae.json"
    ],
    "image_decisions_applied": 476,
-   "lost": [
-    "Q127586928",
-    "Q6731738"
-   ],
-   "net": -2,
+   "lost": [],
+   "net": 2,
    "new_image_approvals": 0,
    "new_image_decisions": 0,
-   "previous_at": "2026-12-27T17:48:21.848Z",
-   "previous_representative": 364
+   "previous_at": "2026-12-27T22:20:31.164Z",
+   "previous_representative": 362
   },
   "definition": "representative = a project with at least one photo of grade A or B (rights, identity and quality per art-photo-policy.js); rate = representative / published projects; grade C context photos never count",
   "korea": {
@@ -7531,24 +7530,24 @@
     "4_quality_below": 2,
     "5_b_usable": 14,
     "6_context_only": 5,
-    "8_access_needed": 259,
+    "8_access_needed": 260,
     "rep_a": 15
    },
    "by_next_action": {
-    "add_tourapi_key": 259,
+    "add_tourapi_key": 260,
     "approve_review": 1,
     "request_permission": 4,
     "search_commons": 3
    },
    "by_reason": {
-    "api_key_missing": 259,
+    "api_key_missing": 260,
     "context_only": 5,
     "pending_review": 1,
     "resolution_low": 2
    },
    "by_status": {
     "context_only": 6,
-    "none": 260,
+    "none": 261,
     "other_only": 1,
     "representative": 29
    },
@@ -7559,35 +7558,35 @@
     "C": 113
    },
    "permission_targets": 4,
-   "projects": 296,
+   "projects": 297,
    "rate_pct": 9.8,
    "rep_grade_a": 15,
    "rep_grade_b": 14,
    "representative": 29,
    "rights_review": 2,
-   "without_images": 260
+   "without_images": 261
   },
   "tourapi_key": false,
   "world": {
    "by_category": {
-    "1_no_candidate": 313,
+    "1_no_candidate": 312,
     "2_identity_unverified": 5,
     "3_rights_review": 4,
     "4_quality_below": 6,
-    "5_b_usable": 29,
+    "5_b_usable": 31,
     "6_context_only": 26,
-    "7_permission_needed": 63,
+    "7_permission_needed": 62,
     "rep_a": 304
    },
    "by_next_action": {
     "approve_review": 1,
-    "request_permission": 70,
-    "search_commons": 346
+    "request_permission": 69,
+    "search_commons": 345
    },
    "by_reason": {
     "context_only": 26,
     "identity_unclear": 4,
-    "no_candidate": 299,
+    "no_candidate": 297,
     "no_source_link": 77,
     "pending_review": 1,
     "resolution_low": 6,
@@ -7595,33 +7594,33 @@
    },
    "by_status": {
     "context_only": 31,
-    "none": 384,
+    "none": 382,
     "other_only": 2,
-    "representative": 333
+    "representative": 335
    },
    "identity_review": 1,
    "images": {
     "A": 1986,
-    "B": 286,
+    "B": 288,
     "C": 428
    },
-   "permission_targets": 70,
+   "permission_targets": 69,
    "projects": 750,
-   "rate_pct": 44.4,
+   "rate_pct": 44.7,
    "rep_grade_a": 304,
-   "rep_grade_b": 29,
-   "representative": 333,
+   "rep_grade_b": 31,
+   "representative": 335,
    "rights_review": 14,
-   "without_images": 384
+   "without_images": 382
   }
  },
  "images": {
   "awaiting_review": 0,
-  "below_threshold": 18,
+  "below_threshold": 20,
   "by_provider": {
    "commons": 2863,
    "editor": 19,
-   "openverse": 8
+   "openverse": 10
   },
   "candidates": 7571,
   "contact_sheets": [
@@ -7659,10 +7658,10 @@
    "review-openverse-03.jpg"
   ],
   "depicts_errors": 0,
-  "depicts_searches": 11,
+  "depicts_searches": 9,
   "duplicates": 14,
   "hero": 4,
-  "identity_rejected": 4320,
+  "identity_rejected": 4537,
   "institution_context": 103,
   "kept_demoted_context": 0,
   "kept_dropped_irrelevant": 0,
@@ -7671,33 +7670,38 @@
   "kept_previous": 0,
   "measure_errors": 0,
   "measured": 0,
-  "none": 644,
-  "openverse_rate_limit": {},
-  "pageimage_projects": 7,
+  "none": 643,
+  "openverse_rate_limit": {
+   "x-ratelimit-available-anon_burst": 90,
+   "x-ratelimit-available-anon_search": 0,
+   "x-ratelimit-available-anon_sustained": 990
+  },
+  "pageimage_projects": 8,
   "pageimage_requests": 7,
   "portraits": 3,
-  "processed": 1046,
+  "preserved_approved": 0,
+  "processed": 1047,
   "provider_errors": {
-   "openverse": 2
+   "openverse": 1
   },
   "provider_new_requests": {
-   "openverse": 120
+   "openverse": 11
   },
   "provider_rejected": {
    "editor:rights": 1,
-   "openverse:identity_unproven": 4320,
-   "openverse:interior_unrelated_to_work": 31,
+   "openverse:identity_unproven": 4537,
+   "openverse:interior_unrelated_to_work": 37,
    "openverse:name": 49,
    "openverse:rights": 37,
-   "openverse:subject": 673
+   "openverse:subject": 699
   },
   "provider_requests": {
-   "openverse": 812
+   "openverse": 374
   },
   "provider_stale": {
-   "openverse": 118
+   "openverse": 136
   },
-  "provider_unverified": 476,
+  "provider_unverified": 516,
   "quality_fetched": 0,
   "quality_measured": 0,
   "rejected": {
@@ -7712,7 +7716,7 @@
    "too_small": 76
   },
   "review_tiles": 120,
-  "review_waiting": 157,
+  "review_waiting": 178,
   "thumbnails_fetched": 0
  },
  "invalid_records": [],
@@ -7782,24 +7786,24 @@
  "registry": {
   "attached": 21,
   "by_confidence": {
-   "A": 331,
+   "A": 332,
    "B": 23,
    "C": 1
   },
   "events": {
    "cancelled": 0,
-   "editions": 134,
-   "ended": 95,
+   "editions": 135,
+   "ended": 96,
    "ongoing": 17,
    "postponed": 0,
-   "series": 109,
+   "series": 110,
    "unconfirmed": 13,
    "upcoming": 9
   },
   "files": [
    {
     "file": "korea.json",
-    "records": 251
+    "records": 252
    },
    {
     "file": "sites-migration.json",
@@ -7811,8 +7815,8 @@
    }
   ],
   "problems": [],
-  "published": 332,
-  "records": 355,
+  "published": 333,
+  "records": 356,
   "review_queue": [
    {
     "id": "REG-KR-0048",
@@ -7827,14 +7831,14 @@
  },
  "run": {
   "budget_minutes": 35,
-  "build_id": "20261227T222031Z-7c75ebe3",
+  "build_id": "20261227T234344Z-a8d693d6",
   "drop_guard": null,
-  "duration_ms": 586168,
-  "finished_at": "2026-12-27T22:30:17.332Z",
-  "number": 334,
+  "duration_ms": 464076,
+  "finished_at": "2026-12-27T23:51:28.758Z",
+  "number": 335,
   "publish": "published",
-  "started_at": "2026-12-27T22:20:31.164Z",
-  "status": "partial",
+  "started_at": "2026-12-27T23:43:44.682Z",
+  "status": "ok",
   "user_agent": "LightArchitectureArchive/0.18 (+https://remona8787.github.io/; remona56@hanmail.net)",
   "validation_errors": []
  },
@@ -7842,35 +7846,35 @@
  "sources": {
   "commons": {
    "consecutive_failures": 0,
-   "duration_ms": 32373,
+   "duration_ms": 3977,
    "errors": [],
    "items": 392,
    "korea_items": 4,
-   "last_success": "2026-12-27T22:20:31.164Z",
+   "last_success": "2026-12-27T23:43:44.682Z",
    "status": "ok",
    "warnings": []
   },
   "curated": {
    "consecutive_failures": 0,
    "errors": [],
-   "items": 382,
-   "last_success": "2026-12-27T22:20:31.164Z",
+   "items": 383,
+   "last_success": "2026-12-27T23:43:44.682Z",
    "status": "ok"
   },
   "enrich": {
    "consecutive_failures": 0,
-   "duration_ms": 13834,
+   "duration_ms": 96411,
    "errors": [],
    "items": 1119,
-   "last_success": "2026-12-27T22:20:31.164Z",
+   "last_success": "2026-12-27T23:43:44.682Z",
    "status": "ok"
   },
   "links": {
    "consecutive_failures": 0,
    "errors": [],
-   "from_cache": 701,
-   "items": 36,
-   "last_success": "2026-12-27T22:20:31.164Z",
+   "from_cache": 721,
+   "items": 17,
+   "last_success": "2026-12-27T23:43:44.682Z",
    "status": "ok",
    "unchecked": 0
   },
@@ -7878,12 +7882,12 @@
    "consecutive_failures": 0,
    "errors": [],
    "items": 1,
-   "last_success": "2026-12-27T22:20:31.164Z",
+   "last_success": "2026-12-27T23:43:44.682Z",
    "status": "ok"
   },
   "seoul_events": {
    "consecutive_failures": 0,
-   "duration_ms": 712,
+   "duration_ms": 662,
    "errors": [],
    "items": 0,
    "last_success": null,
@@ -7901,19 +7905,11 @@
    "status": "skipped"
   },
   "web": {
-   "consecutive_failures": 3,
-   "duration_ms": 56708,
-   "errors": [
-    {
-     "http_status": 429,
-     "message": "HTTP 429",
-     "rule": "gdelt:GDELT pt · media facade",
-     "stage": "web_fetch",
-     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Aportuguese&mode=ArtList&format=json&maxrecords=250&timespan=54h&sort=DateDesc"
-    }
-   ],
-   "items": 0,
-   "last_success": "2026-12-26T06:44:18.525Z",
+   "consecutive_failures": 0,
+   "duration_ms": 53488,
+   "errors": [],
+   "items": 8,
+   "last_success": "2026-12-27T23:43:44.682Z",
    "rules": [
     {
      "dropped": {
@@ -7921,14 +7917,14 @@
       "invalid": 0,
       "prefilter": 0
      },
-     "errors": 1,
+     "errors": 0,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT pt · media facade",
+     "key": "gdelt:GDELT zh · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
-     "status": "error"
+     "status": "success"
     },
     {
      "dropped": {
@@ -7939,47 +7935,101 @@
      "errors": 0,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT ru · media facade",
+     "key": "gdelt:GDELT tr · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
      "status": "success"
     },
     {
+     "dropped": {
+      "duplicate_url": 0,
+      "invalid": 0,
+      "prefilter": 50
+     },
+     "errors": 0,
+     "fetched": 50,
+     "kept": 0,
      "key": "rss:Dezeen",
-     "next_run_at": "2026-12-27T23:49:37.933Z",
-     "reason": "not_due",
-     "status": "skipped"
+     "kind": "rss",
+     "not_modified": false,
+     "reason": null,
+     "status": "success"
     },
     {
+     "dropped": {
+      "duplicate_url": 0,
+      "invalid": 0,
+      "prefilter": 9
+     },
+     "errors": 0,
+     "fetched": 10,
+     "kept": 1,
      "key": "rss:designboom",
-     "next_run_at": "2026-12-27T23:49:38.781Z",
-     "reason": "not_due",
-     "status": "skipped"
+     "kind": "rss",
+     "not_modified": false,
+     "reason": null,
+     "status": "success"
     },
     {
+     "dropped": {
+      "duplicate_url": 0,
+      "invalid": 0,
+      "prefilter": 24
+     },
+     "errors": 0,
+     "fetched": 24,
+     "kept": 0,
      "key": "rss:ArchDaily",
-     "next_run_at": "2026-12-27T23:49:38.951Z",
-     "reason": "not_due",
-     "status": "skipped"
+     "kind": "rss",
+     "not_modified": false,
+     "reason": null,
+     "status": "success"
     },
     {
+     "dropped": {
+      "duplicate_url": 0,
+      "invalid": 0,
+      "prefilter": 30
+     },
+     "errors": 0,
+     "fetched": 30,
+     "kept": 0,
      "key": "rss:Archinect",
-     "next_run_at": "2026-12-27T23:49:39.122Z",
-     "reason": "not_due",
-     "status": "skipped"
+     "kind": "rss",
+     "not_modified": false,
+     "reason": null,
+     "status": "success"
     },
     {
+     "dropped": {
+      "duplicate_url": 0,
+      "invalid": 0,
+      "prefilter": 1
+     },
+     "errors": 0,
+     "fetched": 1,
+     "kept": 0,
      "key": "rss:Creative Applications Network",
-     "next_run_at": "2026-12-27T23:49:39.393Z",
-     "reason": "not_due",
-     "status": "skipped"
+     "kind": "rss",
+     "not_modified": false,
+     "reason": null,
+     "status": "success"
     },
     {
+     "dropped": {
+      "duplicate_url": 0,
+      "invalid": 0,
+      "prefilter": 3
+     },
+     "errors": 0,
+     "fetched": 10,
+     "kept": 7,
      "key": "rss:Media Architecture Institute",
-     "next_run_at": "2026-12-27T23:49:40.301Z",
-     "reason": "not_due",
-     "status": "skipped"
+     "kind": "rss",
+     "not_modified": false,
+     "reason": null,
+     "status": "success"
     },
     {
      "key": "rss:Designboom Korea",
@@ -8038,70 +8088,70 @@
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT tr · media facade",
+     "key": "gdelt:GDELT pt · media facade",
      "reason": "rotation",
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT zh · media facade",
+     "key": "gdelt:GDELT ru · media facade",
      "reason": "rotation",
      "status": "skipped"
     }
    ],
-   "status": "partial"
+   "status": "ok"
   },
   "wikidata": {
    "consecutive_failures": 0,
-   "duration_ms": 128551,
+   "duration_ms": 7367,
    "errors": [],
    "items": 947,
    "korea_items": 0,
    "korea_search_items": 12,
-   "last_success": "2026-12-27T22:20:31.164Z",
+   "last_success": "2026-12-27T23:43:44.682Z",
    "stale_classes": [],
    "status": "ok"
   },
   "wikipedia": {
    "consecutive_failures": 0,
-   "duration_ms": 5375,
+   "duration_ms": 5026,
    "errors": [],
    "items": 288,
    "korea_items": 91,
-   "last_success": "2026-12-27T22:20:31.164Z",
+   "last_success": "2026-12-27T23:43:44.682Z",
    "status": "ok"
   }
  },
  "stages": {
   "contact_sheets": {
-   "duration_ms": 166027,
+   "duration_ms": 161568,
    "status": "ok"
   },
   "enrich": {
-   "duration_ms": 13834,
+   "duration_ms": 96412,
    "status": "ok"
   },
   "images": {
-   "duration_ms": 67221,
+   "duration_ms": 86354,
    "status": "ok"
   },
   "links": {
-   "duration_ms": 207228,
+   "duration_ms": 62403,
    "status": "ok"
   },
   "overpass": {
-   "duration_ms": 527,
+   "duration_ms": 833,
    "status": "ok"
   },
   "places": {
-   "duration_ms": 864,
+   "duration_ms": 954,
    "status": "ok"
   },
   "resolve": {
-   "duration_ms": 119,
+   "duration_ms": 159,
    "status": "ok"
   },
   "sources": {
-   "duration_ms": 128552,
+   "duration_ms": 53493,
    "status": "ok"
   }
  },
