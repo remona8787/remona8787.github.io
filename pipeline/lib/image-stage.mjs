@@ -57,7 +57,7 @@ export async function imageStage(ctx) {
   const waitingTiles = [], reviewTiles = []
   // Images of the previous dataset dropped by the recheck of kept images: {project, id, title, reason} (lib/image-audit.mjs).
   const keptDrops = []
-  const stats = { processed: 0, kept_previous: 0, none: 0, candidates: 0, rejected: {}, measured: 0, measure_errors: 0, quality_measured: 0, duplicates: 0, by_provider: {}, provider_requests: {}, provider_errors: {}, provider_stale: {}, provider_rejected: {}, identity_rejected: 0, portraits: 0, depicts_errors: 0, provider_unverified: 0, kept_dropped_unverified: 0, institution_context: 0, kept_dropped_irrelevant: 0, kept_dropped_person: 0, kept_demoted_context: 0, below_threshold: 0, awaiting_review: 0 }
+  const stats = { processed: 0, kept_previous: 0, preserved_approved: 0, none: 0, candidates: 0, rejected: {}, measured: 0, measure_errors: 0, quality_measured: 0, duplicates: 0, by_provider: {}, provider_requests: {}, provider_errors: {}, provider_stale: {}, provider_rejected: {}, identity_rejected: 0, portraits: 0, depicts_errors: 0, provider_unverified: 0, kept_dropped_unverified: 0, institution_context: 0, kept_dropped_irrelevant: 0, kept_dropped_person: 0, kept_demoted_context: 0, below_threshold: 0, awaiting_review: 0 }
   const count = (o, k, n = 1) => { o[k] = (o[k] || 0) + n }
   let thumbsFetched = 0, depictsAsked = 0, qualityFetched = 0
   const used = {}
@@ -327,6 +327,28 @@ export async function imageStage(ctx) {
     const choice = chooseImages(p, usable, { heroAllow, blocked: new Set(), galleryMax: IC.gallery_max ?? 12, th: IC })
     stats.duplicates += choice.duplicates.length
     const images = choice.ordered.map(({ s, role }) => imageObject(s, role, { project: p, checkedAt: s.q?.at || today, th: IC }))
+    // v2.0.1 preservation contract: a successful but empty/partial provider observation must not erase an image
+    // that an editor already approved. Preserve only approved previous images that were not observed at all this run.
+    // If the same file was observed, the current rights/identity result wins (including a new failure); explicit
+    // block_image decisions always win. This keeps approve_image evidence durable across Openverse cache expiry/429.
+    const old = prev.records.get(p.id) || (p.merged_ids || []).map((id) => prev.records.get(id)).find(Boolean)
+    const observed = new Set()
+    for (const c of commons || []) observed.add(c.file)
+    for (const r of providerReview) for (const v of [r.id, r.source_id]) if (v) observed.add(v)
+    for (const c of providers || []) for (const v of [c.source_id, c.page, c.src, stableImageId(c.provider, c.source_id)]) if (v) observed.add(v)
+    const already = new Set(images.flatMap((i) => [i.id, i.page, i.src, commonsFileOfPage(i.page)].filter(Boolean)))
+    for (const raw of old?.images || []) {
+      const prior = upgradeImage(raw, p.id)
+      const file = commonsFileOfPage(prior.page)
+      const seen = [prior.id, prior.page, prior.src, file].filter(Boolean).some((v) => observed.has(v))
+      const blocked = [prior.id, prior.page, prior.src, file].filter(Boolean).some((v) => imageBlocked(ed, p.id, v))
+      const duplicate = [prior.id, prior.page, prior.src, file].filter(Boolean).some((v) => already.has(v))
+      if (prior.approved !== true || seen || blocked || duplicate) continue
+      const kept = editKept(p, prior, file)
+      images.push(kept)
+      for (const v of [kept.id, kept.page, kept.src, commonsFileOfPage(kept.page)].filter(Boolean)) already.add(v)
+      stats.preserved_approved++
+    }
     // Creators' portraits: for the creator section of the record (lib/output.mjs), never in images[].
     const portraits = choice.portraits.slice(0, 4).map((s) => ({ ...imageObject(s, 'context', { project: p, checkedAt: s.q?.at || today, th: IC }), creator: s.a.portrait }))
     stats.portraits += portraits.length
