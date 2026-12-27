@@ -4,12 +4,12 @@
   "count": 0,
   "examples": []
  },
- "at": "2026-12-27T17:48:21.848Z",
+ "at": "2026-12-27T22:20:31.164Z",
  "cards": {
   "all": {
    "projects": 1046,
-   "rate_pct": 38.5,
-   "with_valid_card": 403
+   "rate_pct": 38.3,
+   "with_valid_card": 401
   },
   "by_kr_region": {
    "busan_ulsan_gyeongnam": {
@@ -60,8 +60,8 @@
   },
   "world": {
    "projects": 750,
-   "rate_pct": 49.1,
-   "with_valid_card": 368
+   "rate_pct": 48.8,
+   "with_valid_card": 366
   }
  },
  "projects": [
@@ -7528,17 +7528,17 @@
    "valid_card": false
   },
   {
-   "card_kind": "project_installation",
-   "card_tier": 3,
-   "card_title": "Münster - Babak Saed - OBEYNOBODY",
+   "card_kind": null,
+   "card_tier": null,
+   "card_title": null,
    "id": "Q127586928",
-   "images": 1,
+   "images": 0,
    "kr": false,
    "kr_region": null,
    "name": "아무에게도 복종하지 말라",
    "previous_images": 1,
    "status": "scored",
-   "valid_card": true
+   "valid_card": false
   },
   {
    "card_kind": null,
@@ -11883,17 +11883,17 @@
    "valid_card": true
   },
   {
-   "card_kind": "project_media",
-   "card_tier": 3,
-   "card_title": "Magnificent Mile Lights Festival",
+   "card_kind": null,
+   "card_tier": null,
+   "card_title": null,
    "id": "Q6731738",
-   "images": 1,
+   "images": 0,
    "kr": false,
    "kr_region": null,
    "name": "매그니피슨트 마일 빛 축제",
    "previous_images": 1,
    "status": "scored",
-   "valid_card": true
+   "valid_card": false
   },
   {
    "card_kind": "project_media",
@@ -13665,10 +13665,10 @@
   }
  ],
  "rejected": {
-  "identity": 4280,
+  "identity": 4064,
   "low_res": 96,
-  "mislinked": 77,
-  "person": 747,
+  "mislinked": 75,
+  "person": 729,
   "rights": 78
  },
  "rejected_examples": {
@@ -15172,15 +15172,30 @@
    }
   ]
  },
- "removed": {},
- "removed_examples": {},
+ "removed": {
+  "not_a_candidate_this_run": 2
+ },
+ "removed_examples": {
+  "not_a_candidate_this_run": [
+   {
+    "id": "img-6361db84d79b",
+    "project": "Q127586928",
+    "title": "Münster - Babak Saed - OBEYNOBODY"
+   },
+   {
+    "id": "img-077b19df864d",
+    "project": "Q6731738",
+    "title": "Magnificent Mile Lights Festival"
+   }
+  ]
+ },
  "schema": 1,
  "summary": {
   "cards": {
    "all": {
     "projects": 1046,
-    "rate_pct": 38.5,
-    "with_valid_card": 403
+    "rate_pct": 38.3,
+    "with_valid_card": 401
    },
    "korea": {
     "projects": 296,
@@ -15189,40 +15204,40 @@
    },
    "world": {
     "projects": 750,
-    "rate_pct": 49.1,
-    "with_valid_card": 368
+    "rate_pct": 48.8,
+    "with_valid_card": 366
    }
   },
   "duplicates_removed": 0,
   "duplicates_this_run": 14,
-  "images": 2892,
+  "images": 2890,
   "low_res_rejected": 96,
-  "mislinked_rejected": 77,
+  "mislinked_rejected": 75,
   "mislinked_removed": 0,
   "newly_added_valid": 0,
-  "person_rejected": 747,
+  "person_rejected": 729,
   "person_removed": 0,
   "portraits": 3,
   "previous_images": 2892,
   "rechecked_kept": 0,
-  "relevance_verified": 2892,
-  "removed_total": 0
+  "relevance_verified": 2890,
+  "removed_total": 2
  },
  "totals": {
   "by_kind": {
    "architecture_context": 461,
    "event_documentation": 14,
-   "project_installation": 59,
-   "project_media": 2352,
+   "project_installation": 58,
+   "project_media": 2351,
    "technical_documentation": 6
   },
   "by_provider": {
    "commons": 2863,
    "editor": 19,
-   "openverse": 10
+   "openverse": 8
   },
   "by_role": {
-   "card": 212,
+   "card": 210,
    "context": 424,
    "featured": 200,
    "gallery": 2046,
@@ -15231,11 +15246,11 @@
   "by_tier": {
    "1": 61,
    "2": 429,
-   "3": 1892,
+   "3": 1890,
    "4": 47,
    "5": 463
   },
-  "images": 2892,
+  "images": 2890,
   "portraits": 3
  }
 }
