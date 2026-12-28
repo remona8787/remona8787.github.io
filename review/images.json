@@ -1,6 +1,6 @@
 {
  "about": "Per project: every image candidate (Commons and the other providers) with rights, identity, keyword evidence, visual and quality measurements, tier, approval, the hero and featured decisions and the near-duplicates removed.",
- "at": "2026-12-28T18:14:59.267Z",
+ "at": "2026-12-28T22:32:01.216Z",
  "projects": [
   {
    "candidates": [],
@@ -149133,6 +149133,54 @@
       "method": "commons_category_or_item",
       "ok": true
      },
+     "key": "2026-12-27-Liebe deine Stadt-068906.jpg",
+     "kind": "project_media",
+     "media": 40,
+     "media_terms": [],
+     "night": 0,
+     "night_terms": [],
+     "ok": true,
+     "provider": "commons",
+     "quality": {
+      "blockiness": 5,
+      "decoded": {
+       "bytes": 124493,
+       "format": "jpeg",
+       "height": 540,
+       "width": 960
+      },
+      "laplacian_var": 6079.9,
+      "measured_width": 960,
+      "phash": "efffb2f1690313c1",
+      "sharpness": 100
+     },
+     "reasons": [],
+     "size_mismatch": null,
+     "source": "category",
+     "tier": 3,
+     "title": "2026 12 27 Liebe deine Stadt 068906 · German: Liebe deine Stadt Liebe deine Stadt title QS:P1476,de:\"Liebe deine Stadt \" label QS:Lde,\"Liebe deine Stadt \" label",
+     "visual": {
+      "bright_share": 0.1809,
+      "colourfulness": 53.75,
+      "dark_share": 0.0487,
+      "height": 180,
+      "mean_luminance": 0.5723,
+      "saturated_bright": 0.0363,
+      "visual": 0,
+      "width": 320
+     },
+     "width": 5727
+    },
+    {
+     "approved": null,
+     "evidence": [
+      "own_category_of_light_work"
+     ],
+     "home_ok": false,
+     "identity": {
+      "method": "commons_category_or_item",
+      "ok": true
+     },
      "key": "Büro- und Geschäftshaus Schildergasse 74-76, Köln - Ansicht von Norden, Nord-Süd-Fahrt-3833.jpg",
      "kind": "project_media",
      "media": 40,
@@ -149238,19 +149286,7 @@
      "night_terms": [],
      "ok": true,
      "provider": "commons",
-     "quality": {
-      "blockiness": 12,
-      "decoded": {
-       "bytes": 181446,
-       "format": "jpeg",
-       "height": 1253,
-       "width": 960
-      },
-      "laplacian_var": 1603.6,
-      "measured_width": 960,
-      "phash": "cf0c0c3c7b634202",
-      "sharpness": 100
-     },
+     "quality": null,
      "reasons": [],
      "size_mismatch": null,
      "source": "category",
@@ -149269,11 +149305,20 @@
      "width": 2983
     }
    ],
-   "card": "Büro- und Geschäftshaus Schildergasse 74-76, Köln - Ansicht von Norden, Nord-Süd-Fahrt-3833.jpg",
+   "card": "2026-12-27-Liebe deine Stadt-068906.jpg",
    "country_iso2": "DE",
    "duplicates": [],
    "featured": null,
    "featured_decisions": [
+    {
+     "awaiting_review": false,
+     "featured_candidate": false,
+     "key": "2026-12-27-Liebe deine Stadt-068906.jpg",
+     "provider": "commons",
+     "reasons": [
+      "not_home_ok"
+     ]
+    },
     {
      "awaiting_review": false,
      "featured_candidate": false,
@@ -149298,7 +149343,8 @@
      "key": "Liebe deine Stadt-Oper-Köln-3828.jpg",
      "provider": "commons",
      "reasons": [
-      "not_home_ok"
+      "not_home_ok",
+      "quality_not_measured"
      ]
     }
    ],
