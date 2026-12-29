@@ -1,18 +1,12 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2026-12-29T04:42:22.654Z",
+ "at": "2026-12-29T10:52:47.161Z",
  "log": [
   {
    "key": "ilmin museum outdoor media display",
    "message": "HTTP 403",
    "provider": "openverse",
    "status": "error"
-  },
-  {
-   "key": "밀락루체페스타",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
   },
   {
    "key": "winter illumination at dadaepo sunset fountain of dreams",
@@ -34,6 +28,12 @@
   },
   {
    "key": "matrubhumi",
+   "message": "Openverse rate limit reached: last answer used",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
+   "key": "manar abu dhabi",
    "message": "Openverse rate limit reached: last answer used",
    "provider": "openverse",
    "status": "stale"
@@ -76,6 +76,18 @@
   },
   {
    "key": "medellin christmas lights",
+   "message": "Openverse rate limit reached: last answer used",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
+   "key": "copenhagen light festival",
+   "message": "Openverse rate limit reached: last answer used",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
+   "key": "wellington lux light festival",
    "message": "Openverse rate limit reached: last answer used",
    "provider": "openverse",
    "status": "stale"
@@ -1164,17 +1176,17 @@
   },
   "rejected": {
    "editor:rights": 1,
-   "openverse:identity_unproven": 4417,
+   "openverse:identity_unproven": 4537,
    "openverse:interior_unrelated_to_work": 37,
    "openverse:name": 49,
    "openverse:rights": 37,
-   "openverse:subject": 656
+   "openverse:subject": 699
   },
   "requests": {
-   "openverse": 360
+   "openverse": 362
   },
   "stale": {
-   "openverse": 190
+   "openverse": 192
   }
  }
 }
