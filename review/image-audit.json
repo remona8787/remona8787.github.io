@@ -1,16 +1,10 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 1,
-  "examples": [
-   {
-    "id": "img-d39c2da21728",
-    "project": "Q111305324",
-    "title": "2026-12-27-Liebe deine Stadt-068906"
-   }
-  ]
+  "count": 0,
+  "examples": []
  },
- "at": "2026-12-28T22:32:01.216Z",
+ "at": "2026-12-29T04:42:22.654Z",
  "cards": {
   "all": {
    "projects": 1047,
@@ -6125,7 +6119,7 @@
    "kr": false,
    "kr_region": null,
    "name": "네 도시를 사랑하라",
-   "previous_images": 4,
+   "previous_images": 5,
    "status": "scored",
    "valid_card": true
   },
@@ -8336,7 +8330,7 @@
    "kr_region": null,
    "name": "Water – Light",
    "previous_images": 0,
-   "status": "scored",
+   "status": "kept_previous",
    "valid_card": false
   },
   {
@@ -8349,7 +8343,7 @@
    "kr_region": null,
    "name": "Untitled (2 elements, Ingo Maurer)",
    "previous_images": 0,
-   "status": "scored",
+   "status": "kept_previous",
    "valid_card": false
   },
   {
@@ -8362,7 +8356,7 @@
    "kr_region": null,
    "name": "Possibility Plant",
    "previous_images": 0,
-   "status": "scored",
+   "status": "kept_previous",
    "valid_card": false
   },
   {
@@ -8375,7 +8369,7 @@
    "kr_region": null,
    "name": "Untitled (Hans van Bentem)",
    "previous_images": 0,
-   "status": "scored",
+   "status": "kept_previous",
    "valid_card": false
   },
   {
@@ -8414,7 +8408,7 @@
    "kr_region": null,
    "name": "Untitled (Tom Postma, Alexander Schabracq)",
    "previous_images": 0,
-   "status": "scored",
+   "status": "kept_previous",
    "valid_card": false
   },
   {
@@ -8427,7 +8421,7 @@
    "kr_region": null,
    "name": "Untitled (2 parts)",
    "previous_images": 0,
-   "status": "scored",
+   "status": "kept_previous",
    "valid_card": false
   },
   {
@@ -13684,10 +13678,10 @@
   }
  ],
  "rejected": {
-  "identity": 4301,
+  "identity": 4224,
   "low_res": 96,
   "mislinked": 78,
-  "person": 751,
+  "person": 708,
   "rights": 78
  },
  "rejected_examples": {
@@ -15223,11 +15217,11 @@
   "low_res_rejected": 96,
   "mislinked_rejected": 78,
   "mislinked_removed": 0,
-  "newly_added_valid": 1,
-  "person_rejected": 751,
+  "newly_added_valid": 0,
+  "person_rejected": 708,
   "person_removed": 0,
   "portraits": 3,
-  "previous_images": 2892,
+  "previous_images": 2893,
   "rechecked_kept": 0,
   "relevance_verified": 2893,
   "removed_total": 0
