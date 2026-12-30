@@ -1,23 +1,23 @@
 {
  "cache": {
-  "hits": 19323,
-  "misses": 3,
+  "hits": 19390,
+  "misses": 2,
   "sizes": {
    "commons-category": 289,
-   "commons-category-item": 1206,
+   "commons-category-item": 1202,
    "commons-depicts": 552,
    "commons-file-cats": 15,
-   "commons-file-depicts": 4208,
-   "commons-files": 3852,
-   "commons-geotags": 389,
+   "commons-file-depicts": 4204,
+   "commons-files": 3850,
+   "commons-geotags": 387,
    "commons-members": 797,
-   "commons-parents": 387,
+   "commons-parents": 386,
    "commons-search": 72,
    "entities": 1124,
    "entities-aux": 3436,
    "labels": 91,
    "links": 739,
-   "openverse": 840,
+   "openverse": 839,
    "overpass": 393,
    "quality": 1458,
    "sparql": 326,
@@ -28,8 +28,8 @@
    "wikidata-articles": 1,
    "wikidata-search": 20
   },
-  "stale": 584,
-  "writes": 643
+  "stale": 456,
+  "writes": 519
  },
  "changes": {
   "carried_over": [],
@@ -52,7 +52,7 @@
   "eligible": 1047,
   "excluded": 634,
   "foreign": 750,
-  "hero_candidates_awaiting_review": 212,
+  "hero_candidates_awaiting_review": 213,
   "kr": 297,
   "kr_with_region": 297,
   "merged": 1,
@@ -6560,32 +6560,7 @@
    "target": "REG-KR-0013"
   }
  ],
- "errors": [
-  {
-   "message": "cirrussearch-too-busy-error: Search is currently too busy. Please try again later.",
-   "projects": [
-    "Q131338378",
-    "Q131338379",
-    "Q131338380",
-    "Q131338381",
-    "Q131338382",
-    "Q131338384"
-   ],
-   "stage": "images"
-  },
-  {
-   "message": "cirrussearch-too-busy-error: Search is currently too busy. Please try again later.",
-   "projects": [
-    "Q3224819",
-    "Q5057595",
-    "Q135276616",
-    "Q100510647",
-    "Q101435284",
-    "Q101623588"
-   ],
-   "stage": "images"
-  }
- ],
+ "errors": [],
  "hero_list": [
   {
    "image": "049 Llum BCN, projecció a la façana de l'Ajuntament, pl. Sant Jaume.JPG",
@@ -6678,11 +6653,11 @@
  ],
  "http": {
   "api.openverse.org": {
-   "bytes": 62942,
-   "cached": 386,
+   "bytes": 24246,
+   "cached": 282,
    "errors": 1,
    "last_error": "HTTP 403",
-   "ms": 36043,
+   "ms": 40246,
    "not_modified": 0,
    "ok": 10,
    "requests": 11,
@@ -6692,37 +6667,35 @@
    }
   },
   "ar.wikipedia.org": {
-   "bytes": 176,
+   "bytes": 0,
    "cached": 2,
    "errors": 0,
    "last_error": null,
-   "ms": 111,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 1,
-   "requests": 1,
-   "statuses": {
-    "200": 1
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   },
   "commons.wikimedia.org": {
-   "bytes": 710569,
-   "cached": 816,
-   "errors": 2,
-   "last_error": "api error cirrussearch-too-busy-error",
-   "ms": 143323,
+   "bytes": 583519,
+   "cached": 824,
+   "errors": 0,
+   "last_error": null,
+   "ms": 123039,
    "not_modified": 0,
-   "ok": 149,
-   "requests": 151,
+   "ok": 129,
+   "requests": 129,
    "statuses": {
-    "200": 151
+    "200": 129
    }
   },
   "de.wikipedia.org": {
-   "bytes": 1415,
+   "bytes": 362,
    "cached": 2,
    "errors": 0,
    "last_error": null,
-   "ms": 314,
+   "ms": 354,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6731,17 +6704,15 @@
    }
   },
   "en.wikipedia.org": {
-   "bytes": 8172,
-   "cached": 3,
+   "bytes": 0,
+   "cached": 4,
    "errors": 0,
    "last_error": null,
-   "ms": 4735,
+   "ms": 0,
    "not_modified": 0,
-   "ok": 2,
-   "requests": 2,
-   "statuses": {
-    "200": 2
-   }
+   "ok": 0,
+   "requests": 0,
+   "statuses": {}
   },
   "es.wikipedia.org": {
    "bytes": 0,
@@ -6788,24 +6759,24 @@
    "statuses": {}
   },
   "ko.wikipedia.org": {
-   "bytes": 7280,
-   "cached": 18,
-   "errors": 1,
-   "last_error": "api error cirrussearch-too-busy-error",
-   "ms": 7245,
+   "bytes": 1677,
+   "cached": 21,
+   "errors": 0,
+   "last_error": null,
+   "ms": 3137,
    "not_modified": 0,
-   "ok": 8,
-   "requests": 9,
+   "ok": 4,
+   "requests": 4,
    "statuses": {
-    "200": 9
+    "200": 4
    }
   },
   "live.staticflickr.com": {
-   "bytes": 22125828,
+   "bytes": 22125826,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 1768,
+   "ms": 2584,
    "not_modified": 0,
    "ok": 122,
    "requests": 122,
@@ -6829,7 +6800,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 1233,
+   "ms": 944,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6842,7 +6813,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 296,
+   "ms": 792,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6873,16 +6844,16 @@
    "statuses": {}
   },
   "query.wikidata.org": {
-   "bytes": 57141,
-   "cached": 94,
+   "bytes": 92528,
+   "cached": 83,
    "errors": 0,
    "last_error": null,
-   "ms": 381361,
+   "ms": 280591,
    "not_modified": 0,
-   "ok": 38,
-   "requests": 38,
+   "ok": 51,
+   "requests": 51,
    "statuses": {
-    "200": 38
+    "200": 51
    }
   },
   "remona8787.github.io": {
@@ -6890,7 +6861,7 @@
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 257,
+   "ms": 1084,
    "not_modified": 0,
    "ok": 4,
    "requests": 4,
@@ -6899,11 +6870,11 @@
    }
   },
   "ru.wikipedia.org": {
-   "bytes": 2560,
+   "bytes": 609,
    "cached": 1,
    "errors": 0,
    "last_error": null,
-   "ms": 309,
+   "ms": 982,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6912,11 +6883,11 @@
    }
   },
   "thumb.wikimedia.org": {
-   "bytes": 12733379,
+   "bytes": 12713700,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 55465,
+   "ms": 51254,
    "not_modified": 0,
    "ok": 411,
    "requests": 411,
@@ -6925,22 +6896,24 @@
    }
   },
   "tr.wikipedia.org": {
-   "bytes": 0,
+   "bytes": 587,
    "cached": 3,
    "errors": 0,
    "last_error": null,
-   "ms": 0,
+   "ms": 620,
    "not_modified": 0,
-   "ok": 0,
-   "requests": 0,
-   "statuses": {}
+   "ok": 1,
+   "requests": 1,
+   "statuses": {
+    "200": 1
+   }
   },
   "upload.wikimedia.org": {
    "bytes": 9744300,
    "cached": 0,
    "errors": 0,
    "last_error": null,
-   "ms": 541,
+   "ms": 1232,
    "not_modified": 0,
    "ok": 3,
    "requests": 3,
@@ -6949,24 +6922,24 @@
    }
   },
   "www.wikidata.org": {
-   "bytes": 1452911,
-   "cached": 17,
+   "bytes": 1258396,
+   "cached": 21,
    "errors": 0,
    "last_error": null,
-   "ms": 16330,
+   "ms": 9932,
    "not_modified": 0,
-   "ok": 14,
-   "requests": 14,
+   "ok": 7,
+   "requests": 7,
    "statuses": {
-    "200": 14
+    "200": 7
    }
   },
   "zh.wikipedia.org": {
-   "bytes": 468,
-   "cached": 3,
+   "bytes": 73,
+   "cached": 2,
    "errors": 0,
    "last_error": null,
-   "ms": 283,
+   "ms": 499,
    "not_modified": 0,
    "ok": 1,
    "requests": 1,
@@ -6996,16 +6969,16 @@
   "duplicates_removed": 0,
   "duplicates_this_run": 14,
   "images": 2893,
-  "low_res_rejected": 93,
-  "mislinked_rejected": 74,
+  "low_res_rejected": 96,
+  "mislinked_rejected": 78,
   "mislinked_removed": 0,
   "newly_added_valid": 0,
-  "person_rejected": 745,
+  "person_rejected": 751,
   "person_removed": 0,
   "portraits": 3,
   "previous_images": 2893,
-  "rechecked_kept": 36,
-  "relevance_verified": 2857,
+  "rechecked_kept": 0,
+  "relevance_verified": 2893,
   "removed_total": 0
  },
  "image_inventory": {
@@ -7543,7 +7516,7 @@
    "net": 0,
    "new_image_approvals": 0,
    "new_image_decisions": 0,
-   "previous_at": "2026-12-30T05:24:04.065Z",
+   "previous_at": "2026-12-30T11:34:25.505Z",
    "previous_representative": 364
   },
   "definition": "representative = a project with at least one photo of grade A or B (rights, identity and quality per art-photo-policy.js); rate = representative / published projects; grade C context photos never count",
@@ -7641,11 +7614,11 @@
   "awaiting_review": 0,
   "below_threshold": 20,
   "by_provider": {
-   "commons": 2828,
+   "commons": 2864,
    "editor": 19,
    "openverse": 10
   },
-  "candidates": 7563,
+  "candidates": 7589,
   "contact_sheets": [
    "hero-commons-01.jpg",
    "hero-commons-02.jpg",
@@ -7681,19 +7654,19 @@
    "review-openverse-03.jpg"
   ],
   "depicts_errors": 0,
-  "depicts_searches": 19,
+  "depicts_searches": 14,
   "duplicates": 14,
   "hero": 4,
-  "identity_rejected": 4480,
+  "identity_rejected": 4537,
   "institution_context": 103,
   "kept_demoted_context": 0,
   "kept_dropped_irrelevant": 0,
   "kept_dropped_person": 0,
   "kept_dropped_unverified": 0,
-  "kept_previous": 12,
+  "kept_previous": 0,
   "measure_errors": 0,
   "measured": 0,
-  "none": 637,
+  "none": 643,
   "openverse_rate_limit": {
    "x-ratelimit-available-anon_burst": 90,
    "x-ratelimit-available-anon_search": 0,
@@ -7703,7 +7676,7 @@
   "pageimage_requests": 7,
   "portraits": 3,
   "preserved_approved": 0,
-  "processed": 1035,
+  "processed": 1047,
   "provider_errors": {
    "openverse": 1
   },
@@ -7712,31 +7685,31 @@
   },
   "provider_rejected": {
    "editor:rights": 1,
-   "openverse:identity_unproven": 4480,
-   "openverse:interior_unrelated_to_work": 31,
+   "openverse:identity_unproven": 4537,
+   "openverse:interior_unrelated_to_work": 37,
    "openverse:name": 49,
    "openverse:rights": 37,
-   "openverse:subject": 693
+   "openverse:subject": 699
   },
   "provider_requests": {
-   "openverse": 397
+   "openverse": 293
   },
   "provider_stale": {
-   "openverse": 228
+   "openverse": 246
   },
   "provider_unverified": 516,
   "quality_fetched": 0,
   "quality_measured": 0,
   "rejected": {
-   "extreme_aspect": 25,
+   "extreme_aspect": 26,
    "interior_unrelated_to_work": 7,
    "rights:commons_deletion_or_permission_issue": 5,
    "rights:foreign_no_freedom_of_panorama": 4,
    "rights:license_not_allowed": 40,
-   "subject:object_or_animal": 15,
+   "subject:object_or_animal": 16,
    "subject:people_or_event": 62,
    "subject:person": 8,
-   "too_small": 74
+   "too_small": 76
   },
   "review_tiles": 120,
   "review_waiting": 178,
@@ -7754,7 +7727,7 @@
   "capped": 0,
   "conflict": 16,
   "duplicate_of_project": 2,
-  "geotag_requests": 1,
+  "geotag_requests": 4,
   "no_evidence": 94,
   "part_of_project": 29,
   "recovered": 132,
@@ -7850,18 +7823,18 @@
  },
  "review_queue": {
   "candidates": 15,
-  "hero_candidates": 212
+  "hero_candidates": 213
  },
  "run": {
   "budget_minutes": 35,
   "build_id": "20261230T052404Z-5e185df3",
   "drop_guard": null,
-  "duration_ms": 1006327,
-  "finished_at": "2026-12-30T11:51:11.832Z",
-  "number": 345,
+  "duration_ms": 824596,
+  "finished_at": "2026-12-30T17:57:11.699Z",
+  "number": 346,
   "publish": "unchanged",
-  "started_at": "2026-12-30T11:34:25.505Z",
-  "status": "partial",
+  "started_at": "2026-12-30T17:43:27.103Z",
+  "status": "ok",
   "user_agent": "LightArchitectureArchive/0.18 (+https://remona8787.github.io/; remona56@hanmail.net)",
   "validation_errors": []
  },
@@ -7869,11 +7842,11 @@
  "sources": {
   "commons": {
    "consecutive_failures": 0,
-   "duration_ms": 18485,
+   "duration_ms": 15144,
    "errors": [],
    "items": 392,
    "korea_items": 4,
-   "last_success": "2026-12-30T11:34:25.505Z",
+   "last_success": "2026-12-30T17:43:27.103Z",
    "status": "ok",
    "warnings": []
   },
@@ -7881,36 +7854,36 @@
    "consecutive_failures": 0,
    "errors": [],
    "items": 383,
-   "last_success": "2026-12-30T11:34:25.505Z",
+   "last_success": "2026-12-30T17:43:27.103Z",
    "status": "ok"
   },
   "enrich": {
    "consecutive_failures": 0,
-   "duration_ms": 17312,
+   "duration_ms": 10572,
    "errors": [],
    "items": 1119,
-   "last_success": "2026-12-30T11:34:25.505Z",
+   "last_success": "2026-12-30T17:43:27.103Z",
    "status": "ok"
   },
   "links": {
    "consecutive_failures": 0,
    "errors": [],
-   "from_cache": 688,
-   "items": 50,
-   "last_success": "2026-12-30T11:34:25.505Z",
+   "from_cache": 697,
+   "items": 41,
+   "last_success": "2026-12-30T17:43:27.103Z",
    "status": "ok",
    "unchecked": 0
   },
   "overpass": {
    "consecutive_failures": 0,
    "errors": [],
-   "items": 6,
-   "last_success": "2026-12-30T11:34:25.505Z",
+   "items": 2,
+   "last_success": "2026-12-30T17:43:27.103Z",
    "status": "ok"
   },
   "seoul_events": {
    "consecutive_failures": 0,
-   "duration_ms": 1235,
+   "duration_ms": 947,
    "errors": [],
    "items": 0,
    "last_success": null,
@@ -7929,25 +7902,10 @@
   },
   "web": {
    "consecutive_failures": 0,
-   "duration_ms": 81761,
-   "errors": [
-    {
-     "http_status": 429,
-     "message": "HTTP 429",
-     "rule": "gdelt:GDELT fr · media facade",
-     "stage": "web_fetch",
-     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Afrench&mode=ArtList&format=json&maxrecords=250&timespan=5d&sort=DateDesc"
-    },
-    {
-     "http_status": 429,
-     "message": "HTTP 429",
-     "rule": "gdelt:GDELT it · media facade",
-     "stage": "web_fetch",
-     "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Aitalian&mode=ArtList&format=json&maxrecords=250&timespan=4d&sort=DateDesc"
-    }
-   ],
+   "duration_ms": 72532,
+   "errors": [],
    "items": 8,
-   "last_success": "2026-12-28T05:54:06.270Z",
+   "last_success": "2026-12-30T17:43:27.103Z",
    "rules": [
     {
      "dropped": {
@@ -7955,14 +7913,14 @@
       "invalid": 0,
       "prefilter": 0
      },
-     "errors": 1,
+     "errors": 0,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT fr · media facade",
+     "key": "gdelt:GDELT ko · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
-     "status": "error"
+     "status": "success"
     },
     {
      "dropped": {
@@ -7970,14 +7928,14 @@
       "invalid": 0,
       "prefilter": 0
      },
-     "errors": 1,
+     "errors": 0,
      "fetched": 0,
      "kept": 0,
-     "key": "gdelt:GDELT it · media facade",
+     "key": "gdelt:GDELT ja · media facade",
      "kind": "gdelt",
      "not_modified": false,
      "reason": null,
-     "status": "error"
+     "status": "success"
     },
     {
      "dropped": {
@@ -8096,12 +8054,12 @@
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT ja · media facade",
+     "key": "gdelt:GDELT fr · media facade",
      "reason": "rotation",
      "status": "skipped"
     },
     {
-     "key": "gdelt:GDELT ko · media facade",
+     "key": "gdelt:GDELT it · media facade",
      "reason": "rotation",
      "status": "skipped"
     },
@@ -8136,67 +8094,60 @@
      "status": "skipped"
     }
    ],
-   "status": "partial"
+   "status": "ok"
   },
   "wikidata": {
    "consecutive_failures": 0,
-   "duration_ms": 380627,
+   "duration_ms": 278942,
    "errors": [],
    "items": 947,
    "korea_items": 0,
    "korea_search_items": 12,
-   "last_success": "2026-12-30T11:34:25.505Z",
+   "last_success": "2026-12-30T17:43:27.103Z",
    "stale_classes": [],
    "status": "ok"
   },
   "wikipedia": {
    "consecutive_failures": 0,
-   "duration_ms": 11469,
-   "errors": [
-    {
-     "message": "cirrussearch-too-busy-error: Search is currently too busy. Please try again later.",
-     "stage": "wikipedia_search",
-     "term": "빛초롱축제",
-     "wiki": "ko"
-    }
-   ],
+   "duration_ms": 7150,
+   "errors": [],
    "items": 288,
    "korea_items": 92,
-   "last_success": "2026-12-30T05:24:04.065Z",
-   "status": "partial"
+   "last_success": "2026-12-30T17:43:27.103Z",
+   "status": "ok"
   }
  },
  "stages": {
   "contact_sheets": {
-   "duration_ms": 187479,
+   "duration_ms": 161651,
    "status": "ok"
   },
   "enrich": {
-   "duration_ms": 17313,
+   "duration_ms": 10572,
    "status": "ok"
   },
   "images": {
-   "duration_ms": 168194,
+   "duration_ms": 150808,
    "status": "ok"
   },
   "links": {
-   "duration_ms": 248590,
+   "duration_ms": 213831,
    "status": "ok"
   },
   "overpass": {
-   "duration_ms": 300,
+   "duration_ms": 795,
    "status": "ok"
   },
   "places": {
-   "duration_ms": 1424,
+   "duration_ms": 5944,
    "status": "ok"
   },
   "resolve": {
-   "duration_ms": 165,
+   "duration_ms": 140,
    "status": "ok"
   },
   "sources": {
-   "duration_ms": 380628,
+   "duration_ms": 278942,
    "status": "ok"
   }
  },
