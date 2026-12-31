@@ -1,10 +1,31 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 0,
-  "examples": []
+  "count": 4,
+  "examples": [
+   {
+    "id": "img-fb2df241b6e5",
+    "project": "Q7937834",
+    "title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -14"
+   },
+   {
+    "id": "img-4d7eae5d2fcc",
+    "project": "Q7937834",
+    "title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -15"
+   },
+   {
+    "id": "img-d1b54b9c5737",
+    "project": "Q7937834",
+    "title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -16"
+   },
+   {
+    "id": "img-d7d8b89bd362",
+    "project": "REG-TW-0001",
+    "title": "2020台灣燈會主燈9519"
+   }
+  ]
  },
- "at": "2026-12-31T12:14:44.084Z",
+ "at": "2026-12-31T18:25:03.801Z",
  "cards": {
   "all": {
    "projects": 1047,
@@ -12028,7 +12049,7 @@
   {
    "card_kind": "project_media",
    "card_tier": 2,
-   "card_title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -04",
+   "card_title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -10",
    "id": "Q7937834",
    "images": 12,
    "kr": false,
@@ -15190,8 +15211,33 @@
    }
   ]
  },
- "removed": {},
- "removed_examples": {},
+ "removed": {
+  "not_a_candidate_this_run": 4
+ },
+ "removed_examples": {
+  "not_a_candidate_this_run": [
+   {
+    "id": "img-8af41664f077",
+    "project": "Q7937834",
+    "title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -04"
+   },
+   {
+    "id": "img-17fdfc5e89ef",
+    "project": "Q7937834",
+    "title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -03"
+   },
+   {
+    "id": "img-a49508fe02cc",
+    "project": "Q7937834",
+    "title": "Argyle cut, The Rocks, Vivid Sydney - 2026 - -01"
+   },
+   {
+    "id": "img-a6c78bd54311",
+    "project": "REG-TW-0001",
+    "title": "2020台灣燈會主燈9516"
+   }
+  ]
+ },
  "schema": 1,
  "summary": {
   "cards": {
@@ -15217,14 +15263,14 @@
   "low_res_rejected": 96,
   "mislinked_rejected": 78,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
+  "newly_added_valid": 4,
   "person_rejected": 751,
   "person_removed": 0,
   "portraits": 3,
   "previous_images": 2893,
   "rechecked_kept": 0,
   "relevance_verified": 2893,
-  "removed_total": 0
+  "removed_total": 4
  },
  "totals": {
   "by_kind": {
@@ -15248,8 +15294,8 @@
   },
   "by_tier": {
    "1": 61,
-   "2": 429,
-   "3": 1893,
+   "2": 430,
+   "3": 1892,
    "4": 47,
    "5": 463
   },
