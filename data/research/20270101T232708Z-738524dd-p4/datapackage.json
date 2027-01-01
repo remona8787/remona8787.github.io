@@ -1,22 +1,22 @@
 {
  "profile": "tabular-data-package",
- "id": "light-architecture-archive@20270101T125624Z-e32891aa-p4",
+ "id": "light-architecture-archive@20270101T232708Z-738524dd-p4",
  "name": "light-architecture-archive",
  "title": "빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋",
- "version": "20270101T125624Z-e32891aa-p4",
- "build_id": "20270101T125624Z-e32891aa",
+ "version": "20270101T232708Z-738524dd-p4",
+ "build_id": "20270101T232708Z-738524dd",
  "package_format": 4,
- "created": "2027-01-01T12:56:24.677Z",
+ "created": "2027-01-01T23:27:08.046Z",
  "data_as_of": "2027-01-01",
  "homepage": "https://remona8787.github.io/",
  "description": "미디어파사드·건축 미디어아트·빛 설치 작품의 사실 정보(이름, 유형, 위치, 연도, 운영 상태, 식별자, 출처, 필드별 신뢰도), 레코드 사이의 관계, 공공 행사 정보, 공개 이미지의 저작권 정보. 편집부 해설문과 이미지 파일은 포함하지 않습니다.",
  "counts": {
-  "projects": 1047,
+  "projects": 1048,
   "with_coordinates": 390,
-  "sources": 1886,
+  "sources": 1887,
   "images": 2893,
   "relations": 74,
-  "events": 135,
+  "events": 136,
   "agents": 336,
   "agents_by_type": {
    "artist": 292,
@@ -27,7 +27,7 @@
   "by_country": {
    "KR": 297,
    "DE": 179,
-   "NL": 108,
+   "NL": 109,
    "US": 92,
    "GB": 68,
    "CA": 41,
@@ -90,7 +90,7 @@
   },
   "by_type": {
    "light_art": 531,
-   "festival_program": 233,
+   "festival_program": 234,
    "media_architecture": 79,
    "projection_mapping": 65,
    "media_facade": 60,
@@ -101,7 +101,7 @@
   },
   "by_kind": {
    "facility": 752,
-   "festival": 258,
+   "festival": 259,
    "program": 23,
    "exhibition": 14
   },
@@ -110,7 +110,7 @@
    "seasonal": 51,
    "ended": 38,
    "running": 6,
-   "upcoming": 4
+   "upcoming": 5
   }
  },
  "licenses": [
@@ -151,10 +151,10 @@
    "path": "https://remona8787.github.io/"
   }
  ],
- "citation": "빛의 건축 (Architecture of Light). (2027). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20270101T125624Z-e32891aa-p4, 데이터 기준일 2027-01-01). https://remona8787.github.io/data/research/20270101T125624Z-e32891aa-p4/",
+ "citation": "빛의 건축 (Architecture of Light). (2027). 빛의 건축 미디어파사드·미디어아트 아카이브 공개 데이터셋 (버전 20270101T232708Z-738524dd-p4, 데이터 기준일 2027-01-01). https://remona8787.github.io/data/research/20270101T232708Z-738524dd-p4/",
  "changes": {
-  "from": "20270101T064605Z-d516d224",
-  "added": 0,
+  "from": "20270101T125624Z-e32891aa",
+  "added": 1,
   "removed": 0,
   "changed": 110
  },
@@ -165,8 +165,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 615133,
-   "hash": "sha256:90f4c3f997dd32311a40364e4dfe508f6c1da83f5bed2eab23fb9671b0418225",
+   "bytes": 615818,
+   "hash": "sha256:3511458d62e9b1bc204ab73b048a7f43d140b37412ee96e2e75d85943de3218b",
    "schema": {
     "fields": [
      {
@@ -479,8 +479,8 @@
    "format": "json",
    "mediatype": "application/json",
    "encoding": "utf-8",
-   "bytes": 1759260,
-   "hash": "sha256:d647c39a98a674aa5abe00a615ff9a457271be0b22dc27de94dfd5f96142cc47"
+   "bytes": 1761041,
+   "hash": "sha256:a2d9884616e70a367e952ce94b36772291f9fef0e80e0295bfcfc469f3412c1c"
   },
   {
    "name": "projects-geojson",
@@ -497,8 +497,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 258709,
-   "hash": "sha256:f3557a948e8762af419f6ecf3d9e8476433b6e2b1331ecdb2c8f36c45702da42",
+   "bytes": 258814,
+   "hash": "sha256:07a7ed5d7ca611f936bfc8eede8ee75473f6aee849e91520d0e426a54e9ea280",
    "schema": {
     "fields": [
      {
@@ -680,8 +680,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "encoding": "utf-8",
-   "bytes": 48383,
-   "hash": "sha256:f8bac43618d821ffcb4f266a62d0f943967965713dd63b07aa03f3f1f1755abc",
+   "bytes": 48658,
+   "hash": "sha256:9fb9e890dd93e605382abbc35032cc5b96068fe79952642e7ba6e9a224baecf6",
    "schema": {
     "fields": [
      {
@@ -861,8 +861,8 @@
    "format": "xlsx",
    "mediatype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
    "encoding": "utf-8",
-   "bytes": 619700,
-   "hash": "sha256:17c21e10cb86ef928f08fe4d8fde828260673e61e225e4be711f9d80c1438737"
+   "bytes": 620135,
+   "hash": "sha256:47e1e59c45dfa5dc5d2aa7935b55f714ed53c2753c1652f7a98d9eb2f802111a"
   },
   {
    "name": "citation",
@@ -871,7 +871,7 @@
    "mediatype": "text/plain",
    "encoding": "utf-8",
    "bytes": 274,
-   "hash": "sha256:9d6a6f918c46f4c523817f6c54b84c4aa8a7e2ba3d7b6aa22e8e2471b4970127"
+   "hash": "sha256:c88c7b0de1c82af2b5aa0baac4a31b63c95a5198d994fae4ee55927d53c392f6"
   },
   {
    "name": "changelog",
@@ -879,8 +879,8 @@
    "format": "md",
    "mediatype": "text/markdown",
    "encoding": "utf-8",
-   "bytes": 1730,
-   "hash": "sha256:00027d9b4b66bf02759dc1e3c74056e94dad62dbbba2b907f86efef0b7bda76f"
+   "bytes": 1743,
+   "hash": "sha256:096a9187bebdfb4b932ef4f8bcfcdad985f31d2d92f6ad62a383b29926c54be1"
   }
  ]
 }
