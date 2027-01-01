@@ -1,10 +1,16 @@
 {
  "about": "Image audit of the published dataset: counted from this run's records, the previous published dataset and this run's image decisions (review/images.json). removed: previous images that are not published any more, with this run's reason; rejected: this run's candidates by reason group; cards: the share of projects with a valid card (card, featured or hero of kind project_media, project_installation or architecture_context).",
  "added": {
-  "count": 0,
-  "examples": []
+  "count": 1,
+  "examples": [
+   {
+    "id": "img-19ae2b56d552",
+    "project": "SEOUL045",
+    "title": "Seoul, Han River Water Show (55111422738)"
+   }
+  ]
  },
- "at": "2027-01-01T06:46:05.590Z",
+ "at": "2027-01-01T12:56:24.677Z",
  "cards": {
   "all": {
    "projects": 1047,
@@ -13678,7 +13684,7 @@
   }
  ],
  "rejected": {
-  "identity": 4301,
+  "identity": 4300,
   "low_res": 96,
   "mislinked": 78,
   "person": 751,
@@ -15190,8 +15196,18 @@
    }
   ]
  },
- "removed": {},
- "removed_examples": {},
+ "removed": {
+  "not_selected": 1
+ },
+ "removed_examples": {
+  "not_selected": [
+   {
+    "id": "img-5ebf533c9c24",
+    "project": "SEOUL045",
+    "title": "20141026제1회 잠수교 에코브릿지페스티벌2"
+   }
+  ]
+ },
  "schema": 1,
  "summary": {
   "cards": {
@@ -15217,21 +15233,21 @@
   "low_res_rejected": 96,
   "mislinked_rejected": 78,
   "mislinked_removed": 0,
-  "newly_added_valid": 0,
+  "newly_added_valid": 1,
   "person_rejected": 751,
   "person_removed": 0,
   "portraits": 3,
   "previous_images": 2893,
   "rechecked_kept": 0,
   "relevance_verified": 2893,
-  "removed_total": 0
+  "removed_total": 1
  },
  "totals": {
   "by_kind": {
-   "architecture_context": 461,
+   "architecture_context": 460,
    "event_documentation": 14,
    "project_installation": 59,
-   "project_media": 2353,
+   "project_media": 2354,
    "technical_documentation": 6
   },
   "by_provider": {
@@ -15241,17 +15257,17 @@
   },
   "by_role": {
    "card": 212,
-   "context": 424,
+   "context": 423,
    "featured": 200,
-   "gallery": 2047,
+   "gallery": 2048,
    "hero": 10
   },
   "by_tier": {
    "1": 61,
-   "2": 430,
+   "2": 431,
    "3": 1892,
    "4": 47,
-   "5": 463
+   "5": 462
   },
   "images": 2893,
   "portraits": 3

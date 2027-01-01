@@ -1,6 +1,6 @@
 {
  "about": "Per project: every image candidate (Commons and the other providers) with rights, identity, keyword evidence, visual and quality measurements, tier, approval, the hero and featured decisions and the near-duplicates removed.",
- "at": "2027-01-01T06:46:05.590Z",
+ "at": "2027-01-01T12:56:24.677Z",
  "projects": [
   {
    "candidates": [],
@@ -19869,6 +19869,56 @@
     {
      "approved": null,
      "evidence": [
+      "institution_file:media_terms"
+     ],
+     "home_ok": true,
+     "identity": {
+      "method": "commons_category_or_item",
+      "ok": true
+     },
+     "key": "Seoul, Han River Water Show (55111422738).jpg",
+     "kind": "project_media",
+     "media": 30,
+     "media_terms": [
+      "show"
+     ],
+     "night": 0,
+     "night_terms": [],
+     "ok": true,
+     "provider": "commons",
+     "quality": {
+      "blockiness": 3,
+      "decoded": {
+       "bytes": 219112,
+       "format": "jpeg",
+       "height": 718,
+       "width": 960
+      },
+      "laplacian_var": 1673,
+      "measured_width": 960,
+      "phash": "9680c0d4d1d9d899",
+      "sharpness": 100
+     },
+     "reasons": [],
+     "size_mismatch": null,
+     "source": "category",
+     "tier": 2,
+     "title": "Seoul, Han River Water Show (55111422738) · Seoul, Han River Water Show (55111422738) · Banpo Bridge",
+     "visual": {
+      "bright_share": 0.021,
+      "colourfulness": 91.28,
+      "dark_share": 0.6213,
+      "height": 240,
+      "mean_luminance": 0.1929,
+      "saturated_bright": 0.2266,
+      "visual": 86,
+      "width": 320
+     },
+     "width": 3963
+    },
+    {
+     "approved": null,
+     "evidence": [
       "host_building_only"
      ],
      "home_ok": false,
@@ -19911,19 +19961,7 @@
      "night_terms": [],
      "ok": true,
      "provider": "commons",
-     "quality": {
-      "blockiness": 2,
-      "decoded": {
-       "bytes": 202649,
-       "format": "jpeg",
-       "height": 615,
-       "width": 960
-      },
-      "laplacian_var": 7401.9,
-      "measured_width": 960,
-      "phash": "21e076f6c0e2f6f6",
-      "sharpness": 100
-     },
+     "quality": null,
      "reasons": [],
      "size_mismatch": null,
      "source": "category",
@@ -20049,16 +20087,7 @@
      "source": "category",
      "tier": 5,
      "title": "20141026제1회 잠수교 에코브릿지페스티벌1 · 20141026제1회 잠수교 에코브릿지페스티벌1 · 20141026제1회 잠수교 에코브릿지페스티벌",
-     "visual": {
-      "bright_share": 0.4058,
-      "colourfulness": 54.66,
-      "dark_share": 0.1424,
-      "height": 180,
-      "mean_luminance": 0.5323,
-      "saturated_bright": 0.0462,
-      "visual": 0,
-      "width": 320
-     },
+     "visual": null,
      "width": 4128
     },
     {
@@ -20276,33 +20305,6 @@
      "title": "20141026제1회 잠수교 에코브릿지페스티벌4 · 20141026제1회 잠수교 에코브릿지페스티벌4 · 20141026제1회 잠수교 에코브릿지페스티벌",
      "visual": null,
      "width": 4128
-    },
-    {
-     "approved": null,
-     "evidence": [
-      "host_building_only"
-     ],
-     "home_ok": false,
-     "identity": {
-      "method": "commons_category_or_item",
-      "ok": true
-     },
-     "key": "20141026제1회 잠수교 에코브릿지페스티벌5.jpg",
-     "kind": "architecture_context",
-     "media": 0,
-     "media_terms": [],
-     "night": 0,
-     "night_terms": [],
-     "ok": true,
-     "provider": "commons",
-     "quality": null,
-     "reasons": [],
-     "size_mismatch": null,
-     "source": "category",
-     "tier": 5,
-     "title": "20141026제1회 잠수교 에코브릿지페스티벌5 · 20141026제1회 잠수교 에코브릿지페스티벌5 · 20141026제1회 잠수교 에코브릿지페스티벌",
-     "visual": null,
-     "width": 4128
     }
    ],
    "card": "Banpo Bridge Moonlight Rainbow Fountain at night - 2023-08-14.jpg",
@@ -20314,6 +20316,13 @@
      "awaiting_review": false,
      "featured_candidate": true,
      "key": "Banpo Bridge Moonlight Rainbow Fountain at night - 2023-08-14.jpg",
+     "provider": "commons",
+     "reasons": []
+    },
+    {
+     "awaiting_review": false,
+     "featured_candidate": true,
+     "key": "Seoul, Han River Water Show (55111422738).jpg",
      "provider": "commons",
      "reasons": []
     }
@@ -20330,6 +20339,15 @@
      "reasons": [
       "no_media_evidence"
      ]
+    },
+    {
+     "allowlisted": false,
+     "below_target": false,
+     "file": "Seoul, Han River Water Show (55111422738).jpg",
+     "hero_candidate": true,
+     "key": "Seoul, Han River Water Show (55111422738).jpg",
+     "provider": "commons",
+     "reasons": []
     }
    ],
    "name": "Banpo Bridge Moonlight Rainbow Fountain",
@@ -27470,25 +27488,6 @@
      "title": "Burj Khalifa - Dubai"
     },
     {
-     "id": "img-78e418c83436",
-     "identity": {
-      "matched_location": "dubai",
-      "matched_name": "burj khalifa",
-      "method": "name_location",
-      "ok": true
-     },
-     "license": "CC BY-SA 2.0",
-     "ok": false,
-     "page": "https://www.flickr.com/photos/79022843@N00/4266235290",
-     "provider": "openverse",
-     "reasons": [
-      "awaiting_review"
-     ],
-     "source_id": "882eb5a3-38e4-4a92-b6bf-8825962a8191",
-     "src": "https://live.staticflickr.com/4020/4266235290_54e6023269_b.jpg",
-     "title": "Burj Khalifa under sunrise"
-    },
-    {
      "id": "img-e85162db4cff",
      "identity": {
       "matched_location": "dubai",
@@ -27506,6 +27505,25 @@
      "source_id": "872c686d-8d84-47e9-bc66-b1ead97b8a29",
      "src": "https://live.staticflickr.com/4030/4362450802_a4c4f4ec8c_b.jpg",
      "title": "Burj Dubai (Burj Khalifa)"
+    },
+    {
+     "id": "img-78e418c83436",
+     "identity": {
+      "matched_location": "dubai",
+      "matched_name": "burj khalifa",
+      "method": "name_location",
+      "ok": true
+     },
+     "license": "CC BY-SA 2.0",
+     "ok": false,
+     "page": "https://www.flickr.com/photos/79022843@N00/4266235290",
+     "provider": "openverse",
+     "reasons": [
+      "awaiting_review"
+     ],
+     "source_id": "882eb5a3-38e4-4a92-b6bf-8825962a8191",
+     "src": "https://live.staticflickr.com/4020/4266235290_54e6023269_b.jpg",
+     "title": "Burj Khalifa under sunrise"
     },
     {
      "id": "img-3dcd9f4dae18",
@@ -27603,25 +27621,6 @@
      "title": "Burj Khalifa"
     },
     {
-     "id": "img-f06650e8ccde",
-     "identity": {
-      "matched_location": "dubai",
-      "matched_name": "burj khalifa",
-      "method": "name_location",
-      "ok": true
-     },
-     "license": "CC BY-SA 2.0",
-     "ok": false,
-     "page": "https://www.flickr.com/photos/83318973@N00/11181295224",
-     "provider": "openverse",
-     "reasons": [
-      "awaiting_review"
-     ],
-     "source_id": "a99b187c-da47-4ddb-b98a-7b4fb0590b06",
-     "src": "https://live.staticflickr.com/2861/11181295224_e268ba819c_b.jpg",
-     "title": "Dubai Downtown, Burj Khalifa"
-    },
-    {
      "id": "img-7928d6f84135",
      "identity": {
       "matched_location": "dubai",
@@ -27639,6 +27638,25 @@
      "source_id": "f711672a-5733-44f0-ac65-238f7813ff44",
      "src": "https://live.staticflickr.com/8076/8278133482_4e49b0ac3c_b.jpg",
      "title": "Burj Khalifa Dancing Water Fountain show"
+    },
+    {
+     "id": "img-f06650e8ccde",
+     "identity": {
+      "matched_location": "dubai",
+      "matched_name": "burj khalifa",
+      "method": "name_location",
+      "ok": true
+     },
+     "license": "CC BY-SA 2.0",
+     "ok": false,
+     "page": "https://www.flickr.com/photos/83318973@N00/11181295224",
+     "provider": "openverse",
+     "reasons": [
+      "awaiting_review"
+     ],
+     "source_id": "a99b187c-da47-4ddb-b98a-7b4fb0590b06",
+     "src": "https://live.staticflickr.com/2861/11181295224_e268ba819c_b.jpg",
+     "title": "Dubai Downtown, Burj Khalifa"
     },
     {
      "id": "img-e226a8c461c8",
@@ -27680,6 +27698,25 @@
      "title": "Burj Khalifa at dusk"
     },
     {
+     "id": "img-c92baabf476c",
+     "identity": {
+      "matched_location": "dubai",
+      "matched_name": "burj khalifa",
+      "method": "name_location",
+      "ok": true
+     },
+     "license": "CC BY 2.0",
+     "ok": false,
+     "page": "https://www.flickr.com/photos/30278273@N05/9340271767",
+     "provider": "openverse",
+     "reasons": [
+      "awaiting_review"
+     ],
+     "source_id": "d96957e8-933e-49b9-b7d4-5232d5792287",
+     "src": "https://live.staticflickr.com/2848/9340271767_0d7094678d_b.jpg",
+     "title": "Burj Khalifa"
+    },
+    {
      "id": "img-4aa848c4d8a6",
      "identity": {
       "ok": false,
@@ -27697,44 +27734,6 @@
      ],
      "source_id": "7d7afafd-2d22-486f-b9b9-0d240658df62",
      "src": "https://live.staticflickr.com/5045/5318997423_06c7e10a89_b.jpg",
-     "title": "Burj Khalifa"
-    },
-    {
-     "id": "img-7fb2a70364ca",
-     "identity": {
-      "matched_location": "dubai",
-      "matched_name": "burj khalifa",
-      "method": "name_location",
-      "ok": true
-     },
-     "license": "CC BY 2.0",
-     "ok": false,
-     "page": "https://www.flickr.com/photos/43519045@N07/31741579911",
-     "provider": "openverse",
-     "reasons": [
-      "awaiting_review"
-     ],
-     "source_id": "bfa210c9-55b9-45bb-ba45-396ae4a8dd0a",
-     "src": "https://live.staticflickr.com/730/31741579911_f5b0f74a55_b.jpg",
-     "title": "night facets of burj khalifa, dubai ......."
-    },
-    {
-     "id": "img-c92baabf476c",
-     "identity": {
-      "matched_location": "dubai",
-      "matched_name": "burj khalifa",
-      "method": "name_location",
-      "ok": true
-     },
-     "license": "CC BY 2.0",
-     "ok": false,
-     "page": "https://www.flickr.com/photos/30278273@N05/9340271767",
-     "provider": "openverse",
-     "reasons": [
-      "awaiting_review"
-     ],
-     "source_id": "d96957e8-933e-49b9-b7d4-5232d5792287",
-     "src": "https://live.staticflickr.com/2848/9340271767_0d7094678d_b.jpg",
      "title": "Burj Khalifa"
     }
    ],
