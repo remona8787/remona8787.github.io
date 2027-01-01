@@ -1,23 +1,23 @@
 {
  "schema": 1,
  "site": "https://remona8787.github.io/",
- "started_at": "2026-12-31T18:41:38.042Z",
- "finished_at": "2026-12-31T18:43:37.465Z",
+ "started_at": "2027-01-01T00:53:20.934Z",
+ "finished_at": "2027-01-01T00:55:23.221Z",
  "expected": {
-  "build_id": "20261231T182503Z-0bbd043f",
-  "deploy_id": "b15da84a43ec"
+  "build_id": "20270101T003524Z-bc7ecd57",
+  "deploy_id": "83e259254a81"
  },
  "wait": {
   "ok": true,
-  "waited_ms": 198,
+  "waited_ms": 373,
   "attempts": 1,
   "live": {
-   "deploy_id": "b15da84a43ec",
-   "deployed_at": "2026-12-31T18:40:46.040Z",
+   "deploy_id": "83e259254a81",
+   "deployed_at": "2027-01-01T00:52:31.275Z",
    "source": "60dab57aac75320e653e91305ae32320c182eea2",
    "dataset": "data_branch",
-   "build_id": "20261231T182503Z-0bbd043f",
-   "generated_at": "2026-12-31T18:25:03.801Z",
+   "build_id": "20270101T003524Z-bc7ecd57",
+   "generated_at": "2027-01-01T00:35:24.962Z",
    "counts": {
     "projects": 1047,
     "with_images": 404,
@@ -162,52 +162,52 @@
    "failed": [],
    "community_posts": 0
   },
-  "max_lcp_ms": 1316,
+  "max_lcp_ms": 4196,
   "lcp_ms": {
-   "compact-home": 1216,
-   "mobile-home": 1036,
-   "mobile-explore": 1072,
-   "mobile-calendar": 860,
-   "mobile-map": 1012,
-   "mobile-detail": 896,
-   "mobile-place-SEOUL006": 932,
-   "mobile-data": 568,
-   "mobile-community": 456,
-   "mobile-account": 484,
-   "mobile-admin": 152,
-   "desktop-home": 1316,
-   "desktop-explore": 1144,
-   "desktop-calendar": 1068,
-   "desktop-map": 472,
-   "desktop-detail": 996,
-   "desktop-place-SEOUL006": 1064,
-   "desktop-data": 600,
-   "desktop-community": 560,
-   "desktop-account": 492,
-   "desktop-admin": 172
+   "compact-home": 836,
+   "mobile-home": 2340,
+   "mobile-explore": 948,
+   "mobile-calendar": 4196,
+   "mobile-map": 312,
+   "mobile-detail": 2696,
+   "mobile-place-SEOUL006": 872,
+   "mobile-data": 1520,
+   "mobile-community": 288,
+   "mobile-account": 444,
+   "mobile-admin": 304,
+   "desktop-home": 912,
+   "desktop-explore": 3104,
+   "desktop-calendar": 3084,
+   "desktop-map": 908,
+   "desktop-detail": 880,
+   "desktop-place-SEOUL006": 792,
+   "desktop-data": 444,
+   "desktop-community": 272,
+   "desktop-account": 1620,
+   "desktop-admin": 604
   },
   "transfer_bytes": {
-   "compact-home": 6983932,
-   "mobile-home": 7192233,
-   "mobile-explore": 6930975,
-   "mobile-calendar": 1684550,
-   "mobile-map": 2396153,
-   "mobile-detail": 2680350,
-   "mobile-place-SEOUL006": 1676374,
-   "mobile-data": 987728,
-   "mobile-community": 676743,
-   "mobile-account": 703131,
-   "mobile-admin": 340603,
-   "desktop-home": 7132121,
-   "desktop-explore": 6705637,
-   "desktop-calendar": 1673363,
-   "desktop-map": 2445619,
-   "desktop-detail": 3169375,
-   "desktop-place-SEOUL006": 1625611,
-   "desktop-data": 988146,
-   "desktop-community": 676987,
-   "desktop-account": 703378,
-   "desktop-admin": 340859
+   "compact-home": 6982953,
+   "mobile-home": 7191562,
+   "mobile-explore": 6930825,
+   "mobile-calendar": 1684590,
+   "mobile-map": 2396140,
+   "mobile-detail": 2681725,
+   "mobile-place-SEOUL006": 1676311,
+   "mobile-data": 987648,
+   "mobile-community": 675990,
+   "mobile-account": 703067,
+   "mobile-admin": 340886,
+   "desktop-home": 7158575,
+   "desktop-explore": 6705859,
+   "desktop-calendar": 1673433,
+   "desktop-map": 2445757,
+   "desktop-detail": 3169494,
+   "desktop-place-SEOUL006": 1625238,
+   "desktop-data": 987689,
+   "desktop-community": 676260,
+   "desktop-account": 703249,
+   "desktop-admin": 340947
   },
   "home_loads_index": false,
   "home_lcp_image_px": {
@@ -308,7 +308,7 @@
   "gallery_forbidden": 0,
   "cold_first_load": {
    "page": "mobile-home",
-   "lcp_ms": 1900,
+   "lcp_ms": 2944,
    "ok": true
   },
   "admin_data_public": false,
@@ -327,44 +327,44 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1216,
+    "ms": 836,
     "size": 93160,
     "element": "img.hero-img",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Prague_%286365118027%29.jpg/960px-Prague_%286365118027%29.jpg"
    },
    "timings": {
     "ttfb_ms": 31,
-    "dom_content_loaded_ms": 792,
-    "load_ms": 792
+    "dom_content_loaded_ms": 510,
+    "load_ms": 510
    },
    "transfer": {
-    "total_bytes": 6983932,
+    "total_bytes": 6982953,
     "requests": 71,
     "by_type": {
-     "document": 17617,
-     "stylesheet": 52431,
-     "image": 6093176,
-     "script": 337692,
-     "font": 408798,
-     "fetch": 74218
+     "document": 17622,
+     "stylesheet": 52413,
+     "image": 6092631,
+     "script": 337436,
+     "font": 408728,
+     "fetch": 74123
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14831
+     "bytes": 14820
     },
     {
      "path": "data/home.json",
-     "bytes": 28948
+     "bytes": 28848
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1373
+     "bytes": 1417
     },
     {
      "path": "data/status.json",
-     "bytes": 526
+     "bytes": 496
     }
    ],
    "broken_images": 0,
@@ -426,44 +426,44 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1036,
+    "ms": 2340,
     "size": 131447,
     "element": "img.hero-img",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Prague_%286365118027%29.jpg/960px-Prague_%286365118027%29.jpg"
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 620,
-    "load_ms": 620
+    "ttfb_ms": 112,
+    "dom_content_loaded_ms": 2182,
+    "load_ms": 2452
    },
    "transfer": {
-    "total_bytes": 7192233,
+    "total_bytes": 7191562,
     "requests": 70,
     "by_type": {
-     "document": 17618,
-     "stylesheet": 52432,
-     "image": 6302142,
-     "script": 337094,
-     "font": 408786,
-     "fetch": 74161
+     "document": 17622,
+     "image": 6301023,
+     "stylesheet": 52410,
+     "script": 337435,
+     "font": 408994,
+     "fetch": 74078
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14766
+     "bytes": 14785
     },
     {
      "path": "data/home.json",
-     "bytes": 28948
+     "bytes": 28848
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1373
+     "bytes": 1394
     },
     {
      "path": "data/status.json",
-     "bytes": 526
+     "bytes": 511
     }
    ],
    "broken_images": 0,
@@ -525,40 +525,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1072,
+    "ms": 948,
     "size": 21410,
     "element": "img",
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/-include_red%2C_75x16m_1%2C200%E3%8E%A1%282017%29_GRAYCODE%2C_jiiiiin.png/500px--include_red%2C_75x16m_1%2C200%E3%8E%A1%282017%29_GRAYCODE%2C_jiiiiin.png"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg/500px-Banpo_Bridge_Moonlight_Rainbow_Fountain_at_night_-_2023-08-14.jpg"
    },
    "timings": {
-    "ttfb_ms": 24,
-    "dom_content_loaded_ms": 621,
-    "load_ms": 627
+    "ttfb_ms": 33,
+    "dom_content_loaded_ms": 620,
+    "load_ms": 625
    },
    "transfer": {
-    "total_bytes": 6930975,
+    "total_bytes": 6930825,
     "requests": 71,
     "by_type": {
-     "document": 17619,
-     "stylesheet": 52463,
-     "image": 5797030,
-     "script": 337613,
-     "font": 611633,
-     "fetch": 114617
+     "document": 17620,
+     "stylesheet": 52451,
+     "image": 5796925,
+     "script": 337351,
+     "font": 611829,
+     "fetch": 114649
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14638
+     "bytes": 14595
     },
     {
      "path": "data/index.json",
-     "bytes": 69788
+     "bytes": 69829
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1651
+     "bytes": 1688
     }
    ],
    "broken_images": 0,
@@ -592,40 +592,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 860,
+    "ms": 4196,
     "size": 12456,
     "element": "img",
-    "url": "https://remona8787.github.io/assets/official/seoul-gwanghwamun-media.jpg"
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Blackpool_Illuminations_%288115639651%29_%282%29.jpg/500px-Blackpool_Illuminations_%288115639651%29_%282%29.jpg"
    },
    "timings": {
-    "ttfb_ms": 37,
-    "dom_content_loaded_ms": 419,
-    "load_ms": 421
+    "ttfb_ms": 95,
+    "dom_content_loaded_ms": 3137,
+    "load_ms": 3137
    },
    "transfer": {
-    "total_bytes": 1684550,
+    "total_bytes": 1684590,
     "requests": 60,
     "by_type": {
-     "document": 17620,
-     "stylesheet": 52432,
-     "image": 757475,
-     "script": 337571,
-     "font": 404832,
-     "fetch": 114620
+     "document": 17617,
+     "image": 757625,
+     "stylesheet": 52414,
+     "script": 337466,
+     "font": 404884,
+     "fetch": 114584
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14638
+     "bytes": 14597
     },
     {
      "path": "data/index.json",
-     "bytes": 69788
+     "bytes": 69789
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1683
     }
    ],
    "broken_images": 0,
@@ -659,36 +659,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1012,
-    "size": 10868,
+    "ms": 312,
+    "size": 10792,
     "element": "p",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 112,
-    "dom_content_loaded_ms": 1215,
-    "load_ms": 1219
+    "ttfb_ms": 13,
+    "dom_content_loaded_ms": 376,
+    "load_ms": 380
    },
    "transfer": {
-    "total_bytes": 2396153,
+    "total_bytes": 2396140,
     "requests": 84,
     "by_type": {
-     "document": 17619,
-     "stylesheet": 56308,
-     "image": 1229320,
-     "script": 381019,
-     "font": 611923,
-     "fetch": 99964
+     "document": 17616,
+     "stylesheet": 56322,
+     "image": 1229384,
+     "script": 380824,
+     "font": 612002,
+     "fetch": 99992
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 69790
+     "bytes": 69789
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1681
     }
    ],
    "broken_images": 0,
@@ -722,44 +722,44 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 896,
+    "ms": 2696,
     "size": 114075,
-    "element": "div.card-art.detail-art",
+    "element": null,
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg/960px-%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg"
    },
    "timings": {
-    "ttfb_ms": 28,
-    "dom_content_loaded_ms": 414,
-    "load_ms": 416
+    "ttfb_ms": 189,
+    "dom_content_loaded_ms": 2117,
+    "load_ms": 2118
    },
    "transfer": {
-    "total_bytes": 2680350,
+    "total_bytes": 2681725,
     "requests": 65,
     "by_type": {
-     "document": 17616,
-     "stylesheet": 52454,
-     "image": 1673006,
-     "script": 337363,
-     "font": 392055,
-     "fetch": 207856
+     "document": 17624,
+     "script": 337598,
+     "image": 1673608,
+     "stylesheet": 52609,
+     "font": 392075,
+     "fetch": 208211
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14656
+     "bytes": 14654
     },
     {
      "path": "data/index.json",
-     "bytes": 70021
+     "bytes": 69972
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1649
+     "bytes": 1690
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 93319
+     "bytes": 93362
     }
    ],
    "broken_images": 0,
@@ -819,44 +819,44 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 932,
+    "ms": 872,
     "size": 114075,
     "element": null,
     "url": "https://remona8787.github.io/assets/official/seoul-ddp-light-a.jpg"
    },
    "timings": {
-    "ttfb_ms": 25,
-    "dom_content_loaded_ms": 655,
-    "load_ms": 671
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 555,
+    "load_ms": 823
    },
    "transfer": {
-    "total_bytes": 1676374,
+    "total_bytes": 1676311,
     "requests": 57,
     "by_type": {
-     "document": 17617,
-     "stylesheet": 52456,
-     "image": 716662,
-     "script": 337600,
-     "font": 343855,
-     "fetch": 208184
+     "document": 17622,
+     "stylesheet": 52461,
+     "image": 716587,
+     "script": 337557,
+     "font": 344009,
+     "fetch": 208075
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14642
+     "bytes": 14619
     },
     {
      "path": "data/index.json",
-     "bytes": 70024
+     "bytes": 69874
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1652
+     "bytes": 1688
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 93321
+     "bytes": 93362
     }
    ],
    "broken_images": 0,
@@ -914,52 +914,52 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 568,
+    "ms": 1520,
     "size": 11685,
     "element": "p.page-sub",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 814,
-    "load_ms": 833
+    "ttfb_ms": 113,
+    "dom_content_loaded_ms": 1843,
+    "load_ms": 1847
    },
    "transfer": {
-    "total_bytes": 987728,
+    "total_bytes": 987648,
     "requests": 53,
     "by_type": {
-     "document": 17616,
-     "stylesheet": 52454,
-     "image": 3509,
-     "script": 337529,
-     "font": 352364,
-     "fetch": 224256
+     "document": 17621,
+     "stylesheet": 52471,
+     "image": 3460,
+     "script": 337617,
+     "font": 352233,
+     "fetch": 224246
     }
    },
    "data_files": [
     {
      "path": "data/home.json",
-     "bytes": 28675
+     "bytes": 28591
     },
     {
      "path": "data/index.json",
-     "bytes": 69788
+     "bytes": 69814
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1689
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 93553
+     "bytes": 93411
     },
     {
      "path": "data/research/latest.json",
-     "bytes": 1533
+     "bytes": 1505
     },
     {
      "path": "data/status.json",
-     "bytes": 515
+     "bytes": 718
     }
    ],
    "broken_images": 0,
@@ -999,32 +999,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 456,
+    "ms": 288,
     "size": 21939,
     "element": "p",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 416,
-    "load_ms": 417
+    "ttfb_ms": 10,
+    "dom_content_loaded_ms": 257,
+    "load_ms": 260
    },
    "transfer": {
-    "total_bytes": 676743,
+    "total_bytes": 675990,
     "requests": 44,
     "by_type": {
-     "document": 17618,
-     "stylesheet": 52452,
-     "image": 3669,
-     "script": 337521,
-     "font": 235261,
-     "fetch": 30222
+     "document": 17616,
+     "stylesheet": 52433,
+     "image": 3512,
+     "script": 337129,
+     "font": 235403,
+     "fetch": 29897
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1683
     }
    ],
    "broken_images": 0,
@@ -1062,32 +1062,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 484,
+    "ms": 444,
     "size": 21210,
     "element": "p.muted",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 393,
-    "load_ms": 405
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 381,
+    "load_ms": 390
    },
    "transfer": {
-    "total_bytes": 703131,
+    "total_bytes": 703067,
     "requests": 45,
     "by_type": {
-     "document": 17618,
-     "image": 3693,
-     "stylesheet": 52447,
-     "script": 337274,
-     "font": 261908,
-     "fetch": 30191
+     "document": 17622,
+     "stylesheet": 52451,
+     "image": 3639,
+     "script": 337322,
+     "font": 261781,
+     "fetch": 30252
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1688
     }
    ],
    "broken_images": 0,
@@ -1125,25 +1125,25 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 152,
+    "ms": 304,
     "size": 20085,
     "element": "p.muted",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 49,
-    "dom_content_loaded_ms": 309,
-    "load_ms": 309
+    "ttfb_ms": 164,
+    "dom_content_loaded_ms": 622,
+    "load_ms": 622
    },
    "transfer": {
-    "total_bytes": 340603,
+    "total_bytes": 340886,
     "requests": 18,
     "by_type": {
-     "document": 6471,
-     "image": 2329,
-     "stylesheet": 20135,
-     "script": 103457,
-     "font": 208211
+     "document": 6475,
+     "stylesheet": 20052,
+     "image": 2486,
+     "script": 103821,
+     "font": 208052
     }
    },
    "data_files": [],
@@ -1164,44 +1164,44 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1316,
+    "ms": 912,
     "size": 417452,
     "element": "img.hero-img",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Prague_%286365118027%29.jpg/960px-Prague_%286365118027%29.jpg"
    },
    "timings": {
-    "ttfb_ms": 107,
-    "dom_content_loaded_ms": 1113,
-    "load_ms": 1302
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 515,
+    "load_ms": 515
    },
    "transfer": {
-    "total_bytes": 7132121,
-    "requests": 71,
+    "total_bytes": 7158575,
+    "requests": 72,
     "by_type": {
-     "document": 17617,
-     "stylesheet": 52499,
-     "image": 6240654,
-     "script": 337979,
-     "font": 409030,
-     "fetch": 74342
+     "document": 17623,
+     "stylesheet": 52461,
+     "image": 6267897,
+     "script": 337679,
+     "font": 408827,
+     "fetch": 74088
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14839
+     "bytes": 14618
     },
     {
      "path": "data/home.json",
-     "bytes": 28948
+     "bytes": 28849
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1377
+     "bytes": 1448
     },
     {
      "path": "data/status.json",
-     "bytes": 503
+     "bytes": 661
     }
    ],
    "broken_images": 0,
@@ -1263,40 +1263,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1144,
+    "ms": 3104,
     "size": 66880,
     "element": "img",
     "url": "https://remona8787.github.io/assets/official/seoul-cheonggye-soul-ocean.jpg"
    },
    "timings": {
-    "ttfb_ms": 30,
-    "dom_content_loaded_ms": 721,
-    "load_ms": 730
+    "ttfb_ms": 388,
+    "dom_content_loaded_ms": 2751,
+    "load_ms": 3304
    },
    "transfer": {
-    "total_bytes": 6705637,
+    "total_bytes": 6705859,
     "requests": 71,
     "by_type": {
-     "document": 17617,
-     "stylesheet": 52474,
-     "image": 5571370,
-     "script": 337639,
-     "font": 611908,
-     "fetch": 114629
+     "document": 17624,
+     "image": 5571251,
+     "stylesheet": 52580,
+     "script": 337592,
+     "font": 612175,
+     "fetch": 114637
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14655
+     "bytes": 14618
     },
     {
      "path": "data/index.json",
-     "bytes": 69789
+     "bytes": 69814
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1651
+     "bytes": 1689
     }
    ],
    "broken_images": 0,
@@ -1330,40 +1330,40 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1068,
+    "ms": 3084,
     "size": 69269,
     "element": "img",
     "url": "https://remona8787.github.io/assets/official/seoul-gwanghwamun-media.jpg"
    },
    "timings": {
-    "ttfb_ms": 30,
-    "dom_content_loaded_ms": 402,
-    "load_ms": 405
+    "ttfb_ms": 158,
+    "dom_content_loaded_ms": 2055,
+    "load_ms": 2057
    },
    "transfer": {
-    "total_bytes": 1673363,
+    "total_bytes": 1673433,
     "requests": 63,
     "by_type": {
-     "document": 17617,
-     "stylesheet": 52460,
-     "image": 746308,
-     "script": 337987,
-     "font": 404698,
-     "fetch": 114293
+     "document": 17618,
+     "stylesheet": 52526,
+     "image": 745833,
+     "script": 337774,
+     "font": 405068,
+     "fetch": 114614
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14644
+     "bytes": 14598
     },
     {
      "path": "data/index.json",
-     "bytes": 69789
+     "bytes": 69790
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1682
     }
    ],
    "broken_images": 0,
@@ -1397,36 +1397,36 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 472,
+    "ms": 908,
     "size": 10830,
     "element": "p",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 25,
-    "dom_content_loaded_ms": 534,
-    "load_ms": 539
+    "ttfb_ms": 32,
+    "dom_content_loaded_ms": 987,
+    "load_ms": 990
    },
    "transfer": {
-    "total_bytes": 2445619,
+    "total_bytes": 2445757,
     "requests": 92,
     "by_type": {
-     "document": 17619,
-     "stylesheet": 56504,
-     "image": 1278423,
-     "script": 381149,
-     "font": 611933,
-     "fetch": 99991
+     "document": 17622,
+     "stylesheet": 56245,
+     "image": 1278551,
+     "font": 612287,
+     "script": 380977,
+     "fetch": 100075
     }
    },
    "data_files": [
     {
      "path": "data/index.json",
-     "bytes": 69789
+     "bytes": 69852
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1691
     }
    ],
    "broken_images": 0,
@@ -1460,44 +1460,44 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 996,
+    "ms": 880,
     "size": 332195,
     "element": "div.card-art.detail-art",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg/960px-%EB%B3%B4%EC%84%B1%EC%B0%A8%EB%B0%AD_%EB%B9%9B_%EC%B6%95%EC%A0%9C_%2811%29.jpg"
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 515,
-    "load_ms": 517
+    "ttfb_ms": 32,
+    "dom_content_loaded_ms": 369,
+    "load_ms": 371
    },
    "transfer": {
-    "total_bytes": 3169375,
+    "total_bytes": 3169494,
     "requests": 76,
     "by_type": {
-     "document": 17616,
-     "stylesheet": 52459,
-     "image": 2161136,
-     "script": 337801,
-     "font": 392217,
-     "fetch": 208146
+     "document": 17622,
+     "stylesheet": 52632,
+     "image": 2161617,
+     "script": 337326,
+     "font": 392410,
+     "fetch": 207887
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14641
+     "bytes": 14599
     },
     {
      "path": "data/index.json",
-     "bytes": 69985
+     "bytes": 70042
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1690
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 93346
+     "bytes": 93365
     }
    ],
    "broken_images": 0,
@@ -1563,44 +1563,44 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 1064,
+    "ms": 792,
     "size": 312536,
     "element": "img",
     "url": "https://remona8787.github.io/assets/official/seoul-ddp-light-a.jpg"
    },
    "timings": {
-    "ttfb_ms": 33,
-    "dom_content_loaded_ms": 666,
-    "load_ms": 681
+    "ttfb_ms": 11,
+    "dom_content_loaded_ms": 437,
+    "load_ms": 451
    },
    "transfer": {
-    "total_bytes": 1625611,
+    "total_bytes": 1625238,
     "requests": 57,
     "by_type": {
-     "document": 17618,
-     "stylesheet": 52457,
-     "image": 665590,
-     "script": 337744,
-     "font": 344021,
-     "fetch": 208181
+     "document": 17616,
+     "stylesheet": 52489,
+     "image": 665593,
+     "script": 337297,
+     "font": 344043,
+     "fetch": 208200
     }
    },
    "data_files": [
     {
      "path": "data/events.json",
-     "bytes": 14642
+     "bytes": 14596
     },
     {
      "path": "data/index.json",
-     "bytes": 70008
+     "bytes": 70019
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1651
+     "bytes": 1683
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 93323
+     "bytes": 93381
     }
    ],
    "broken_images": 0,
@@ -1664,52 +1664,52 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 600,
+    "ms": 444,
     "size": 13601,
     "element": "h1.large-title",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 26,
-    "dom_content_loaded_ms": 911,
-    "load_ms": 926
+    "ttfb_ms": 31,
+    "dom_content_loaded_ms": 490,
+    "load_ms": 572
    },
    "transfer": {
-    "total_bytes": 988146,
+    "total_bytes": 987689,
     "requests": 53,
     "by_type": {
-     "document": 17618,
-     "stylesheet": 52460,
-     "image": 3594,
-     "script": 338050,
-     "font": 352216,
-     "fetch": 224208
+     "document": 17621,
+     "stylesheet": 52451,
+     "image": 3631,
+     "script": 337597,
+     "font": 352130,
+     "fetch": 224259
     }
    },
    "data_files": [
     {
      "path": "data/home.json",
-     "bytes": 28677
+     "bytes": 28593
     },
     {
      "path": "data/index.json",
-     "bytes": 69794
+     "bytes": 69839
     },
     {
      "path": "data/manifest.json",
-     "bytes": 1649
+     "bytes": 1688
     },
     {
      "path": "data/projects/003.json",
-     "bytes": 93405
+     "bytes": 93413
     },
     {
      "path": "data/research/latest.json",
-     "bytes": 1423
+     "bytes": 1510
     },
     {
      "path": "data/status.json",
-     "bytes": 712
+     "bytes": 696
     }
    ],
    "broken_images": 0,
@@ -1749,32 +1749,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 560,
+    "ms": 272,
     "size": 17233,
     "element": "p",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 36,
-    "dom_content_loaded_ms": 519,
-    "load_ms": 521
+    "ttfb_ms": 13,
+    "dom_content_loaded_ms": 242,
+    "load_ms": 243
    },
    "transfer": {
-    "total_bytes": 676987,
+    "total_bytes": 676260,
     "requests": 44,
     "by_type": {
-     "document": 17617,
-     "image": 3625,
-     "stylesheet": 52458,
-     "script": 338029,
-     "font": 235386,
-     "fetch": 29872
+     "document": 17616,
+     "stylesheet": 52482,
+     "image": 3442,
+     "script": 337759,
+     "font": 235086,
+     "fetch": 29875
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1651
+     "bytes": 1682
     }
    ],
    "broken_images": 0,
@@ -1812,32 +1812,32 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 492,
+    "ms": 1620,
     "size": 25695,
     "element": "p.muted",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 25,
-    "dom_content_loaded_ms": 367,
-    "load_ms": 380
+    "ttfb_ms": 341,
+    "dom_content_loaded_ms": 1551,
+    "load_ms": 1560
    },
    "transfer": {
-    "total_bytes": 703378,
+    "total_bytes": 703249,
     "requests": 45,
     "by_type": {
-     "document": 17617,
-     "stylesheet": 52459,
-     "image": 3647,
-     "script": 337761,
-     "font": 261702,
-     "fetch": 30192
+     "document": 17623,
+     "stylesheet": 52548,
+     "image": 3601,
+     "script": 337303,
+     "font": 261969,
+     "fetch": 30205
     }
    },
    "data_files": [
     {
      "path": "data/manifest.json",
-     "bytes": 1650
+     "bytes": 1688
     }
    ],
    "broken_images": 0,
@@ -1875,25 +1875,25 @@
    "failed_requests": [],
    "http_errors": [],
    "lcp": {
-    "ms": 172,
+    "ms": 604,
     "size": 15666,
     "element": "p.muted",
     "url": null
    },
    "timings": {
-    "ttfb_ms": 52,
-    "dom_content_loaded_ms": 249,
-    "load_ms": 250
+    "ttfb_ms": 294,
+    "dom_content_loaded_ms": 1183,
+    "load_ms": 1183
    },
    "transfer": {
-    "total_bytes": 340859,
+    "total_bytes": 340947,
     "requests": 18,
     "by_type": {
-     "document": 6470,
-     "stylesheet": 20085,
-     "image": 2500,
-     "script": 103618,
-     "font": 208186
+     "document": 6475,
+     "stylesheet": 20068,
+     "image": 2476,
+     "script": 103774,
+     "font": 208154
     }
    },
    "data_files": [],
@@ -1905,21 +1905,12 @@
  ],
  "search_index": {
   "schema": 1,
-  "checked_at": "2026-12-31T18:43:37.470Z",
+  "checked_at": "2027-01-01T00:55:23.225Z",
   "host": "remona8787.github.io",
-  "status": "accepted",
-  "submitted": 8,
-  "http_status": 200,
-  "urls": [
-   "https://remona8787.github.io/city/amsterdam/",
-   "https://remona8787.github.io/city/busan/",
-   "https://remona8787.github.io/city/gwangju/",
-   "https://remona8787.github.io/city/gyeonggi/",
-   "https://remona8787.github.io/city/seoul/",
-   "https://remona8787.github.io/city/tokyo/",
-   "https://remona8787.github.io/events/",
-   "https://remona8787.github.io/p/Q7937834/"
-  ],
+  "status": "unchanged",
+  "submitted": 0,
+  "http_status": null,
+  "urls": [],
   "known_pages": 1105
  }
 }
