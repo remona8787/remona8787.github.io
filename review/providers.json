@@ -1,13 +1,7 @@
 {
  "about": "Image provider requests of this run: TourAPI name matches, caps reached, errors, failed searches answered from the last answer (stale; keys never appear).",
- "at": "2027-01-02T11:47:45.581Z",
+ "at": "2027-01-02T17:58:04.921Z",
  "log": [
-  {
-   "key": "luminous festival",
-   "message": "Openverse rate limit reached: last answer used",
-   "provider": "openverse",
-   "status": "stale"
-  },
   {
    "key": "noor riyadh",
    "message": "Openverse rate limit reached: last answer used",
@@ -1137,6 +1131,12 @@
    "status": "stale"
   },
   {
+   "key": "i light singapore",
+   "message": "Openverse rate limit reached: last answer used",
+   "provider": "openverse",
+   "status": "stale"
+  },
+  {
    "key": "king road tower",
    "message": "Openverse rate limit reached: last answer used",
    "provider": "openverse",
@@ -1633,10 +1633,10 @@
  "stats": {
   "errors": {},
   "new_requests": {
-   "openverse": 10
+   "openverse": 6
   },
   "openverse_rate_limit": {
-   "x-ratelimit-available-anon_burst": 90,
+   "x-ratelimit-available-anon_burst": 94,
    "x-ratelimit-available-anon_search": 0,
    "x-ratelimit-available-anon_sustained": 990
   },
@@ -1649,7 +1649,7 @@
    "openverse:subject": 699
   },
   "requests": {
-   "openverse": 442
+   "openverse": 444
   },
   "stale": {
    "openverse": 271
