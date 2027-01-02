@@ -1,12 +1,12 @@
 {
- "at": "2027-01-01T23:27:08.046Z",
+ "at": "2027-01-02T05:37:25.005Z",
  "errors": [
   {
-   "http_status": 429,
-   "message": "HTTP 429",
-   "rule": "gdelt:GDELT ru · media facade",
+   "http_status": null,
+   "message": "no answer within 20000 ms",
+   "rule": "gdelt:GDELT zh · media facade",
    "stage": "web_fetch",
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Arussian&mode=ArtList&format=json&maxrecords=250&timespan=4d&sort=DateDesc"
+   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22media+facade%22+OR+%22media+facades%22+OR+%22led+facade%22+OR+%22digital+facade%22+OR+%22facade+projection%22+OR+%22projection+mapping%22+OR+%22media+architecture%22%29+sourcelang%3Achinese&mode=ArtList&format=json&maxrecords=250&timespan=6d&sort=DateDesc"
   }
  ],
  "rules": [
@@ -16,10 +16,25 @@
     "invalid": 0,
     "prefilter": 0
    },
+   "errors": 1,
+   "fetched": 0,
+   "kept": 0,
+   "key": "gdelt:GDELT zh · media facade",
+   "kind": "gdelt",
+   "not_modified": false,
+   "reason": null,
+   "status": "error"
+  },
+  {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 0
+   },
    "errors": 0,
    "fetched": 0,
    "kept": 0,
-   "key": "gdelt:GDELT pt · media facade",
+   "key": "gdelt:GDELT tr · media facade",
    "kind": "gdelt",
    "not_modified": false,
    "reason": null,
@@ -29,52 +44,91 @@
    "dropped": {
     "duplicate_url": 0,
     "invalid": 0,
-    "prefilter": 0
+    "prefilter": 50
    },
-   "errors": 1,
-   "fetched": 0,
+   "errors": 0,
+   "fetched": 50,
    "kept": 0,
-   "key": "gdelt:GDELT ru · media facade",
-   "kind": "gdelt",
+   "key": "rss:Dezeen",
+   "kind": "rss",
    "not_modified": false,
    "reason": null,
-   "status": "error"
+   "status": "success"
   },
   {
-   "key": "rss:Dezeen",
-   "next_run_at": "2027-01-02T01:08:02.948Z",
-   "reason": "not_due",
-   "status": "skipped"
-  },
-  {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 10
+   },
+   "errors": 0,
+   "fetched": 10,
+   "kept": 0,
    "key": "rss:designboom",
-   "next_run_at": "2027-01-02T01:08:03.557Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 24
+   },
+   "errors": 0,
+   "fetched": 24,
+   "kept": 0,
    "key": "rss:ArchDaily",
-   "next_run_at": "2027-01-02T01:08:03.729Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 30
+   },
+   "errors": 0,
+   "fetched": 30,
+   "kept": 0,
    "key": "rss:Archinect",
-   "next_run_at": "2027-01-02T01:08:03.998Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 1
+   },
+   "errors": 0,
+   "fetched": 1,
+   "kept": 0,
    "key": "rss:Creative Applications Network",
-   "next_run_at": "2027-01-02T01:08:04.284Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
+   "dropped": {
+    "duplicate_url": 0,
+    "invalid": 0,
+    "prefilter": 3
+   },
+   "errors": 0,
+   "fetched": 10,
+   "kept": 7,
    "key": "rss:Media Architecture Institute",
-   "next_run_at": "2027-01-02T01:08:05.100Z",
-   "reason": "not_due",
-   "status": "skipped"
+   "kind": "rss",
+   "not_modified": false,
+   "reason": null,
+   "status": "success"
   },
   {
    "key": "rss:Designboom Korea",
@@ -133,12 +187,12 @@
    "status": "skipped"
   },
   {
-   "key": "gdelt:GDELT tr · media facade",
+   "key": "gdelt:GDELT pt · media facade",
    "reason": "rotation",
    "status": "skipped"
   },
   {
-   "key": "gdelt:GDELT zh · media facade",
+   "key": "gdelt:GDELT ru · media facade",
    "reason": "rotation",
    "status": "skipped"
   }
